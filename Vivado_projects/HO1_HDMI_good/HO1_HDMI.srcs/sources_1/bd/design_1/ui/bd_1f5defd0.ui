@@ -1,0 +1,45 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.769666",
+   "Default View_TopLeft":"-73,1",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.7.1 2023-07-26 3bc4126617 VDI=43 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_iClk -pg 1 -lvl 0 -x 0 -y 350 -defaultsOSRD
+preplace port port-id_iRst -pg 1 -lvl 0 -x 0 -y 260 -defaultsOSRD
+preplace port port-id_hdmi_tx_clk_p -pg 1 -lvl 6 -x 1380 -y 90 -defaultsOSRD
+preplace port port-id_hdmi_tx_clk_n -pg 1 -lvl 6 -x 1380 -y 120 -defaultsOSRD
+preplace portBus hdmi_tx_d_p -pg 1 -lvl 6 -x 1380 -y 150 -defaultsOSRD
+preplace portBus hdmi_tx_d_n -pg 1 -lvl 6 -x 1380 -y 180 -defaultsOSRD
+preplace inst VGA_timings_0 -pg 1 -lvl 2 -x 360 -y 250 -defaultsOSRD
+preplace inst VGA_pattern_0 -pg 1 -lvl 3 -x 640 -y 200 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 110 -y 350 -defaultsOSRD
+preplace inst rgb2dvi_0 -pg 1 -lvl 5 -x 1200 -y 130 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 4 -x 910 -y 220 -defaultsOSRD
+preplace inst dino_mem_0 -pg 1 -lvl 2 -x 360 -y 470 -defaultsOSRD
+preplace netloc VGA_pattern_0_oActive 1 3 2 800 140 NJ
+preplace netloc VGA_pattern_0_oAddr 1 1 3 230 50 NJ 50 770
+preplace netloc VGA_pattern_0_oBlue 1 3 1 N 220
+preplace netloc VGA_pattern_0_oGreen 1 3 1 N 200
+preplace netloc VGA_pattern_0_oHS 1 3 2 780 100 NJ
+preplace netloc VGA_pattern_0_oRed 1 3 1 810 180n
+preplace netloc VGA_pattern_0_oVS 1 3 2 790 120 NJ
+preplace netloc VGA_timings_0_oCountH 1 2 1 490 180n
+preplace netloc VGA_timings_0_oCountV 1 2 1 500 200n
+preplace netloc VGA_timings_0_oHS 1 2 1 N 220
+preplace netloc VGA_timings_0_oVS 1 2 1 N 240
+preplace netloc clk_in1_0_1 1 0 1 NJ 350
+preplace netloc clk_wiz_0_clk_out1 1 1 4 210 140 510 80 NJ 80 1010
+preplace netloc clk_wiz_0_ser_clk 1 1 4 200J 60 NJ 60 NJ 60 1020
+preplace netloc dino_mem_0_oDataA 1 2 1 510 260n
+preplace netloc iRst_0_1 1 0 5 NJ 260 220 160 490 70 NJ 70 1040J
+preplace netloc rgb2dvi_0_TMDS_Clk_n 1 5 1 1360J 120n
+preplace netloc rgb2dvi_0_TMDS_Clk_p 1 5 1 1360J 90n
+preplace netloc rgb2dvi_0_TMDS_Data_n 1 5 1 1360J 170n
+preplace netloc rgb2dvi_0_TMDS_Data_p 1 5 1 NJ 150
+preplace netloc xlconcat_0_dout 1 4 1 1030 80n
+levelinfo -pg 1 0 110 360 640 910 1200 1380
+pagesize -pg 1 -db -bbox -sgen -80 0 1540 570
+"
+}
+0

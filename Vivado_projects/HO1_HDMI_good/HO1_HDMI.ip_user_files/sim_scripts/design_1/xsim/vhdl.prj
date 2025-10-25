@@ -1,0 +1,12 @@
+vhdl xil_defaultlib  \
+"../../../../HO1_HDMI.gen/sources_1/bd/design_1/ipshared/d57c/src/ClockGen.vhd" \
+"../../../../HO1_HDMI.gen/sources_1/bd/design_1/ipshared/d57c/src/SyncAsync.vhd" \
+"../../../../HO1_HDMI.gen/sources_1/bd/design_1/ipshared/d57c/src/SyncAsyncReset.vhd" \
+"../../../../HO1_HDMI.gen/sources_1/bd/design_1/ipshared/d57c/src/DVI_Constants.vhd" \
+"../../../../HO1_HDMI.gen/sources_1/bd/design_1/ipshared/d57c/src/OutputSERDES.vhd" \
+"../../../../HO1_HDMI.gen/sources_1/bd/design_1/ipshared/d57c/src/TMDS_Encoder.vhd" \
+"../../../../HO1_HDMI.gen/sources_1/bd/design_1/ipshared/d57c/src/rgb2dvi.vhd" \
+"../../../bd/design_1/ip/design_1_rgb2dvi_0_1/sim/design_1_rgb2dvi_0_1.vhd" \
+
+# Do not sort compile order
+nosort
