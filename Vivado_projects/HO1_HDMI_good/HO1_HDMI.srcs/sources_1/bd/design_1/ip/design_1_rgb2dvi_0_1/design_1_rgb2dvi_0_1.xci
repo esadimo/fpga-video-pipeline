@@ -5,7 +5,7 @@
     "cell_name": "rgb2dvi_0",
     "component_reference": "digilentinc.com:ip:rgb2dvi:1.4",
     "ip_revision": "8",
-    "gen_directory": "../../../../../../HO1_HDMI.gen/sources_1/bd/design_1/ip/design_1_rgb2dvi_0_1",
+    "gen_directory": ".",
     "parameters": {
       "component_parameters": {
         "Component_Name": [ { "value": "design_1_rgb2dvi_0_1", "resolve_type": "user", "usage": "all" } ],
@@ -46,8 +46,9 @@
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Integrator" } ],
         "IPREVISION": [ { "value": "8" } ],
+        "LOCKEDBYUSER": [ { "value": "TRUE" } ],
         "MANAGED": [ { "value": "TRUE" } ],
-        "OUTPUTDIR": [ { "value": "../../../../../../HO1_HDMI.gen/sources_1/bd/design_1/ip/design_1_rgb2dvi_0_1" } ],
+        "OUTPUTDIR": [ { "value": "." } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "../../ipshared" } ],
         "SWVERSION": [ { "value": "2024.1" } ],
