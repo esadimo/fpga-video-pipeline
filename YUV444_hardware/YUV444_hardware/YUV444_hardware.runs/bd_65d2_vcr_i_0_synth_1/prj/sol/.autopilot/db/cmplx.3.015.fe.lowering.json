@@ -1,0 +1,59 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "3 4 2",
+    "file": "v_vcresampler.cpp",
+    "fileloc": 97,
+    "instructions": 94,
+    "name": "v_vcresampler",
+    "total_instructions": 546
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 222,
+    "instructions": 1,
+    "name": "reg<unsigned short>",
+    "total_instructions": 1
+  },
+  "2": {
+    "basicblocks": 5,
+    "calls": "1 1",
+    "file": "v_vcresampler.cpp",
+    "fileloc": 567,
+    "instructions": 52,
+    "name": "MultiPixStream2AXIvideo",
+    "stores": {
+      "L": 7
+    },
+    "total_instructions": 73
+  },
+  "3": {
+    "basicblocks": 14,
+    "calls": "1 1",
+    "file": "v_vcresampler.cpp",
+    "fileloc": 484,
+    "instructions": 90,
+    "loads": {
+      "L": 7
+    },
+    "name": "AXIvideo2MultiPixStream",
+    "total_instructions": 103
+  },
+  "4": {
+    "basicblocks": 19,
+    "calls": "",
+    "file": "v_vcresampler.cpp",
+    "fileloc": 156,
+    "instructions": 235,
+    "loads": {
+      "L": 15
+    },
+    "name": "v_vcresampler_core",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 276
+  }
+}

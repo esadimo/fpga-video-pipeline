@@ -1,0 +1,161 @@
+{
+    "1": {
+        "name": "v_letterbox_core",
+        "file": "v_letterbox.cpp",
+        "fileloc": "175",
+        "instructions": "46",
+        "total_instructions": "95",
+        "calls": "3",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "2": {
+        "name": "reg<unsigned short>",
+        "file": "x_hls_utils.h",
+        "fileloc": "222",
+        "instructions": "4",
+        "total_instructions": "4",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "3": {
+        "name": "v_letterbox_core_Pipeline_VITIS_LOOP_212_2",
+        "file": "C:\/EmbeddedSystems\/git_project\/YUV444_hardware\/YUV444_hardware\/YUV444_hardware.runs\/bd_65d2_ltr_0_synth_1\/prj\/sol\/.autopilot\/db\/v_letterbox.cpp",
+        "fileloc": "176",
+        "instructions": "49",
+        "total_instructions": "49",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "4": {
+        "name": "AXIvideo2MultiPixStream_Pipeline_loop_width",
+        "file": "C:\/EmbeddedSystems\/git_project\/YUV444_hardware\/YUV444_hardware\/YUV444_hardware.runs\/bd_65d2_ltr_0_synth_1\/prj\/sol\/.autopilot\/db\/v_letterbox.cpp",
+        "fileloc": "288",
+        "instructions": "54",
+        "total_instructions": "54",
+        "calls": "",
+        "basicblocks": "6",
+        "loads": {
+            "L": "4"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "5": {
+        "name": "AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol",
+        "file": "C:\/EmbeddedSystems\/git_project\/YUV444_hardware\/YUV444_hardware\/YUV444_hardware.runs\/bd_65d2_ltr_0_synth_1\/prj\/sol\/.autopilot\/db\/v_letterbox.cpp",
+        "fileloc": "288",
+        "instructions": "26",
+        "total_instructions": "26",
+        "calls": "",
+        "basicblocks": "4",
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "v_letterbox",
+        "file": "v_letterbox.cpp",
+        "fileloc": "86",
+        "instructions": "71",
+        "total_instructions": "425",
+        "calls": "6 1 7",
+        "basicblocks": "1"
+    },
+    "6": {
+        "name": "AXIvideo2MultiPixStream",
+        "file": "v_letterbox.cpp",
+        "fileloc": "280",
+        "instructions": "51",
+        "total_instructions": "165",
+        "calls": "2 2 9 4 5",
+        "basicblocks": "4",
+        "loads": {
+            "L": "6"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "7": {
+        "name": "MultiPixStream2AXIvideo",
+        "file": "v_letterbox.cpp",
+        "fileloc": "373",
+        "instructions": "33",
+        "total_instructions": "94",
+        "calls": "2 2 8",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "8": {
+        "name": "MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_425_2",
+        "file": "C:\/EmbeddedSystems\/git_project\/YUV444_hardware\/YUV444_hardware\/YUV444_hardware.runs\/bd_65d2_ltr_0_synth_1\/prj\/sol\/.autopilot\/db\/v_letterbox.cpp",
+        "fileloc": "382",
+        "instructions": "53",
+        "total_instructions": "53",
+        "calls": "",
+        "basicblocks": "16",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "9": {
+        "name": "AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start",
+        "file": "C:\/EmbeddedSystems\/git_project\/YUV444_hardware\/YUV444_hardware\/YUV444_hardware.runs\/bd_65d2_ltr_0_synth_1\/prj\/sol\/.autopilot\/db\/v_letterbox.cpp",
+        "fileloc": "288",
+        "instructions": "26",
+        "total_instructions": "26",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "3"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}

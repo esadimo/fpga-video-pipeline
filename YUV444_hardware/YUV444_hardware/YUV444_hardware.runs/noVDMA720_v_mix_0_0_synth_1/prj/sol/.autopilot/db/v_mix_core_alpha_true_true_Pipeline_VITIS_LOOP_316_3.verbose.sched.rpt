@@ -1,0 +1,269 @@
+
+
+================================================================
+== Vitis HLS Report for 'v_mix_core_alpha_true_true_Pipeline_VITIS_LOOP_316_3'
+================================================================
+* Date:           Thu Dec 11 15:40:40 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  8.283 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute)  |  Interval  |                    Pipeline                   |
+    |   min   |   max   |    min   |    max    | min |  max |                      Type                     |
+    +---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+    |       70|     1286|  0.943 us|  17.320 us|   65|  1281|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +--------------------+---------+---------+----------+-----------+-----------+-----------+----------+
+        |                    |  Latency (cycles) | Iteration|  Initiation Interval  |    Trip   |          |
+        |      Loop Name     |   min   |   max   |  Latency |  achieved |   target  |   Count   | Pipelined|
+        +--------------------+---------+---------+----------+-----------+-----------+-----------+----------+
+        |- VITIS_LOOP_316_3  |       68|     1284|         6|          1|          1|  64 ~ 1280|       yes|
+        +--------------------+---------+---------+----------+-----------+-----------+-----------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 6
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 6
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 6, States = { 1 2 3 4 5 6 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 6.26>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%x = alloca i32 1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:286]   --->   Operation 9 'alloca' 'x' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%tmp_3 = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %empty"   --->   Operation 10 'read' 'tmp_3' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%tmp_4 = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %empty_61"   --->   Operation 11 'read' 'tmp_4' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%rev7_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %rev7"   --->   Operation 12 'read' 'rev7_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%notrhs_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %notrhs"   --->   Operation 13 'read' 'notrhs_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%add75_read = read i17 @_ssdm_op_Read.ap_auto.i17, i17 %add75"   --->   Operation 14 'read' 'add75_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%layerStartX_read = read i16 @_ssdm_op_Read.ap_auto.i16, i16 %layerStartX"   --->   Operation 15 'read' 'layerStartX_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%hwReg_background_Y_R_val_read = read i8 @_ssdm_op_Read.ap_auto.i8, i8 %hwReg_background_Y_R_val"   --->   Operation 16 'read' 'hwReg_background_Y_R_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%hwReg_background_U_G_val_read = read i8 @_ssdm_op_Read.ap_auto.i8, i8 %hwReg_background_U_G_val"   --->   Operation 17 'read' 'hwReg_background_U_G_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%hwReg_background_V_B_val_read = read i8 @_ssdm_op_Read.ap_auto.i8, i8 %hwReg_background_V_B_val"   --->   Operation 18 'read' 'hwReg_background_V_B_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%zext_ln346_read = read i9 @_ssdm_op_Read.ap_auto.i9, i9 %zext_ln346"   --->   Operation 19 'read' 'zext_ln346_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%hwReg_width_val_read = read i11 @_ssdm_op_Read.ap_auto.i11, i11 %hwReg_width_val"   --->   Operation 20 'read' 'hwReg_width_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%zext_ln346_cast = zext i9 %zext_ln346_read"   --->   Operation 21 'zext' 'zext_ln346_cast' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%specstablecontent_ln0 = specstablecontent void @_ssdm_op_SpecStableContent, i11 %hwReg_width_val, void "   --->   Operation 22 'specstablecontent' 'specstablecontent_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%specstablecontent_ln0 = specstablecontent void @_ssdm_op_SpecStableContent, i8 %hwReg_background_Y_R_val, void "   --->   Operation 23 'specstablecontent' 'specstablecontent_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%specstablecontent_ln0 = specstablecontent void @_ssdm_op_SpecStableContent, i8 %hwReg_background_U_G_val, void "   --->   Operation 24 'specstablecontent' 'specstablecontent_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%specstablecontent_ln0 = specstablecontent void @_ssdm_op_SpecStableContent, i8 %hwReg_background_V_B_val, void "   --->   Operation 25 'specstablecontent' 'specstablecontent_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i24 %outLayer0, void @empty_43, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 26 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i24 %srcLayer1x, void @empty_43, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 27 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %srcLayer1Alphax, void @empty_43, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 28 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i24 %outLayer1, void @empty_43, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (1.58ns)   --->   "%store_ln286 = store i11 0, i11 %x" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:286]   --->   Operation 30 'store' 'store_ln286' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%br_ln316 = br void %for.body55" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316]   --->   Operation 31 'br' 'br_ln316' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%x_11 = load i11 %x" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316]   --->   Operation 32 'load' 'x_11' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (1.63ns)   --->   "%icmp_ln316 = icmp_eq  i11 %x_11, i11 %hwReg_width_val_read" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316]   --->   Operation 33 'icmp' 'icmp_ln316' <Predicate = true> <Delay = 1.63> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.63> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 64, i64 1280, i64 0"   --->   Operation 34 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (1.63ns)   --->   "%add_ln316 = add i11 %x_11, i11 1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316]   --->   Operation 35 'add' 'add_ln316' <Predicate = true> <Delay = 1.63> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.63> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%br_ln316 = br i1 %icmp_ln316, void %for.body55.split, void %for.inc151.loopexit.exitStub" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316]   --->   Operation 36 'br' 'br_ln316' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%zext_ln316 = zext i11 %x_11" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316]   --->   Operation 37 'zext' 'zext_ln316' <Predicate = (!icmp_ln316)> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%zext_ln316_1 = zext i11 %x_11" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316]   --->   Operation 38 'zext' 'zext_ln316_1' <Predicate = (!icmp_ln316)> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%specpipeline_ln320 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:320]   --->   Operation 39 'specpipeline' 'specpipeline_ln320' <Predicate = (!icmp_ln316)> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%specloopname_ln316 = specloopname void @_ssdm_op_SpecLoopName, void @empty_6" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316]   --->   Operation 40 'specloopname' 'specloopname_ln316' <Predicate = (!icmp_ln316)> <Delay = 0.00>
+ST_1 : Operation 41 [1/1] (1.58ns)   --->   "%br_ln322 = br i1 %tmp_3, void %for.body.i, void %if.then" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:322]   --->   Operation 41 'br' 'br_ln322' <Predicate = (!icmp_ln316)> <Delay = 1.58>
+ST_1 : Operation 42 [1/1] (2.07ns)   --->   "%icmp_ln331 = icmp_ult  i16 %zext_ln316_1, i16 %layerStartX_read" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:331]   --->   Operation 42 'icmp' 'icmp_ln331' <Predicate = (!icmp_ln316)> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 43 [1/1] (0.00ns) (grouped into LUT with out node and_ln330_3)   --->   "%xor_ln331 = xor i1 %icmp_ln331, i1 1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:331]   --->   Operation 43 'xor' 'xor_ln331' <Predicate = (!icmp_ln316)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 44 [1/1] (2.10ns)   --->   "%icmp_ln332 = icmp_ugt  i17 %add75_read, i17 %zext_ln316" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:332]   --->   Operation 44 'icmp' 'icmp_ln332' <Predicate = (!icmp_ln316)> <Delay = 2.10> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.10> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 45 [1/1] (0.00ns) (grouped into LUT with out node and_ln330_3)   --->   "%and_ln330 = and i1 %notrhs_read, i1 %rev7_read" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:330]   --->   Operation 45 'and' 'and_ln330' <Predicate = (!icmp_ln316)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 46 [1/1] (0.00ns) (grouped into LUT with out node and_ln330_3)   --->   "%and_ln330_2 = and i1 %tmp_4, i1 %and_ln330" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:330]   --->   Operation 46 'and' 'and_ln330_2' <Predicate = (!icmp_ln316)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 47 [1/1] (0.00ns) (grouped into LUT with out node and_ln330_3)   --->   "%and_ln330_1 = and i1 %xor_ln331, i1 %and_ln330_2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:330]   --->   Operation 47 'and' 'and_ln330_1' <Predicate = (!icmp_ln316)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 48 [1/1] (0.97ns) (out node of the LUT)   --->   "%and_ln330_3 = and i1 %and_ln330_1, i1 %icmp_ln332" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:330]   --->   Operation 48 'and' 'and_ln330_3' <Predicate = (!icmp_ln316)> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 49 [1/1] (1.58ns)   --->   "%br_ln330 = br i1 %and_ln330_3, void %for.body90, void %if.then84" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:330]   --->   Operation 49 'br' 'br_ln330' <Predicate = (!icmp_ln316)> <Delay = 1.58>
+ST_1 : Operation 50 [1/1] (1.58ns)   --->   "%store_ln286 = store i11 %add_ln316, i11 %x" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:286]   --->   Operation 50 'store' 'store_ln286' <Predicate = (!icmp_ln316)> <Delay = 1.58>
+
+State 2 <SV = 1> <Delay = 3.80>
+ST_2 : Operation 51 [1/1] (3.63ns)   --->   "%outLayer0_read = read i24 @_ssdm_op_Read.ap_fifo.volatile.i24P0A, i24 %outLayer0" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:323]   --->   Operation 51 'read' 'outLayer0_read' <Predicate = (!icmp_ln316 & tmp_3)> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 24> <Depth = 2> <FIFO>
+ST_2 : Operation 52 [1/1] (0.00ns)   --->   "%trunc_ln323 = trunc i24 %outLayer0_read" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:323]   --->   Operation 52 'trunc' 'trunc_ln323' <Predicate = (!icmp_ln316 & tmp_3)> <Delay = 0.00>
+ST_2 : Operation 53 [1/1] (0.00ns)   --->   "%trunc_ln323_1 = partselect i8 @_ssdm_op_PartSelect.i8.i24.i32.i32, i24 %outLayer0_read, i32 8, i32 15" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:323]   --->   Operation 53 'partselect' 'trunc_ln323_1' <Predicate = (!icmp_ln316 & tmp_3)> <Delay = 0.00>
+ST_2 : Operation 54 [1/1] (0.00ns)   --->   "%trunc_ln323_2 = partselect i8 @_ssdm_op_PartSelect.i8.i24.i32.i32, i24 %outLayer0_read, i32 16, i32 23" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:323]   --->   Operation 54 'partselect' 'trunc_ln323_2' <Predicate = (!icmp_ln316 & tmp_3)> <Delay = 0.00>
+ST_2 : Operation 55 [1/1] (1.58ns)   --->   "%br_ln323 = br void %for.body.i" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:323]   --->   Operation 55 'br' 'br_ln323' <Predicate = (!icmp_ln316 & tmp_3)> <Delay = 1.58>
+ST_2 : Operation 56 [1/1] (3.63ns)   --->   "%srcLayer1x_read = read i24 @_ssdm_op_Read.ap_fifo.volatile.i24P0A, i24 %srcLayer1x" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:337]   --->   Operation 56 'read' 'srcLayer1x_read' <Predicate = (!icmp_ln316 & and_ln330_3)> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 24> <Depth = 2> <FIFO>
+ST_2 : Operation 57 [1/1] (0.00ns)   --->   "%trunc_ln337 = trunc i24 %srcLayer1x_read" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:337]   --->   Operation 57 'trunc' 'trunc_ln337' <Predicate = (!icmp_ln316 & and_ln330_3)> <Delay = 0.00>
+ST_2 : Operation 58 [1/1] (0.00ns)   --->   "%trunc_ln337_1 = partselect i8 @_ssdm_op_PartSelect.i8.i24.i32.i32, i24 %srcLayer1x_read, i32 8, i32 15" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:337]   --->   Operation 58 'partselect' 'trunc_ln337_1' <Predicate = (!icmp_ln316 & and_ln330_3)> <Delay = 0.00>
+ST_2 : Operation 59 [1/1] (0.00ns)   --->   "%trunc_ln337_2 = partselect i8 @_ssdm_op_PartSelect.i8.i24.i32.i32, i24 %srcLayer1x_read, i32 16, i32 23" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:337]   --->   Operation 59 'partselect' 'trunc_ln337_2' <Predicate = (!icmp_ln316 & and_ln330_3)> <Delay = 0.00>
+ST_2 : Operation 60 [1/1] (3.80ns)   --->   "%srcLayer1Alphax_read = read i8 @_ssdm_op_Read.ap_fifo.volatile.i8P0A, i8 %srcLayer1Alphax" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:338]   --->   Operation 60 'read' 'srcLayer1Alphax_read' <Predicate = (!icmp_ln316 & and_ln330_3)> <Delay = 3.80> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.80> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 8> <Depth = 16> <FIFO>
+ST_2 : Operation 61 [1/1] (0.00ns)   --->   "%store_ln337 = store i8 %trunc_ln337_2, i8 %p_out" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:337]   --->   Operation 61 'store' 'store_ln337' <Predicate = (!icmp_ln316 & and_ln330_3)> <Delay = 0.00>
+ST_2 : Operation 62 [1/1] (0.00ns)   --->   "%store_ln337 = store i8 %trunc_ln337_1, i8 %p_out1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:337]   --->   Operation 62 'store' 'store_ln337' <Predicate = (!icmp_ln316 & and_ln330_3)> <Delay = 0.00>
+ST_2 : Operation 63 [1/1] (0.00ns)   --->   "%store_ln337 = store i8 %trunc_ln337, i8 %p_out2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:337]   --->   Operation 63 'store' 'store_ln337' <Predicate = (!icmp_ln316 & and_ln330_3)> <Delay = 0.00>
+ST_2 : Operation 64 [1/1] (1.58ns)   --->   "%br_ln340 = br void %for.body90" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:340]   --->   Operation 64 'br' 'br_ln340' <Predicate = (!icmp_ln316 & and_ln330_3)> <Delay = 1.58>
+
+State 3 <SV = 2> <Delay = 8.28>
+ST_3 : Operation 65 [1/1] (0.00ns)   --->   "%empty_91 = phi i8 %trunc_ln323_2, void %if.then, i8 %hwReg_background_V_B_val_read, void %for.body55.split" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:323]   --->   Operation 65 'phi' 'empty_91' <Predicate = (!icmp_ln316)> <Delay = 0.00>
+ST_3 : Operation 66 [1/1] (0.00ns)   --->   "%empty_92 = phi i8 %trunc_ln323_1, void %if.then, i8 %hwReg_background_U_G_val_read, void %for.body55.split" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:323]   --->   Operation 66 'phi' 'empty_92' <Predicate = (!icmp_ln316)> <Delay = 0.00>
+ST_3 : Operation 67 [1/1] (0.00ns)   --->   "%empty_93 = phi i8 %trunc_ln323, void %if.then, i8 %hwReg_background_Y_R_val_read, void %for.body55.split" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:323]   --->   Operation 67 'phi' 'empty_93' <Predicate = (!icmp_ln316)> <Delay = 0.00>
+ST_3 : Operation 68 [1/1] (0.00ns)   --->   "%empty_90 = phi i8 %srcLayer1Alphax_read, void %if.then84, i8 0, void %for.body.i" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:338]   --->   Operation 68 'phi' 'empty_90' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 69 [1/1] (0.00ns)   --->   "%p_out2_load = load i8 %p_out2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 69 'load' 'p_out2_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 70 [1/1] (0.00ns)   --->   "%p_out1_load = load i8 %p_out1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 70 'load' 'p_out1_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 71 [1/1] (0.00ns)   --->   "%p_out_load = load i8 %p_out" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 71 'load' 'p_out_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 72 [1/1] (1.91ns)   --->   "%icmp_ln345 = icmp_eq  i8 %empty_90, i8 255" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:345]   --->   Operation 72 'icmp' 'icmp_ln345' <Predicate = true> <Delay = 1.91> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.91> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 73 [1/1] (0.00ns)   --->   "%zext_ln345 = zext i8 %empty_90" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:345]   --->   Operation 73 'zext' 'zext_ln345' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 74 [1/1] (0.96ns)   --->   "%ppalpha = select i1 %icmp_ln345, i9 256, i9 %zext_ln345" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:345]   --->   Operation 74 'select' 'ppalpha' <Predicate = true> <Delay = 0.96> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.96> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 75 [1/1] (0.00ns)   --->   "%zext_ln346_1 = zext i9 %ppalpha" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:346]   --->   Operation 75 'zext' 'zext_ln346_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 76 [1/1] (4.35ns)   --->   "%mul_ln346 = mul i17 %zext_ln346_1, i17 %zext_ln346_cast" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:346]   --->   Operation 76 'mul' 'mul_ln346' <Predicate = true> <Delay = 4.35> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 4.35> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 77 [1/1] (0.00ns)   --->   "%zext_ln352 = zext i8 %p_out2_load" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 77 'zext' 'zext_ln352' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 78 [1/1] (0.00ns)   --->   "%zext_ln352_1 = zext i8 %empty_93" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 78 'zext' 'zext_ln352_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 79 [1/1] (1.91ns)   --->   "%sub_ln352 = sub i9 %zext_ln352, i9 %zext_ln352_1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 79 'sub' 'sub_ln352' <Predicate = true> <Delay = 1.91> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.91> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 80 [1/1] (0.00ns)   --->   "%tmp = partselect i9 @_ssdm_op_PartSelect.i9.i17.i32.i32, i17 %mul_ln346, i32 8, i32 16" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:351]   --->   Operation 80 'partselect' 'tmp' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 81 [1/1] (0.00ns)   --->   "%zext_ln351 = zext i9 %tmp" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:351]   --->   Operation 81 'zext' 'zext_ln351' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 82 [1/1] (0.00ns)   --->   "%sext_ln351 = sext i9 %sub_ln352" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:351]   --->   Operation 82 'sext' 'sext_ln351' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 83 [3/3] (1.05ns) (grouped into DSP with root node add_ln353)   --->   "%mul_ln353 = mul i16 %zext_ln351, i16 %sext_ln351" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 83 'mul' 'mul_ln353' <Predicate = true> <Delay = 1.05> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_3 : Operation 84 [1/1] (0.00ns)   --->   "%zext_ln352_2 = zext i8 %p_out1_load" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 84 'zext' 'zext_ln352_2' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 85 [1/1] (0.00ns)   --->   "%zext_ln352_3 = zext i8 %empty_92" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 85 'zext' 'zext_ln352_3' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 86 [1/1] (1.91ns)   --->   "%sub_ln352_1 = sub i9 %zext_ln352_2, i9 %zext_ln352_3" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 86 'sub' 'sub_ln352_1' <Predicate = true> <Delay = 1.91> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.91> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 87 [1/1] (0.00ns)   --->   "%sext_ln351_1 = sext i9 %sub_ln352_1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:351]   --->   Operation 87 'sext' 'sext_ln351_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 88 [3/3] (1.05ns) (grouped into DSP with root node add_ln353_1)   --->   "%mul_ln353_1 = mul i16 %zext_ln351, i16 %sext_ln351_1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 88 'mul' 'mul_ln353_1' <Predicate = true> <Delay = 1.05> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_3 : Operation 89 [1/1] (0.00ns)   --->   "%zext_ln352_4 = zext i8 %p_out_load" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 89 'zext' 'zext_ln352_4' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 90 [1/1] (0.00ns)   --->   "%zext_ln352_5 = zext i8 %empty_91" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 90 'zext' 'zext_ln352_5' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 91 [1/1] (1.91ns)   --->   "%sub_ln352_2 = sub i9 %zext_ln352_4, i9 %zext_ln352_5" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:352]   --->   Operation 91 'sub' 'sub_ln352_2' <Predicate = true> <Delay = 1.91> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.91> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 92 [1/1] (0.00ns)   --->   "%sext_ln351_2 = sext i9 %sub_ln352_2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:351]   --->   Operation 92 'sext' 'sext_ln351_2' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 93 [3/3] (1.05ns) (grouped into DSP with root node add_ln353_2)   --->   "%mul_ln353_2 = mul i16 %zext_ln351, i16 %sext_ln351_2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 93 'mul' 'mul_ln353_2' <Predicate = true> <Delay = 1.05> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+
+State 4 <SV = 3> <Delay = 1.05>
+ST_4 : Operation 94 [2/3] (1.05ns) (grouped into DSP with root node add_ln353)   --->   "%mul_ln353 = mul i16 %zext_ln351, i16 %sext_ln351" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 94 'mul' 'mul_ln353' <Predicate = true> <Delay = 1.05> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_4 : Operation 95 [2/3] (1.05ns) (grouped into DSP with root node add_ln353_1)   --->   "%mul_ln353_1 = mul i16 %zext_ln351, i16 %sext_ln351_1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 95 'mul' 'mul_ln353_1' <Predicate = true> <Delay = 1.05> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_4 : Operation 96 [2/3] (1.05ns) (grouped into DSP with root node add_ln353_2)   --->   "%mul_ln353_2 = mul i16 %zext_ln351, i16 %sext_ln351_2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 96 'mul' 'mul_ln353_2' <Predicate = true> <Delay = 1.05> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+
+State 5 <SV = 4> <Delay = 2.10>
+ST_5 : Operation 97 [1/1] (0.00ns)   --->   "%shl_ln = bitconcatenate i16 @_ssdm_op_BitConcatenate.i16.i8.i8, i8 %empty_93, i8 0" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 97 'bitconcatenate' 'shl_ln' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 98 [1/3] (0.00ns) (grouped into DSP with root node add_ln353)   --->   "%mul_ln353 = mul i16 %zext_ln351, i16 %sext_ln351" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 98 'mul' 'mul_ln353' <Predicate = true> <Delay = 0.00> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 99 [2/2] (2.10ns) (root node of the DSP)   --->   "%add_ln353 = add i16 %mul_ln353, i16 %shl_ln" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 99 'add' 'add_ln353' <Predicate = true> <Delay = 2.10> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 100 [1/1] (0.00ns)   --->   "%shl_ln353_1 = bitconcatenate i16 @_ssdm_op_BitConcatenate.i16.i8.i8, i8 %empty_92, i8 0" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 100 'bitconcatenate' 'shl_ln353_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 101 [1/3] (0.00ns) (grouped into DSP with root node add_ln353_1)   --->   "%mul_ln353_1 = mul i16 %zext_ln351, i16 %sext_ln351_1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 101 'mul' 'mul_ln353_1' <Predicate = true> <Delay = 0.00> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 102 [2/2] (2.10ns) (root node of the DSP)   --->   "%add_ln353_1 = add i16 %mul_ln353_1, i16 %shl_ln353_1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 102 'add' 'add_ln353_1' <Predicate = true> <Delay = 2.10> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 103 [1/1] (0.00ns)   --->   "%shl_ln353_2 = bitconcatenate i16 @_ssdm_op_BitConcatenate.i16.i8.i8, i8 %empty_91, i8 0" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 103 'bitconcatenate' 'shl_ln353_2' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 104 [1/3] (0.00ns) (grouped into DSP with root node add_ln353_2)   --->   "%mul_ln353_2 = mul i16 %zext_ln351, i16 %sext_ln351_2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 104 'mul' 'mul_ln353_2' <Predicate = true> <Delay = 0.00> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 105 [2/2] (2.10ns) (root node of the DSP)   --->   "%add_ln353_2 = add i16 %mul_ln353_2, i16 %shl_ln353_2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 105 'add' 'add_ln353_2' <Predicate = true> <Delay = 2.10> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 115 [1/1] (1.58ns)   --->   "%ret_ln0 = ret"   --->   Operation 115 'ret' 'ret_ln0' <Predicate = (icmp_ln316)> <Delay = 1.58>
+
+State 6 <SV = 5> <Delay = 5.73>
+ST_6 : Operation 106 [1/2] (2.10ns) (root node of the DSP)   --->   "%add_ln353 = add i16 %mul_ln353, i16 %shl_ln" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 106 'add' 'add_ln353' <Predicate = true> <Delay = 2.10> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_6 : Operation 107 [1/1] (0.00ns)   --->   "%trunc_ln2 = partselect i8 @_ssdm_op_PartSelect.i8.i16.i32.i32, i16 %add_ln353, i32 8, i32 15" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:350]   --->   Operation 107 'partselect' 'trunc_ln2' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 108 [1/2] (2.10ns) (root node of the DSP)   --->   "%add_ln353_1 = add i16 %mul_ln353_1, i16 %shl_ln353_1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 108 'add' 'add_ln353_1' <Predicate = true> <Delay = 2.10> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_6 : Operation 109 [1/1] (0.00ns)   --->   "%tmp_1 = partselect i8 @_ssdm_op_PartSelect.i8.i16.i32.i32, i16 %add_ln353_1, i32 8, i32 15" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:356]   --->   Operation 109 'partselect' 'tmp_1' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 110 [1/2] (2.10ns) (root node of the DSP)   --->   "%add_ln353_2 = add i16 %mul_ln353_2, i16 %shl_ln353_2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353]   --->   Operation 110 'add' 'add_ln353_2' <Predicate = true> <Delay = 2.10> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 2.15> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_6 : Operation 111 [1/1] (0.00ns)   --->   "%trunc_ln3 = partselect i8 @_ssdm_op_PartSelect.i8.i16.i32.i32, i16 %add_ln353_2, i32 8, i32 15" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:356]   --->   Operation 111 'partselect' 'trunc_ln3' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 112 [1/1] (0.00ns)   --->   "%or_ln356_3 = bitconcatenate i24 @_ssdm_op_BitConcatenate.i24.i8.i8.i8, i8 %trunc_ln3, i8 %tmp_1, i8 %trunc_ln2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:356]   --->   Operation 112 'bitconcatenate' 'or_ln356_3' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 113 [1/1] (3.63ns)   --->   "%write_ln356 = write void @_ssdm_op_Write.ap_fifo.volatile.i24P0A, i24 %outLayer1, i24 %or_ln356_3" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:356]   --->   Operation 113 'write' 'write_ln356' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 24> <Depth = 2> <FIFO>
+ST_6 : Operation 114 [1/1] (0.00ns)   --->   "%br_ln316 = br void %for.body55" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316]   --->   Operation 114 'br' 'br_ln316' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 13.468ns, clock uncertainty: 3.636ns.
+
+ <State 1>: 6.261ns
+The critical path consists of the following:
+	'store' operation 0 bit ('store_ln286', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:286) of constant 0 on local variable 'x', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:286 [40]  (1.588 ns)
+	'load' operation 11 bit ('x', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:316) on local variable 'x', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:286 [43]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln332', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:332) [66]  (2.107 ns)
+	'and' operation 1 bit ('and_ln330_3', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:330) [70]  (0.978 ns)
+	multiplexor before 'phi' operation 8 bit ('empty_90', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:338) with incoming values : ('srcLayer1Alphax_read', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:338) [83]  (1.588 ns)
+
+ <State 2>: 3.803ns
+The critical path consists of the following:
+	fifo read operation ('srcLayer1Alphax_read', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:338) on port 'srcLayer1Alphax' (C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:338) [77]  (3.803 ns)
+
+ <State 3>: 8.283ns
+The critical path consists of the following:
+	'phi' operation 8 bit ('empty_90', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:338) with incoming values : ('srcLayer1Alphax_read', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:338) [83]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln345', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:345) [87]  (1.915 ns)
+	'select' operation 9 bit ('ppalpha', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:345) [89]  (0.968 ns)
+	'mul' operation 17 bit ('mul_ln346', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:346) [91]  (4.350 ns)
+	'mul' operation 16 bit of DSP[100] ('mul_ln353', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353) [99]  (1.050 ns)
+
+ <State 4>: 1.050ns
+The critical path consists of the following:
+	'mul' operation 16 bit of DSP[100] ('mul_ln353', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353) [99]  (1.050 ns)
+
+ <State 5>: 2.100ns
+The critical path consists of the following:
+	'add' operation 16 bit of DSP[100] ('add_ln353', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353) [100]  (2.100 ns)
+
+ <State 6>: 5.734ns
+The critical path consists of the following:
+	'add' operation 16 bit of DSP[100] ('add_ln353', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:353) [100]  (2.100 ns)
+	fifo write operation ('write_ln356', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:356) on port 'outLayer1' (C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_mix_0_0_synth_1/prj/sol/.autopilot/db/v_mix.cpp:356) [119]  (3.634 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

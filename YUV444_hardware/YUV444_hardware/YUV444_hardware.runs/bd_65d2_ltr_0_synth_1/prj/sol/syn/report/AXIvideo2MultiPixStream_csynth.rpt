@@ -1,0 +1,201 @@
+
+
+================================================================
+== Vitis HLS Report for 'AXIvideo2MultiPixStream'
+================================================================
+* Date:           Thu Dec 11 22:00:21 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  5.445 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+--------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval   | Pipeline|
+    |   min   |   max   |    min    |    max    | min |   max  |   Type  |
+    +---------+---------+-----------+-----------+-----+--------+---------+
+    |        6|   928806|  80.808 ns|  12.509 ms|    6|  928806|       no|
+    +---------+---------+-----------+-----------+-----+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        +-----------------------------------------------------------------+------------------------------------------------------+---------+---------+-----------+-----------+-----+------+-----------------------------------------------+
+        |                                                                 |                                                      |  Latency (cycles) |   Latency (absolute)  |  Interval  |                    Pipeline                   |
+        |                             Instance                            |                        Module                        |   min   |   max   |    min    |    max    | min |  max |                      Type                     |
+        +-----------------------------------------------------------------+------------------------------------------------------+---------+---------+-----------+-----------+-----+------+-----------------------------------------------+
+        |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start_fu_144  |AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start  |        2|        2|  26.936 ns|  26.936 ns|    1|     1|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_AXIvideo2MultiPixStream_Pipeline_loop_width_fu_164           |AXIvideo2MultiPixStream_Pipeline_loop_width           |        2|     1282|  26.936 ns|  17.266 us|    1|  1281|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol_fu_193    |AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol    |        2|        2|  26.936 ns|  26.936 ns|    1|     1|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_reg_unsigned_short_s_fu_220                                  |reg_unsigned_short_s                                  |        1|        1|  13.468 ns|  13.468 ns|    1|     1|                                            yes|
+        |grp_reg_unsigned_short_s_fu_239                                  |reg_unsigned_short_s                                  |        1|        1|  13.468 ns|  13.468 ns|    1|     1|                                            yes|
+        +-----------------------------------------------------------------+------------------------------------------------------+---------+---------+-----------+-----------+-----+------+-----------------------------------------------+
+
+        * Loop: 
+        +---------------+---------+---------+-----------+-----------+-----------+---------+----------+
+        |               |  Latency (cycles) | Iteration |  Initiation Interval  |   Trip  |          |
+        |   Loop Name   |   min   |   max   |  Latency  |  achieved |   target  |  Count  | Pipelined|
+        +---------------+---------+---------+-----------+-----------+-----------+---------+----------+
+        |- loop_height  |        0|   928800|  10 ~ 1290|          -|          -|  0 ~ 720|        no|
+        +---------------+---------+---------+-----------+-----------+-----------+---------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     69|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|      76|    264|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|    142|    -|
+|Register         |        -|    -|      90|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|     166|    475|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +-----------------------------------------------------------------+------------------------------------------------------+---------+----+----+-----+-----+
+    |                             Instance                            |                        Module                        | BRAM_18K| DSP| FF | LUT | URAM|
+    +-----------------------------------------------------------------+------------------------------------------------------+---------+----+----+-----+-----+
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol_fu_193    |AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol    |        0|   0|   4|   52|    0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start_fu_144  |AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start  |        0|   0|   4|   38|    0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_width_fu_164           |AXIvideo2MultiPixStream_Pipeline_loop_width           |        0|   0|  42|  170|    0|
+    |grp_reg_unsigned_short_s_fu_220                                  |reg_unsigned_short_s                                  |        0|   0|  13|    2|    0|
+    |grp_reg_unsigned_short_s_fu_239                                  |reg_unsigned_short_s                                  |        0|   0|  13|    2|    0|
+    +-----------------------------------------------------------------+------------------------------------------------------+---------+----+----+-----+-----+
+    |Total                                                            |                                                      |        0|   0|  76|  264|    0|
+    +-----------------------------------------------------------------+------------------------------------------------------+---------+----+----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +------------------------+----------+----+---+----+------------+------------+
+    |      Variable Name     | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +------------------------+----------+----+---+----+------------+------------+
+    |i_4_fu_273_p2           |         +|   0|  0|  13|          10|           1|
+    |and_ln353_fu_283_p2     |       and|   0|  0|   2|           1|           1|
+    |cmp10399_fu_247_p2      |      icmp|   0|  0|  12|          11|           1|
+    |cond_fu_253_p2          |      icmp|   0|  0|  23|          16|           1|
+    |icmp_ln310_fu_268_p2    |      icmp|   0|  0|  13|          10|          10|
+    |ap_block_state1         |        or|   0|  0|   2|           1|           1|
+    |select_ln353_fu_301_p3  |    select|   0|  0|   2|           1|           1|
+    |xor_ln353_fu_259_p2     |       xor|   0|  0|   2|           1|           2|
+    +------------------------+----------+----+---+----+------------+------------+
+    |Total                   |          |   0|  0|  69|          51|          18|
+    +------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------------------+----+-----------+-----+-----------+
+    |               Name               | LUT| Input Size| Bits| Total Bits|
+    +----------------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                         |  59|         11|    1|         11|
+    |ap_done                           |   9|          2|    1|          2|
+    |axi_data_13_fu_80                 |   9|          2|   24|         48|
+    |axi_last_2_reg_134                |   9|          2|    1|          2|
+    |i_fu_84                           |   9|          2|   10|         20|
+    |real_start                        |   9|          2|    1|          2|
+    |s_axis_video_TREADY_int_regslice  |  20|          4|    1|          4|
+    |sof_reg_122                       |   9|          2|    1|          2|
+    |srcYUV_write                      |   9|          2|    1|          2|
+    +----------------------------------+----+-----------+-----+-----------+
+    |Total                             | 142|         29|   41|         93|
+    +----------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                     Name                                     | FF | LUT| Bits| Const Bits|
+    +------------------------------------------------------------------------------+----+----+-----+-----------+
+    |and_ln353_reg_389                                                             |   1|   0|    1|          0|
+    |ap_CS_fsm                                                                     |  10|   0|   10|          0|
+    |ap_done_reg                                                                   |   1|   0|    1|          0|
+    |axi_data_13_fu_80                                                             |  24|   0|   24|          0|
+    |axi_last_2_reg_134                                                            |   1|   0|    1|          0|
+    |axi_last_4_loc_fu_88                                                          |   1|   0|    1|          0|
+    |cmp10399_reg_368                                                              |   1|   0|    1|          0|
+    |cols_reg_360                                                                  |  11|   0|   11|          0|
+    |cond_reg_373                                                                  |   1|   0|    1|          0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol_fu_193_ap_start_reg    |   1|   0|    1|          0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start_fu_144_ap_start_reg  |   1|   0|    1|          0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_width_fu_164_ap_start_reg           |   1|   0|    1|          0|
+    |grp_reg_unsigned_short_s_fu_239_ap_start_reg                                  |   1|   0|    1|          0|
+    |i_fu_84                                                                       |  10|   0|   10|          0|
+    |select_ln353_reg_400                                                          |   1|   0|    1|          0|
+    |sof_reg_122                                                                   |   1|   0|    1|          0|
+    |start_once_reg                                                                |   1|   0|    1|          0|
+    |trunc_ln292_1_reg_355                                                         |  10|   0|   10|          0|
+    |trunc_ln293_reg_350                                                           |  11|   0|   11|          0|
+    |xor_ln353_reg_378                                                             |   1|   0|    1|          0|
+    +------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                         |  90|   0|   90|          0|
+    +------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------+-----+-----+------------+-------------------------+--------------+
+|       RTL Ports       | Dir | Bits|  Protocol  |      Source Object      |    C Type    |
++-----------------------+-----+-----+------------+-------------------------+--------------+
+|ap_clk                 |   in|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_rst                 |   in|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_start               |   in|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|start_full_n           |   in|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_done                |  out|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_continue            |   in|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_idle                |  out|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_ready               |  out|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|start_out              |  out|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|start_write            |  out|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|s_axis_video_TDATA     |   in|   24|        axis|    s_axis_video_V_data_V|       pointer|
+|s_axis_video_TVALID    |   in|    1|        axis|    s_axis_video_V_dest_V|       pointer|
+|s_axis_video_TREADY    |  out|    1|        axis|    s_axis_video_V_dest_V|       pointer|
+|s_axis_video_TDEST     |   in|    1|        axis|    s_axis_video_V_dest_V|       pointer|
+|s_axis_video_TKEEP     |   in|    3|        axis|    s_axis_video_V_keep_V|       pointer|
+|s_axis_video_TSTRB     |   in|    3|        axis|    s_axis_video_V_strb_V|       pointer|
+|s_axis_video_TUSER     |   in|    1|        axis|    s_axis_video_V_user_V|       pointer|
+|s_axis_video_TLAST     |   in|    1|        axis|    s_axis_video_V_last_V|       pointer|
+|s_axis_video_TID       |   in|    1|        axis|      s_axis_video_V_id_V|       pointer|
+|srcYUV_din             |  out|   24|     ap_fifo|                   srcYUV|       pointer|
+|srcYUV_num_data_valid  |   in|    5|     ap_fifo|                   srcYUV|       pointer|
+|srcYUV_fifo_cap        |   in|    5|     ap_fifo|                   srcYUV|       pointer|
+|srcYUV_full_n          |   in|    1|     ap_fifo|                   srcYUV|       pointer|
+|srcYUV_write           |  out|    1|     ap_fifo|                   srcYUV|       pointer|
+|height                 |   in|   16|     ap_none|                   height|       pointer|
+|width                  |   in|   16|     ap_none|                    width|       pointer|
+|video_format           |   in|   16|     ap_none|             video_format|       pointer|
++-----------------------+-----+-----+------------+-------------------------+--------------+
+

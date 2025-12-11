@@ -1,0 +1,253 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'vscale_core_polyphase'" level="0">
+<item name = "Date">Thu Dec 11 22:01:09 2025
+</item>
+<item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
+<item name = "Project">prj</item>
+<item name = "Solution">sol (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">13.47 ns, 9.815 ns, 3.64 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">389, 937814, 5.239 us, 12.630 ms, 389, 937814, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_vscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap_fu_209">vscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap, 387, 387, 5.212 us, 5.212 us, 385, 385, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227">vscale_core_polyphase_Pipeline_loop_width_for_procpix, 2, 1290, 26.936 ns, 17.374 us, 1, 1281, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- loop_height">0, 937425, 5 ~ 1293, -, -, 0 ~ 725, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 586, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">18, 18, 1144, 1014, 0</column>
+<column name="Memory">-, -, 96, 96, -</column>
+<column name="Multiplexer">-, -, 0, 397, -</column>
+<column name="Register">-, -, 212, -, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">6, 8, 1, 3, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="grp_vscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap_fu_209">vscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap, 0, 0, 34, 148, 0</column>
+<column name="grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227">vscale_core_polyphase_Pipeline_loop_width_for_procpix, 18, 18, 1110, 866, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="FiltCoeff_U">vscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W, 0, 16, 16, 0, 64, 16, 1, 1024</column>
+<column name="FiltCoeff_1_U">vscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W, 0, 16, 16, 0, 64, 16, 1, 1024</column>
+<column name="FiltCoeff_2_U">vscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W, 0, 16, 16, 0, 64, 16, 1, 1024</column>
+<column name="FiltCoeff_3_U">vscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W, 0, 16, 16, 0, 64, 16, 1, 1024</column>
+<column name="FiltCoeff_4_U">vscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W, 0, 16, 16, 0, 64, 16, 1, 1024</column>
+<column name="FiltCoeff_5_U">vscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W, 0, 16, 16, 0, 64, 16, 1, 1024</column>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="PixArrayLoc_1_fu_356_p2">+, 0, 0, 23, 16, 1</column>
+<column name="WriteLocNext_fu_416_p2">+, 0, 0, 39, 32, 1</column>
+<column name="YLoopSize_fu_282_p2">+, 0, 0, 13, 10, 2</column>
+<column name="add119_fu_508_p2">+, 0, 0, 24, 17, 2</column>
+<column name="offset_1_fu_362_p2">+, 0, 0, 39, 32, 18</column>
+<column name="offset_4_fu_411_p2">+, 0, 0, 39, 32, 32</column>
+<column name="y_2_fu_302_p2">+, 0, 0, 13, 10, 1</column>
+<column name="OutputWriteEn_1_fu_470_p2">and, 0, 0, 2, 1, 1</column>
+<column name="OutputWriteEn_fu_405_p2">and, 0, 0, 2, 1, 1</column>
+<column name="GetNewLine_1_fu_350_p2">icmp, 0, 0, 23, 16, 1</column>
+<column name="cmp121_fu_514_p2">icmp, 0, 0, 24, 17, 17</column>
+<column name="cmp161_fu_519_p2">icmp, 0, 0, 13, 10, 1</column>
+<column name="icmp119_fu_494_p2">icmp, 0, 0, 15, 8, 1</column>
+<column name="icmp_ln225_fu_272_p2">icmp, 0, 0, 13, 10, 10</column>
+<column name="icmp_ln259_fu_297_p2">icmp, 0, 0, 13, 10, 10</column>
+<column name="icmp_ln267_fu_320_p2">icmp, 0, 0, 13, 10, 2</column>
+<column name="icmp_ln286_1_fu_400_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="icmp_ln286_fu_394_p2">icmp, 0, 0, 23, 16, 1</column>
+<column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
+<column name="brmerge_fu_525_p2">or, 0, 0, 2, 1, 1</column>
+<column name="GetNewLine_2_fu_476_p3">select, 0, 0, 2, 1, 1</column>
+<column name="PhaseV_1_fu_446_p3">select, 0, 0, 8, 1, 8</column>
+<column name="PixArrayLoc_2_fu_462_p3">select, 0, 0, 16, 1, 16</column>
+<column name="PixArrayLoc_3_fu_376_p3">select, 0, 0, 16, 1, 16</column>
+<column name="TotalLines_fu_276_p3">select, 0, 0, 10, 1, 10</column>
+<column name="WriteLocNext_1_fu_430_p3">select, 0, 0, 32, 1, 32</column>
+<column name="WriteLocNext_2_fu_454_p3">select, 0, 0, 32, 1, 32</column>
+<column name="offset_2_fu_368_p3">select, 0, 0, 32, 1, 32</column>
+<column name="offset_3_fu_438_p3">select, 0, 0, 32, 1, 32</column>
+<column name="offset_5_fu_422_p3">select, 0, 0, 32, 1, 32</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="FiltCoeff_1_address0">14, 3, 6, 18</column>
+<column name="FiltCoeff_1_ce0">14, 3, 1, 3</column>
+<column name="FiltCoeff_1_we0">9, 2, 1, 2</column>
+<column name="FiltCoeff_2_address0">14, 3, 6, 18</column>
+<column name="FiltCoeff_2_ce0">14, 3, 1, 3</column>
+<column name="FiltCoeff_2_we0">9, 2, 1, 2</column>
+<column name="FiltCoeff_3_address0">14, 3, 6, 18</column>
+<column name="FiltCoeff_3_ce0">14, 3, 1, 3</column>
+<column name="FiltCoeff_3_we0">9, 2, 1, 2</column>
+<column name="FiltCoeff_4_address0">14, 3, 6, 18</column>
+<column name="FiltCoeff_4_ce0">14, 3, 1, 3</column>
+<column name="FiltCoeff_4_we0">9, 2, 1, 2</column>
+<column name="FiltCoeff_5_address0">14, 3, 6, 18</column>
+<column name="FiltCoeff_5_ce0">14, 3, 1, 3</column>
+<column name="FiltCoeff_5_we0">9, 2, 1, 2</column>
+<column name="FiltCoeff_address0">14, 3, 6, 18</column>
+<column name="FiltCoeff_ce0">14, 3, 1, 3</column>
+<column name="FiltCoeff_we0">9, 2, 1, 2</column>
+<column name="GetNewLine_reg_198">9, 2, 1, 2</column>
+<column name="HeightIn_blk_n">9, 2, 1, 2</column>
+<column name="HeightOut_blk_n">9, 2, 1, 2</column>
+<column name="HwReg_HeightOut_c_blk_n">9, 2, 1, 2</column>
+<column name="HwReg_Width_c_blk_n">9, 2, 1, 2</column>
+<column name="LineRate_blk_n">9, 2, 1, 2</column>
+<column name="OutYUV_write">9, 2, 1, 2</column>
+<column name="PhaseV_fu_118">9, 2, 8, 16</column>
+<column name="PixArrayLoc_fu_126">9, 2, 16, 32</column>
+<column name="SrcYUV422_read">9, 2, 1, 2</column>
+<column name="Width_blk_n">9, 2, 1, 2</column>
+<column name="WriteLoc_fu_122">9, 2, 32, 64</column>
+<column name="ap_NS_fsm">31, 6, 1, 6</column>
+<column name="ap_done">9, 2, 1, 2</column>
+<column name="offset_fu_114">9, 2, 32, 64</column>
+<column name="real_start">9, 2, 1, 2</column>
+<column name="y_fu_130">9, 2, 10, 20</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="GetNewLine_2_reg_638">1, 0, 1, 0</column>
+<column name="GetNewLine_reg_198">1, 0, 1, 0</column>
+<column name="InLines_cast_reg_620">10, 0, 17, 7</column>
+<column name="InLines_reg_603">10, 0, 10, 0</column>
+<column name="InPixels_reg_598">11, 0, 11, 0</column>
+<column name="OutLines_reg_591">10, 0, 10, 0</column>
+<column name="OutputWriteEn_1_reg_633">1, 0, 1, 0</column>
+<column name="PhaseV_fu_118">8, 0, 8, 0</column>
+<column name="PixArrayLoc_fu_126">16, 0, 16, 0</column>
+<column name="Rate_reg_610">32, 0, 32, 0</column>
+<column name="WriteLoc_fu_122">32, 0, 32, 0</column>
+<column name="YLoopSize_reg_615">10, 0, 10, 0</column>
+<column name="ap_CS_fsm">5, 0, 5, 0</column>
+<column name="ap_done_reg">1, 0, 1, 0</column>
+<column name="brmerge_reg_658">1, 0, 1, 0</column>
+<column name="cmp121_reg_648">1, 0, 1, 0</column>
+<column name="cmp161_reg_653">1, 0, 1, 0</column>
+<column name="conv47_reg_625">10, 0, 32, 22</column>
+<column name="empty_reg_643">6, 0, 6, 0</column>
+<column name="grp_vscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap_fu_209_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227_ap_start_reg">1, 0, 1, 0</column>
+<column name="offset_fu_114">32, 0, 32, 0</column>
+<column name="start_once_reg">1, 0, 1, 0</column>
+<column name="y_fu_130">10, 0, 10, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="start_full_n">in, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="ap_continue">in, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="start_out">out, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="start_write">out, 1, ap_ctrl_hs, vscale_core_polyphase, return value</column>
+<column name="SrcYUV422_dout">in, 24, ap_fifo, SrcYUV422, pointer</column>
+<column name="SrcYUV422_num_data_valid">in, 5, ap_fifo, SrcYUV422, pointer</column>
+<column name="SrcYUV422_fifo_cap">in, 5, ap_fifo, SrcYUV422, pointer</column>
+<column name="SrcYUV422_empty_n">in, 1, ap_fifo, SrcYUV422, pointer</column>
+<column name="SrcYUV422_read">out, 1, ap_fifo, SrcYUV422, pointer</column>
+<column name="HeightIn_dout">in, 10, ap_fifo, HeightIn, pointer</column>
+<column name="HeightIn_num_data_valid">in, 3, ap_fifo, HeightIn, pointer</column>
+<column name="HeightIn_fifo_cap">in, 3, ap_fifo, HeightIn, pointer</column>
+<column name="HeightIn_empty_n">in, 1, ap_fifo, HeightIn, pointer</column>
+<column name="HeightIn_read">out, 1, ap_fifo, HeightIn, pointer</column>
+<column name="Width_dout">in, 11, ap_fifo, Width, pointer</column>
+<column name="Width_num_data_valid">in, 3, ap_fifo, Width, pointer</column>
+<column name="Width_fifo_cap">in, 3, ap_fifo, Width, pointer</column>
+<column name="Width_empty_n">in, 1, ap_fifo, Width, pointer</column>
+<column name="Width_read">out, 1, ap_fifo, Width, pointer</column>
+<column name="HeightOut_dout">in, 10, ap_fifo, HeightOut, pointer</column>
+<column name="HeightOut_num_data_valid">in, 3, ap_fifo, HeightOut, pointer</column>
+<column name="HeightOut_fifo_cap">in, 3, ap_fifo, HeightOut, pointer</column>
+<column name="HeightOut_empty_n">in, 1, ap_fifo, HeightOut, pointer</column>
+<column name="HeightOut_read">out, 1, ap_fifo, HeightOut, pointer</column>
+<column name="LineRate_dout">in, 32, ap_fifo, LineRate, pointer</column>
+<column name="LineRate_num_data_valid">in, 3, ap_fifo, LineRate, pointer</column>
+<column name="LineRate_fifo_cap">in, 3, ap_fifo, LineRate, pointer</column>
+<column name="LineRate_empty_n">in, 1, ap_fifo, LineRate, pointer</column>
+<column name="LineRate_read">out, 1, ap_fifo, LineRate, pointer</column>
+<column name="vfltCoeff_address0">out, 9, ap_memory, vfltCoeff, array</column>
+<column name="vfltCoeff_ce0">out, 1, ap_memory, vfltCoeff, array</column>
+<column name="vfltCoeff_q0">in, 16, ap_memory, vfltCoeff, array</column>
+<column name="OutYUV_din">out, 24, ap_fifo, OutYUV, pointer</column>
+<column name="OutYUV_num_data_valid">in, 5, ap_fifo, OutYUV, pointer</column>
+<column name="OutYUV_fifo_cap">in, 5, ap_fifo, OutYUV, pointer</column>
+<column name="OutYUV_full_n">in, 1, ap_fifo, OutYUV, pointer</column>
+<column name="OutYUV_write">out, 1, ap_fifo, OutYUV, pointer</column>
+<column name="HwReg_Width_c_din">out, 11, ap_fifo, HwReg_Width_c, pointer</column>
+<column name="HwReg_Width_c_num_data_valid">in, 3, ap_fifo, HwReg_Width_c, pointer</column>
+<column name="HwReg_Width_c_fifo_cap">in, 3, ap_fifo, HwReg_Width_c, pointer</column>
+<column name="HwReg_Width_c_full_n">in, 1, ap_fifo, HwReg_Width_c, pointer</column>
+<column name="HwReg_Width_c_write">out, 1, ap_fifo, HwReg_Width_c, pointer</column>
+<column name="HwReg_HeightOut_c_din">out, 10, ap_fifo, HwReg_HeightOut_c, pointer</column>
+<column name="HwReg_HeightOut_c_num_data_valid">in, 3, ap_fifo, HwReg_HeightOut_c, pointer</column>
+<column name="HwReg_HeightOut_c_fifo_cap">in, 3, ap_fifo, HwReg_HeightOut_c, pointer</column>
+<column name="HwReg_HeightOut_c_full_n">in, 1, ap_fifo, HwReg_HeightOut_c, pointer</column>
+<column name="HwReg_HeightOut_c_write">out, 1, ap_fifo, HwReg_HeightOut_c, pointer</column>
+</table>
+</item>
+</section>
+</profile>

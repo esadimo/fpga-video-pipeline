@@ -1,0 +1,230 @@
+
+
+================================================================
+== Vitis HLS Report for 'hscale_core_polyphase'
+================================================================
+* Date:           Thu Dec 11 22:01:39 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  9.815 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+--------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval   | Pipeline|
+    |   min   |   max   |    min    |    max    | min |   max  |   Type  |
+    +---------+---------+-----------+-----------+-----+--------+---------+
+    |      981|   937109|  13.212 us|  12.621 ms|  981|  937109|       no|
+    +---------+---------+-----------+-----------+-----+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        +-------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+        |                                                                                     |                                                                          |  Latency (cycles) |  Latency (absolute)  |  Interval  |                    Pipeline                   |
+        |                                       Instance                                      |                                  Module                                  |   min   |   max   |    min   |    max    | min |  max |                      Type                     |
+        +-------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+        |grp_hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap_fu_214  |hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap  |      387|      387|  5.212 us|   5.212 us|  385|   385|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_hscale_core_polyphase_Pipeline_loop_width_fu_232                                 |hscale_core_polyphase_Pipeline_loop_width                                 |       35|     1299|  0.471 us|  17.495 us|   22|  1286|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +-------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+
+        * Loop: 
+        +---------------+---------+---------+-----------+-----------+-----------+----------+----------+
+        |               |  Latency (cycles) | Iteration |  Initiation Interval  |   Trip   |          |
+        |   Loop Name   |   min   |   max   |  Latency  |  achieved |   target  |   Count  | Pipelined|
+        +---------------+---------+---------+-----------+-----------+-----------+----------+----------+
+        |- loop_height  |      592|   936720|  37 ~ 1301|          -|          -|  16 ~ 720|        no|
+        +---------------+---------+---------+-----------+-----------+-----------+----------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     91|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|   18|    1381|   1944|    -|
+|Memory           |        -|    -|      96|     96|    -|
+|Multiplexer      |        -|    -|       0|    283|    -|
+|Register         |        -|    -|     241|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|   18|    1718|   2414|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    8|       1|      4|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+------+------+-----+
+    |                                       Instance                                      |                                  Module                                  | BRAM_18K| DSP|  FF  |  LUT | URAM|
+    +-------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+------+------+-----+
+    |grp_hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap_fu_214  |hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap  |        0|   0|    34|   148|    0|
+    |grp_hscale_core_polyphase_Pipeline_loop_width_fu_232                                 |hscale_core_polyphase_Pipeline_loop_width                                 |        0|  18|  1347|  1796|    0|
+    +-------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+------+------+-----+
+    |Total                                                                                |                                                                          |        0|  18|  1381|  1944|    0|
+    +-------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +---------------+----------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |     Memory    |                       Module                       | BRAM_18K| FF | LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +---------------+----------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |FiltCoeff_U    |hscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W  |        0|  16|  16|    0|    64|   16|     1|         1024|
+    |FiltCoeff_1_U  |hscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W  |        0|  16|  16|    0|    64|   16|     1|         1024|
+    |FiltCoeff_2_U  |hscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W  |        0|  16|  16|    0|    64|   16|     1|         1024|
+    |FiltCoeff_3_U  |hscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W  |        0|  16|  16|    0|    64|   16|     1|         1024|
+    |FiltCoeff_4_U  |hscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W  |        0|  16|  16|    0|    64|   16|     1|         1024|
+    |FiltCoeff_5_U  |hscale_core_polyphase_FiltCoeff_RAM_1P_LUTRAM_1R1W  |        0|  16|  16|    0|    64|   16|     1|         1024|
+    +---------------+----------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |Total          |                                                    |        0|  96|  96|    0|   384|   96|     6|         6144|
+    +---------------+----------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +------------------------+----------+----+---+----+------------+------------+
+    |      Variable Name     | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +------------------------+----------+----+---+----+------------+------------+
+    |LoopSize_fu_302_p2      |         +|   0|  0|  12|          11|           3|
+    |add_ln682_fu_308_p2     |         +|   0|  0|  12|          11|           3|
+    |y_4_fu_322_p2           |         +|   0|  0|  13|          10|           1|
+    |icmp_ln224_fu_284_p2    |      icmp|   0|  0|  23|          16|          16|
+    |icmp_ln682_fu_317_p2    |      icmp|   0|  0|  13|          10|          10|
+    |ap_block_state1         |        or|   0|  0|   2|           1|           1|
+    |select_ln645_fu_290_p3  |    select|   0|  0|  16|           1|          16|
+    +------------------------+----------+----+---+----+------------+------------+
+    |Total                   |          |   0|  0|  91|          60|          50|
+    +------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-----------------------+----+-----------+-----+-----------+
+    |          Name         | LUT| Input Size| Bits| Total Bits|
+    +-----------------------+----+-----------+-----+-----------+
+    |FiltCoeff_1_address0   |  14|          3|    6|         18|
+    |FiltCoeff_1_ce0        |  14|          3|    1|          3|
+    |FiltCoeff_1_we0        |   9|          2|    1|          2|
+    |FiltCoeff_2_address0   |  14|          3|    6|         18|
+    |FiltCoeff_2_ce0        |  14|          3|    1|          3|
+    |FiltCoeff_2_we0        |   9|          2|    1|          2|
+    |FiltCoeff_3_address0   |  14|          3|    6|         18|
+    |FiltCoeff_3_ce0        |  14|          3|    1|          3|
+    |FiltCoeff_3_we0        |   9|          2|    1|          2|
+    |FiltCoeff_4_address0   |  14|          3|    6|         18|
+    |FiltCoeff_4_ce0        |  14|          3|    1|          3|
+    |FiltCoeff_4_we0        |   9|          2|    1|          2|
+    |FiltCoeff_5_address0   |  14|          3|    6|         18|
+    |FiltCoeff_5_ce0        |  14|          3|    1|          3|
+    |FiltCoeff_5_we0        |   9|          2|    1|          2|
+    |FiltCoeff_address0     |  14|          3|    6|         18|
+    |FiltCoeff_ce0          |  14|          3|    1|          3|
+    |FiltCoeff_we0          |   9|          2|    1|          2|
+    |ap_NS_fsm              |  25|          5|    1|          5|
+    |ap_done                |   9|          2|    1|          2|
+    |stream_scaled_write    |   9|          2|    1|          2|
+    |stream_upsampled_read  |   9|          2|    1|          2|
+    |y_fu_72                |   9|          2|   10|         20|
+    +-----------------------+----+-----------+-----+-----------+
+    |Total                  | 283|         61|   62|        169|
+    +-----------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +--------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                               Name                                               | FF | LUT| Bits| Const Bits|
+    +--------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |LoopSize_reg_470                                                                                  |  11|   0|   11|          0|
+    |PixArray_0_0_val10_lcssa81_fu_88                                                                  |   8|   0|    8|          0|
+    |PixArray_0_1_val13_lcssa83_fu_92                                                                  |   8|   0|    8|          0|
+    |PixArray_0_2_val16_lcssa85_fu_96                                                                  |   8|   0|    8|          0|
+    |PixArray_1_0_val1_lcssa75_fu_76                                                                   |   8|   0|    8|          0|
+    |PixArray_1_1_val4_lcssa77_fu_80                                                                   |   8|   0|    8|          0|
+    |PixArray_1_2_val7_lcssa79_fu_84                                                                   |   8|   0|    8|          0|
+    |PixArray_2_0_val19_lcssa87_fu_100                                                                 |   8|   0|    8|          0|
+    |PixArray_2_1_val22_lcssa89_fu_104                                                                 |   8|   0|    8|          0|
+    |PixArray_2_2_val25_lcssa91_fu_108                                                                 |   8|   0|    8|          0|
+    |PixArray_3_0_val28_lcssa93_fu_112                                                                 |   8|   0|    8|          0|
+    |PixArray_3_1_val31_lcssa95_fu_116                                                                 |   8|   0|    8|          0|
+    |PixArray_3_2_val34_lcssa97_fu_120                                                                 |   8|   0|    8|          0|
+    |PixArray_4_0_val37_lcssa99_fu_124                                                                 |   8|   0|    8|          0|
+    |PixArray_4_1_val40_lcssa101_fu_128                                                                |   8|   0|    8|          0|
+    |PixArray_4_2_val43_lcssa103_fu_132                                                                |   8|   0|    8|          0|
+    |PixArray_5_0_val46_lcssa105_fu_136                                                                |   8|   0|    8|          0|
+    |PixArray_5_1_val49_lcssa107_fu_140                                                                |   8|   0|    8|          0|
+    |PixArray_5_2_val52_lcssa109_fu_144                                                                |   8|   0|    8|          0|
+    |PixArray_6_0_val55_lcssa111_fu_148                                                                |   8|   0|    8|          0|
+    |PixArray_6_1_val57_lcssa113_fu_152                                                                |   8|   0|    8|          0|
+    |PixArray_6_2_val59_lcssa115_fu_156                                                                |   8|   0|    8|          0|
+    |PixArray_7_0_val61_lcssa117_fu_160                                                                |   8|   0|    8|          0|
+    |PixArray_7_1_val64_lcssa119_fu_164                                                                |   8|   0|    8|          0|
+    |PixArray_7_2_val67_lcssa121_fu_168                                                                |   8|   0|    8|          0|
+    |add_ln682_reg_475                                                                                 |  11|   0|   11|          0|
+    |ap_CS_fsm                                                                                         |   4|   0|    4|          0|
+    |ap_done_reg                                                                                       |   1|   0|    1|          0|
+    |grp_hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap_fu_214_ap_start_reg  |   1|   0|    1|          0|
+    |grp_hscale_core_polyphase_Pipeline_loop_width_fu_232_ap_start_reg                                 |   1|   0|    1|          0|
+    |trunc_ln642_reg_460                                                                               |  10|   0|   10|          0|
+    |y_fu_72                                                                                           |  10|   0|   10|          0|
+    +--------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                                             | 241|   0|  241|          0|
+    +--------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------------------------+-----+-----+------------+-----------------------+--------------+
+|            RTL Ports            | Dir | Bits|  Protocol  |     Source Object     |    C Type    |
++---------------------------------+-----+-----+------------+-----------------------+--------------+
+|ap_clk                           |   in|    1|  ap_ctrl_hs|  hscale_core_polyphase|  return value|
+|ap_rst                           |   in|    1|  ap_ctrl_hs|  hscale_core_polyphase|  return value|
+|ap_start                         |   in|    1|  ap_ctrl_hs|  hscale_core_polyphase|  return value|
+|ap_done                          |  out|    1|  ap_ctrl_hs|  hscale_core_polyphase|  return value|
+|ap_continue                      |   in|    1|  ap_ctrl_hs|  hscale_core_polyphase|  return value|
+|ap_idle                          |  out|    1|  ap_ctrl_hs|  hscale_core_polyphase|  return value|
+|ap_ready                         |  out|    1|  ap_ctrl_hs|  hscale_core_polyphase|  return value|
+|stream_upsampled_dout            |   in|   24|     ap_fifo|       stream_upsampled|       pointer|
+|stream_upsampled_num_data_valid  |   in|    5|     ap_fifo|       stream_upsampled|       pointer|
+|stream_upsampled_fifo_cap        |   in|    5|     ap_fifo|       stream_upsampled|       pointer|
+|stream_upsampled_empty_n         |   in|    1|     ap_fifo|       stream_upsampled|       pointer|
+|stream_upsampled_read            |  out|    1|     ap_fifo|       stream_upsampled|       pointer|
+|Height                           |   in|   16|     ap_none|                 Height|       pointer|
+|WidthIn                          |   in|   16|     ap_none|                WidthIn|       pointer|
+|WidthOut                         |   in|   16|     ap_none|               WidthOut|       pointer|
+|hfltCoeff_address0               |  out|    9|   ap_memory|              hfltCoeff|         array|
+|hfltCoeff_ce0                    |  out|    1|   ap_memory|              hfltCoeff|         array|
+|hfltCoeff_q0                     |   in|   16|   ap_memory|              hfltCoeff|         array|
+|phasesH_address0                 |  out|   11|   ap_memory|                phasesH|         array|
+|phasesH_ce0                      |  out|    1|   ap_memory|                phasesH|         array|
+|phasesH_q0                       |   in|    9|   ap_memory|                phasesH|         array|
+|stream_scaled_din                |  out|   24|     ap_fifo|          stream_scaled|       pointer|
+|stream_scaled_num_data_valid     |   in|    5|     ap_fifo|          stream_scaled|       pointer|
+|stream_scaled_fifo_cap           |   in|    5|     ap_fifo|          stream_scaled|       pointer|
+|stream_scaled_full_n             |   in|    1|     ap_fifo|          stream_scaled|       pointer|
+|stream_scaled_write              |  out|    1|     ap_fifo|          stream_scaled|       pointer|
++---------------------------------+-----+-----+------------+-----------------------+--------------+
+

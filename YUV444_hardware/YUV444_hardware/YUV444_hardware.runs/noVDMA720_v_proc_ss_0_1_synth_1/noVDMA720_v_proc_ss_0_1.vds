@@ -1,0 +1,673 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Dec 11 22:13:13 2025
+# Process ID: 12276
+# Current directory: C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1
+# Command line: vivado.exe -log noVDMA720_v_proc_ss_0_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source noVDMA720_v_proc_ss_0_1.tcl
+# Log file: C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/noVDMA720_v_proc_ss_0_1.vds
+# Journal file: C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1\vivado.jou
+# Running On        :LAPTOP-D33QBRMD
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :AMD Ryzen 5 5600U with Radeon Graphics         
+# CPU Frequency     :2296 MHz
+# CPU Physical cores:6
+# CPU Logical cores :12
+# Host memory       :16476 MB
+# Swap memory       :20241 MB
+# Total Virtual     :36718 MB
+# Available Virtual :7458 MB
+#-----------------------------------------------------------
+source noVDMA720_v_proc_ss_0_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 511.273 ; gain = 196.211
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/EmbeddedSystems/vivado-library-master'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.cache/ip 
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: noVDMA720_v_proc_ss_0_1
+Command: synth_design -top noVDMA720_v_proc_ss_0_1 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Device 21-9227] Part: xc7z020clg400-1 does not have CEAM library.
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13900
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1480.027 ; gain = 448.191
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'noVDMA720_v_proc_ss_0_1' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/synth/noVDMA720_v_proc_ss_0_1.v:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:10]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_csc_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_csc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_csc_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_csc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'bd_65d2_csc_0' is unconnected for instance 'csc' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:468]
+WARNING: [Synth 8-7023] instance 'csc' of module 'bd_65d2_csc_0' has 38 connections declared, but only 37 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:468]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_hcr_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_hcr_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_hcr_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_hcr_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'bd_65d2_hcr_0' is unconnected for instance 'hcr' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:506]
+WARNING: [Synth 8-7023] instance 'hcr' of module 'bd_65d2_hcr_0' has 38 connections declared, but only 37 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:506]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_hsc_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_hsc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_hsc_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_hsc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'bd_65d2_hsc_0' is unconnected for instance 'hsc' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:544]
+WARNING: [Synth 8-7023] instance 'hsc' of module 'bd_65d2_hsc_0' has 38 connections declared, but only 37 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:544]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_input_size_set_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_input_size_set_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_input_size_set_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_input_size_set_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_ltr_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_ltr_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_ltr_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_ltr_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'bd_65d2_ltr_0' is unconnected for instance 'ltr' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:603]
+WARNING: [Synth 8-7023] instance 'ltr' of module 'bd_65d2_ltr_0' has 38 connections declared, but only 37 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:603]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_proc_ss_ip_aresetn_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_6/synth/bd_65d2_proc_ss_ip_aresetn_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_4_xlslice' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/a97c/hdl/xlslice_v1_0_vl_rfs.v:58]
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_4_xlslice' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/a97c/hdl/xlslice_v1_0_vl_rfs.v:58]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_proc_ss_ip_aresetn_0' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_6/synth/bd_65d2_proc_ss_ip_aresetn_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_reset_sel_axis_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_reset_sel_axis_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_reset_sel_axis_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_reset_sel_axis_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'gpio_io_t' of module 'bd_65d2_reset_sel_axis_0' is unconnected for instance 'reset_sel_axis' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:644]
+WARNING: [Synth 8-7023] instance 'reset_sel_axis' of module 'bd_65d2_reset_sel_axis_0' has 22 connections declared, but only 21 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:644]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_rst_axis_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_rst_axis_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_rst_axis_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_rst_axis_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'bd_65d2_rst_axis_0' is unconnected for instance 'rst_axis' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:666]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'bd_65d2_rst_axis_0' is unconnected for instance 'rst_axis' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:666]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'bd_65d2_rst_axis_0' is unconnected for instance 'rst_axis' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:666]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'bd_65d2_rst_axis_0' is unconnected for instance 'rst_axis' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:666]
+WARNING: [Synth 8-7023] instance 'rst_axis' of module 'bd_65d2_rst_axis_0' has 10 connections declared, but only 6 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:666]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_smartconnect_0_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_smartconnect_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_smartconnect_0_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_smartconnect_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M00_AXI_wstrb' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M01_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M01_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M02_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M02_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M03_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M03_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M04_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M04_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M05_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M05_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M06_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M06_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M07_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M07_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M08_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M08_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awaddr' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awlen' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awsize' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awburst' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awlock' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awcache' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awregion' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awqos' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awuser' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_awvalid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_wid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_wdata' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_wstrb' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_wlast' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_wuser' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_wvalid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_bready' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_araddr' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arlen' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arsize' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arburst' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arlock' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arcache' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arregion' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arqos' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_aruser' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_arvalid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M09_AXI_rready' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awaddr' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awlen' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awsize' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awburst' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awlock' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awcache' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awregion' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awqos' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awuser' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_awvalid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_wid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_wdata' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_wstrb' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_wlast' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_wuser' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_wvalid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_bready' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_araddr' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arlen' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arsize' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arburst' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arlock' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arcache' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arregion' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arqos' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_aruser' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_arvalid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M10_AXI_rready' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M11_AXI_awid' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M11_AXI_awaddr' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M11_AXI_awlen' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M11_AXI_awsize' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M11_AXI_awburst' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M11_AXI_awlock' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M11_AXI_awcache' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+WARNING: [Synth 8-7071] port 'M11_AXI_awprot' of module 'bd_65d2_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+INFO: [Common 17-14] Message 'Synth 8-7071' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-7023] instance 'smartconnect_0' of module 'bd_65d2_smartconnect_0_0' has 331 connections declared, but only 216 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:673]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_vcr_i_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_vcr_i_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_vcr_i_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_vcr_i_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'vcr_i' of module 'bd_65d2_vcr_i_0' has 38 connections declared, but only 37 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:890]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_vcr_o_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_vcr_o_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_vcr_o_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_vcr_o_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'vcr_o' of module 'bd_65d2_vcr_o_0' has 38 connections declared, but only 37 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:928]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_vid_in_aresetn_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_7/synth/bd_65d2_vid_in_aresetn_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_4_xlslice__parameterized0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/a97c/hdl/xlslice_v1_0_vl_rfs.v:58]
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_4_xlslice__parameterized0' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/a97c/hdl/xlslice_v1_0_vl_rfs.v:58]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_vid_in_aresetn_0' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_7/synth/bd_65d2_vid_in_aresetn_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_video_router_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:1222]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_101WG39' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2731]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_m00_regslice_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m00_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_m00_regslice_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m00_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_101WG39' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2731]
+INFO: [Synth 8-6157] synthesizing module 'm01_couplers_imp_1QS3ZQ' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2839]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slidr_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slidr_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_m01_regslice_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m01_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_m01_regslice_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m01_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm01_couplers_imp_1QS3ZQ' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2839]
+INFO: [Synth 8-6157] synthesizing module 'm02_couplers_imp_NTAD9U' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2981]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slidr_1' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slidr_1' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_m02_regslice_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m02_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_m02_regslice_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m02_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm02_couplers_imp_NTAD9U' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2981]
+INFO: [Synth 8-6157] synthesizing module 'm03_couplers_imp_1ME7VN5' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3123]
+INFO: [Synth 8-6155] done synthesizing module 'm03_couplers_imp_1ME7VN5' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3123]
+INFO: [Synth 8-6157] synthesizing module 'm04_couplers_imp_1VEBIRE' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3164]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slidr_2' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slidr_2' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_2_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_m04_regslice_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m04_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_m04_regslice_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m04_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm04_couplers_imp_1VEBIRE' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3164]
+INFO: [Synth 8-6157] synthesizing module 'm05_couplers_imp_WJ80E1' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3306]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slidr_3' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_3_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slidr_3' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_3_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_m05_regslice_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m05_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_m05_regslice_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m05_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm05_couplers_imp_WJ80E1' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3306]
+INFO: [Synth 8-6157] synthesizing module 'm06_couplers_imp_AS4VP9' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3448]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slidr_4' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_4_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slidr_4' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_4_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_m06_regslice_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m06_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_m06_regslice_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m06_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm06_couplers_imp_AS4VP9' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3448]
+INFO: [Synth 8-6157] synthesizing module 'm07_couplers_imp_18T37LQ' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3590]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slidr_5' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_5_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slidr_5' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_5_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_m07_regslice_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m07_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_m07_regslice_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m07_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm07_couplers_imp_18T37LQ' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3590]
+INFO: [Synth 8-6157] synthesizing module 'm08_couplers_imp_SUT3OR' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3732]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slidr_6' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_6_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slidr_6' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slidr_6_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_m08_regslice_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m08_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_m08_regslice_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_m08_regslice_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm08_couplers_imp_SUT3OR' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3732]
+INFO: [Synth 8-6157] synthesizing module 'm09_couplers_imp_1Q8YHT4' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3874]
+INFO: [Synth 8-6155] done synthesizing module 'm09_couplers_imp_1Q8YHT4' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3874]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_1W3089' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3915]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slid_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slid_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_1W3089' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:3915]
+INFO: [Synth 8-6157] synthesizing module 's01_couplers_imp_ZX5M7E' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4025]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slid_1' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slid_1' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's01_couplers_imp_ZX5M7E' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4025]
+INFO: [Synth 8-6157] synthesizing module 's02_couplers_imp_1MIUVXQ' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4135]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slid_2' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slid_2' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's02_couplers_imp_1MIUVXQ' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4135]
+INFO: [Synth 8-6157] synthesizing module 's03_couplers_imp_NNYGRX' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4245]
+INFO: [Synth 8-6155] done synthesizing module 's03_couplers_imp_NNYGRX' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4245]
+INFO: [Synth 8-6157] synthesizing module 's04_couplers_imp_WP4YEE' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4286]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slid_3' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_3_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slid_3' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_3_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's04_couplers_imp_WP4YEE' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4286]
+INFO: [Synth 8-6157] synthesizing module 's05_couplers_imp_1VA6SF9' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4396]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slid_4' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_4_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slid_4' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_4_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's05_couplers_imp_1VA6SF9' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4396]
+INFO: [Synth 8-6157] synthesizing module 's06_couplers_imp_18X3C2P' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4506]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slid_5' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_5_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slid_5' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_5_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's06_couplers_imp_18X3C2P' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4506]
+INFO: [Synth 8-6157] synthesizing module 's07_couplers_imp_AM64RM' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4616]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slid_6' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_6_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slid_6' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_6_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's07_couplers_imp_AM64RM' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4616]
+INFO: [Synth 8-6157] synthesizing module 's08_couplers_imp_1QCZO1J' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4726]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_auto_ss_slid_7' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_7_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_auto_ss_slid_7' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_auto_ss_slid_7_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's08_couplers_imp_1QCZO1J' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4726]
+INFO: [Synth 8-6157] synthesizing module 's09_couplers_imp_SOTZXW' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4836]
+INFO: [Synth 8-6155] done synthesizing module 's09_couplers_imp_SOTZXW' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:4836]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_xbar_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_xbar_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_xbar_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_xbar_0_stub.v:6]
+WARNING: [Synth 8-689] width (9) of port connection 'm_axis_tid' does not match port width (10) of module 'bd_65d2_xbar_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2695]
+WARNING: [Synth 8-689] width (27) of port connection 'm_axis_tkeep' does not match port width (30) of module 'bd_65d2_xbar_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2696]
+WARNING: [Synth 8-689] width (9) of port connection 'm_axis_tlast' does not match port width (10) of module 'bd_65d2_xbar_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2697]
+WARNING: [Synth 8-689] width (27) of port connection 'm_axis_tstrb' does not match port width (30) of module 'bd_65d2_xbar_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2699]
+WARNING: [Synth 8-689] width (9) of port connection 'm_axis_tuser' does not match port width (10) of module 'bd_65d2_xbar_0' [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:2700]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_video_router_0' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:1222]
+WARNING: [Synth 8-7023] instance 'video_router' of module 'bd_65d2_video_router_0' has 220 connections declared, but only 212 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:969]
+INFO: [Synth 8-6157] synthesizing module 'bd_65d2_vsc_0' [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_vsc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2_vsc_0' (0#1) [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/.Xil/Vivado-12276-LAPTOP-D33QBRMD/realtime/bd_65d2_vsc_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'vsc' of module 'bd_65d2_vsc_0' has 38 connections declared, but only 37 given [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:1182]
+INFO: [Synth 8-6155] done synthesizing module 'bd_65d2' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/synth/bd_65d2.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'noVDMA720_v_proc_ss_0_1' (0#1) [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/synth/noVDMA720_v_proc_ss_0_1.v:53]
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s09_couplers_imp_SOTZXW is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s09_couplers_imp_SOTZXW is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ACLK in module s09_couplers_imp_SOTZXW is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ARESETN in module s09_couplers_imp_SOTZXW is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s08_couplers_imp_1QCZO1J is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s08_couplers_imp_1QCZO1J is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s07_couplers_imp_AM64RM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s07_couplers_imp_AM64RM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s06_couplers_imp_18X3C2P is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s06_couplers_imp_18X3C2P is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s05_couplers_imp_1VA6SF9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s05_couplers_imp_1VA6SF9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s04_couplers_imp_WP4YEE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s04_couplers_imp_WP4YEE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s03_couplers_imp_NNYGRX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s03_couplers_imp_NNYGRX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ACLK in module s03_couplers_imp_NNYGRX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ARESETN in module s03_couplers_imp_NNYGRX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s02_couplers_imp_1MIUVXQ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s02_couplers_imp_1MIUVXQ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s01_couplers_imp_ZX5M7E is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s01_couplers_imp_ZX5M7E is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s00_couplers_imp_1W3089 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s00_couplers_imp_1W3089 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module m09_couplers_imp_1Q8YHT4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module m09_couplers_imp_1Q8YHT4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ACLK in module m09_couplers_imp_1Q8YHT4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ARESETN in module m09_couplers_imp_1Q8YHT4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module m03_couplers_imp_1ME7VN5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module m03_couplers_imp_1ME7VN5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ACLK in module m03_couplers_imp_1ME7VN5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ARESETN in module m03_couplers_imp_1ME7VN5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ACLK in module m00_couplers_imp_101WG39 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXIS_ARESETN in module m00_couplers_imp_101WG39 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Din[1] in module xlslice_v1_0_4_xlslice__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Din[0] in module xlslice_v1_0_4_xlslice is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1605.668 ; gain = 573.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1605.668 ; gain = 573.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1605.668 ; gain = 573.832
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 1605.668 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_0/bd_65d2_smartconnect_0_0/bd_65d2_smartconnect_0_0_in_context.xdc] for cell 'inst/smartconnect_0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_0/bd_65d2_smartconnect_0_0/bd_65d2_smartconnect_0_0_in_context.xdc] for cell 'inst/smartconnect_0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_1/bd_65d2_vsc_0/bd_65d2_vsc_0_in_context.xdc] for cell 'inst/vsc'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_1/bd_65d2_vsc_0/bd_65d2_vsc_0_in_context.xdc] for cell 'inst/vsc'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_2/bd_65d2_hsc_0/bd_65d2_hsc_0_in_context.xdc] for cell 'inst/hsc'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_2/bd_65d2_hsc_0/bd_65d2_hsc_0_in_context.xdc] for cell 'inst/hsc'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_3/bd_65d2_input_size_set_0/bd_65d2_input_size_set_0_in_context.xdc] for cell 'inst/input_size_set'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_3/bd_65d2_input_size_set_0/bd_65d2_input_size_set_0_in_context.xdc] for cell 'inst/input_size_set'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/bd_65d2_ltr_0/bd_65d2_ltr_0_in_context.xdc] for cell 'inst/ltr'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/bd_65d2_ltr_0/bd_65d2_ltr_0_in_context.xdc] for cell 'inst/ltr'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_5/bd_65d2_csc_0/bd_65d2_csc_0_in_context.xdc] for cell 'inst/csc'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_5/bd_65d2_csc_0/bd_65d2_csc_0_in_context.xdc] for cell 'inst/csc'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_9/bd_65d2_xbar_0/bd_65d2_xbar_0_in_context.xdc] for cell 'inst/video_router/xbar'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_9/bd_65d2_xbar_0/bd_65d2_xbar_0_in_context.xdc] for cell 'inst/video_router/xbar'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_30/bd_65d2_auto_ss_slid_0/bd_65d2_auto_ss_slid_0_in_context.xdc] for cell 'inst/video_router/s00_couplers/auto_ss_slid'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_30/bd_65d2_auto_ss_slid_0/bd_65d2_auto_ss_slid_0_in_context.xdc] for cell 'inst/video_router/s00_couplers/auto_ss_slid'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_31/bd_65d2_auto_ss_slid_1/bd_65d2_auto_ss_slid_1_in_context.xdc] for cell 'inst/video_router/s01_couplers/auto_ss_slid'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_31/bd_65d2_auto_ss_slid_1/bd_65d2_auto_ss_slid_1_in_context.xdc] for cell 'inst/video_router/s01_couplers/auto_ss_slid'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_32/bd_65d2_auto_ss_slid_2/bd_65d2_auto_ss_slid_2_in_context.xdc] for cell 'inst/video_router/s02_couplers/auto_ss_slid'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_32/bd_65d2_auto_ss_slid_2/bd_65d2_auto_ss_slid_2_in_context.xdc] for cell 'inst/video_router/s02_couplers/auto_ss_slid'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_33/bd_65d2_auto_ss_slid_3/bd_65d2_auto_ss_slid_3_in_context.xdc] for cell 'inst/video_router/s04_couplers/auto_ss_slid'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_33/bd_65d2_auto_ss_slid_3/bd_65d2_auto_ss_slid_3_in_context.xdc] for cell 'inst/video_router/s04_couplers/auto_ss_slid'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_34/bd_65d2_auto_ss_slid_4/bd_65d2_auto_ss_slid_4_in_context.xdc] for cell 'inst/video_router/s05_couplers/auto_ss_slid'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_34/bd_65d2_auto_ss_slid_4/bd_65d2_auto_ss_slid_4_in_context.xdc] for cell 'inst/video_router/s05_couplers/auto_ss_slid'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_35/bd_65d2_auto_ss_slid_5/bd_65d2_auto_ss_slid_5_in_context.xdc] for cell 'inst/video_router/s06_couplers/auto_ss_slid'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_35/bd_65d2_auto_ss_slid_5/bd_65d2_auto_ss_slid_5_in_context.xdc] for cell 'inst/video_router/s06_couplers/auto_ss_slid'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_36/bd_65d2_auto_ss_slid_6/bd_65d2_auto_ss_slid_6_in_context.xdc] for cell 'inst/video_router/s07_couplers/auto_ss_slid'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_36/bd_65d2_auto_ss_slid_6/bd_65d2_auto_ss_slid_6_in_context.xdc] for cell 'inst/video_router/s07_couplers/auto_ss_slid'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_37/bd_65d2_auto_ss_slid_7/bd_65d2_auto_ss_slid_7_in_context.xdc] for cell 'inst/video_router/s08_couplers/auto_ss_slid'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_37/bd_65d2_auto_ss_slid_7/bd_65d2_auto_ss_slid_7_in_context.xdc] for cell 'inst/video_router/s08_couplers/auto_ss_slid'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_15/bd_65d2_m00_regslice_0/bd_65d2_m00_regslice_0_in_context.xdc] for cell 'inst/video_router/m00_couplers/m00_regslice'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_15/bd_65d2_m00_regslice_0/bd_65d2_m00_regslice_0_in_context.xdc] for cell 'inst/video_router/m00_couplers/m00_regslice'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_16/bd_65d2_m01_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m01_couplers/m01_regslice'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_16/bd_65d2_m01_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m01_couplers/m01_regslice'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_23/bd_65d2_auto_ss_slidr_0/bd_65d2_auto_ss_slidr_0_in_context.xdc] for cell 'inst/video_router/m01_couplers/auto_ss_slidr'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_23/bd_65d2_auto_ss_slidr_0/bd_65d2_auto_ss_slidr_0_in_context.xdc] for cell 'inst/video_router/m01_couplers/auto_ss_slidr'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_17/bd_65d2_m02_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m02_couplers/m02_regslice'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_17/bd_65d2_m02_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m02_couplers/m02_regslice'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_24/bd_65d2_auto_ss_slidr_1/bd_65d2_auto_ss_slidr_1_in_context.xdc] for cell 'inst/video_router/m02_couplers/auto_ss_slidr'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_24/bd_65d2_auto_ss_slidr_1/bd_65d2_auto_ss_slidr_1_in_context.xdc] for cell 'inst/video_router/m02_couplers/auto_ss_slidr'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_18/bd_65d2_m04_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m04_couplers/m04_regslice'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_18/bd_65d2_m04_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m04_couplers/m04_regslice'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_25/bd_65d2_auto_ss_slidr_2/bd_65d2_auto_ss_slidr_2_in_context.xdc] for cell 'inst/video_router/m04_couplers/auto_ss_slidr'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_25/bd_65d2_auto_ss_slidr_2/bd_65d2_auto_ss_slidr_2_in_context.xdc] for cell 'inst/video_router/m04_couplers/auto_ss_slidr'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_19/bd_65d2_m05_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m05_couplers/m05_regslice'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_19/bd_65d2_m05_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m05_couplers/m05_regslice'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_26/bd_65d2_auto_ss_slidr_3/bd_65d2_auto_ss_slidr_3_in_context.xdc] for cell 'inst/video_router/m05_couplers/auto_ss_slidr'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_26/bd_65d2_auto_ss_slidr_3/bd_65d2_auto_ss_slidr_3_in_context.xdc] for cell 'inst/video_router/m05_couplers/auto_ss_slidr'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_20/bd_65d2_m06_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m06_couplers/m06_regslice'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_20/bd_65d2_m06_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m06_couplers/m06_regslice'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_27/bd_65d2_auto_ss_slidr_4/bd_65d2_auto_ss_slidr_4_in_context.xdc] for cell 'inst/video_router/m06_couplers/auto_ss_slidr'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_27/bd_65d2_auto_ss_slidr_4/bd_65d2_auto_ss_slidr_4_in_context.xdc] for cell 'inst/video_router/m06_couplers/auto_ss_slidr'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_21/bd_65d2_m07_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m07_couplers/m07_regslice'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_21/bd_65d2_m07_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m07_couplers/m07_regslice'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_28/bd_65d2_auto_ss_slidr_5/bd_65d2_auto_ss_slidr_5_in_context.xdc] for cell 'inst/video_router/m07_couplers/auto_ss_slidr'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_28/bd_65d2_auto_ss_slidr_5/bd_65d2_auto_ss_slidr_5_in_context.xdc] for cell 'inst/video_router/m07_couplers/auto_ss_slidr'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_22/bd_65d2_m08_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m08_couplers/m08_regslice'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_22/bd_65d2_m08_regslice_0/bd_65d2_m01_regslice_0_in_context.xdc] for cell 'inst/video_router/m08_couplers/m08_regslice'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_29/bd_65d2_auto_ss_slidr_6/bd_65d2_auto_ss_slidr_6_in_context.xdc] for cell 'inst/video_router/m08_couplers/auto_ss_slidr'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_29/bd_65d2_auto_ss_slidr_6/bd_65d2_auto_ss_slidr_6_in_context.xdc] for cell 'inst/video_router/m08_couplers/auto_ss_slidr'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_10/bd_65d2_reset_sel_axis_0/bd_65d2_reset_sel_axis_0_in_context.xdc] for cell 'inst/reset_sel_axis'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_10/bd_65d2_reset_sel_axis_0/bd_65d2_reset_sel_axis_0_in_context.xdc] for cell 'inst/reset_sel_axis'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_11/bd_65d2_rst_axis_0/bd_65d2_rst_axis_0_in_context.xdc] for cell 'inst/rst_axis'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_11/bd_65d2_rst_axis_0/bd_65d2_rst_axis_0_in_context.xdc] for cell 'inst/rst_axis'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_12/bd_65d2_vcr_i_0/bd_65d2_vcr_i_0_in_context.xdc] for cell 'inst/vcr_i'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_12/bd_65d2_vcr_i_0/bd_65d2_vcr_i_0_in_context.xdc] for cell 'inst/vcr_i'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_13/bd_65d2_vcr_o_0/bd_65d2_vcr_i_0_in_context.xdc] for cell 'inst/vcr_o'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_13/bd_65d2_vcr_o_0/bd_65d2_vcr_i_0_in_context.xdc] for cell 'inst/vcr_o'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_14/bd_65d2_hcr_0/bd_65d2_hcr_0_in_context.xdc] for cell 'inst/hcr'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_14/bd_65d2_hcr_0/bd_65d2_hcr_0_in_context.xdc] for cell 'inst/hcr'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/noVDMA720_v_proc_ss_0_1_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/noVDMA720_v_proc_ss_0_1_ooc.xdc] for cell 'inst'
+Parsing XDC File [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1618.418 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.034 . Memory (MB): peak = 1618.418 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/smartconnect_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/vsc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/hsc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/input_size_set. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/ltr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/csc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/proc_ss_ip_aresetn. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/vid_in_aresetn. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/xbar. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/s00_couplers/auto_ss_slid. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/s01_couplers/auto_ss_slid. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/s02_couplers/auto_ss_slid. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/s04_couplers/auto_ss_slid. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/s05_couplers/auto_ss_slid. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/s06_couplers/auto_ss_slid. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/s07_couplers/auto_ss_slid. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/s08_couplers/auto_ss_slid. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m00_couplers/m00_regslice. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m01_couplers/m01_regslice. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m01_couplers/auto_ss_slidr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m02_couplers/m02_regslice. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m02_couplers/auto_ss_slidr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m04_couplers/m04_regslice. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m04_couplers/auto_ss_slidr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m05_couplers/m05_regslice. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m05_couplers/auto_ss_slidr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m06_couplers/m06_regslice. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m06_couplers/auto_ss_slidr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m07_couplers/m07_regslice. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m07_couplers/auto_ss_slidr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m08_couplers/m08_regslice. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router/m08_couplers/auto_ss_slidr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/video_router. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/reset_sel_axis. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/rst_axis. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/vcr_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/vcr_o. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/hcr. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port M03_AXIS_ACLK in module bd_65d2_video_router_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M03_AXIS_ARESETN in module bd_65d2_video_router_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M09_AXIS_ACLK in module bd_65d2_video_router_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M09_AXIS_ARESETN in module bd_65d2_video_router_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S03_AXIS_ACLK in module bd_65d2_video_router_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S03_AXIS_ARESETN in module bd_65d2_video_router_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S09_AXIS_ACLK in module bd_65d2_video_router_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S09_AXIS_ARESETN in module bd_65d2_video_router_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Din[1] in module bd_65d2_vid_in_aresetn_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Din[0] in module bd_65d2_proc_ss_ip_aresetn_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:33 ; elapsed = 00:00:36 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:33 ; elapsed = 00:00:36 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:33 ; elapsed = 00:00:36 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:33 ; elapsed = 00:00:36 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:33 ; elapsed = 00:00:36 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:33 ; elapsed = 00:00:36 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-------------------------+----------+
+|      |BlackBox name            |Instances |
++------+-------------------------+----------+
+|1     |bd_65d2_csc_0            |         1|
+|2     |bd_65d2_hcr_0            |         1|
+|3     |bd_65d2_hsc_0            |         1|
+|4     |bd_65d2_input_size_set_0 |         1|
+|5     |bd_65d2_ltr_0            |         1|
+|6     |bd_65d2_reset_sel_axis_0 |         1|
+|7     |bd_65d2_rst_axis_0       |         1|
+|8     |bd_65d2_smartconnect_0_0 |         1|
+|9     |bd_65d2_vcr_i_0          |         1|
+|10    |bd_65d2_vcr_o_0          |         1|
+|11    |bd_65d2_xbar_0           |         1|
+|12    |bd_65d2_m00_regslice_0   |         1|
+|13    |bd_65d2_auto_ss_slidr_0  |         1|
+|14    |bd_65d2_m01_regslice_0   |         1|
+|15    |bd_65d2_auto_ss_slidr_1  |         1|
+|16    |bd_65d2_m02_regslice_0   |         1|
+|17    |bd_65d2_auto_ss_slidr_2  |         1|
+|18    |bd_65d2_m04_regslice_0   |         1|
+|19    |bd_65d2_auto_ss_slidr_3  |         1|
+|20    |bd_65d2_m05_regslice_0   |         1|
+|21    |bd_65d2_auto_ss_slidr_4  |         1|
+|22    |bd_65d2_m06_regslice_0   |         1|
+|23    |bd_65d2_auto_ss_slidr_5  |         1|
+|24    |bd_65d2_m07_regslice_0   |         1|
+|25    |bd_65d2_auto_ss_slidr_6  |         1|
+|26    |bd_65d2_m08_regslice_0   |         1|
+|27    |bd_65d2_auto_ss_slid_0   |         1|
+|28    |bd_65d2_auto_ss_slid_1   |         1|
+|29    |bd_65d2_auto_ss_slid_2   |         1|
+|30    |bd_65d2_auto_ss_slid_3   |         1|
+|31    |bd_65d2_auto_ss_slid_4   |         1|
+|32    |bd_65d2_auto_ss_slid_5   |         1|
+|33    |bd_65d2_auto_ss_slid_6   |         1|
+|34    |bd_65d2_auto_ss_slid_7   |         1|
+|35    |bd_65d2_vsc_0            |         1|
++------+-------------------------+----------+
+
+Report Cell Usage: 
++------+-----------------------+------+
+|      |Cell                   |Count |
++------+-----------------------+------+
+|1     |bd_65d2_auto_ss_slid   |     8|
+|9     |bd_65d2_auto_ss_slidr  |     7|
+|16    |bd_65d2_csc            |     1|
+|17    |bd_65d2_hcr            |     1|
+|18    |bd_65d2_hsc            |     1|
+|19    |bd_65d2_input_size_set |     1|
+|20    |bd_65d2_ltr            |     1|
+|21    |bd_65d2_m00_regslice   |     1|
+|22    |bd_65d2_m01_regslice   |     1|
+|23    |bd_65d2_m02_regslice   |     1|
+|24    |bd_65d2_m04_regslice   |     1|
+|25    |bd_65d2_m05_regslice   |     1|
+|26    |bd_65d2_m06_regslice   |     1|
+|27    |bd_65d2_m07_regslice   |     1|
+|28    |bd_65d2_m08_regslice   |     1|
+|29    |bd_65d2_reset_sel_axis |     1|
+|30    |bd_65d2_rst_axis       |     1|
+|31    |bd_65d2_smartconnect_0 |     1|
+|32    |bd_65d2_vcr_i          |     1|
+|33    |bd_65d2_vcr_o          |     1|
+|34    |bd_65d2_vsc            |     1|
+|35    |bd_65d2_xbar           |     1|
++------+-----------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:36 . Memory (MB): peak = 1618.418 ; gain = 586.582
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 11 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:33 . Memory (MB): peak = 1618.418 ; gain = 573.832
+Synthesis Optimization Complete : Time (s): cpu = 00:00:33 ; elapsed = 00:00:36 . Memory (MB): peak = 1618.418 ; gain = 586.582
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 1618.418 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1618.418 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 1fb49725
+INFO: [Common 17-83] Releasing license: Synthesis
+143 Infos, 164 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:41 ; elapsed = 00:00:44 . Memory (MB): peak = 1618.418 ; gain = 1029.047
+INFO: [Common 17-1381] The checkpoint 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/noVDMA720_v_proc_ss_0_1.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP noVDMA720_v_proc_ss_0_1, cache-ID = 63c8f02481052486
+INFO: [Coretcl 2-1174] Renamed 55 cell refs.
+INFO: [Common 17-1381] The checkpoint 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/noVDMA720_v_proc_ss_0_1_synth_1/noVDMA720_v_proc_ss_0_1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file noVDMA720_v_proc_ss_0_1_utilization_synth.rpt -pb noVDMA720_v_proc_ss_0_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 11 22:14:22 2025...

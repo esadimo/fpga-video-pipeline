@@ -1,0 +1,330 @@
+
+
+================================================================
+== Vitis HLS Report for 'VMixHlsDataFlowFunction'
+================================================================
+* Date:           Thu Dec 11 15:40:58 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  9.832 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+-----------+-----------+-----------+------+-----------+----------+
+    |   Latency (cycles)  |   Latency (absolute)  |     Interval     | Pipeline |
+    |   min   |    max    |    min    |    max    |  min |    max    |   Type   |
+    +---------+-----------+-----------+-----------+------+-----------+----------+
+    |     4728|  141566511|  63.677 us|  1.907 sec|  4611|  141566402|  dataflow|
+    +---------+-----------+-----------+-----------+------+-----------+----------+
+
+    + Detail: 
+        * Instance: 
+        +---------------------------------------------------------------------------------+------------------------------------------------------------------------------+---------+-----------+-----------+-----------+------+-----------+---------+
+        |                                                                                 |                                                                              |   Latency (cycles)  |   Latency (absolute)  |     Interval     | Pipeline|
+        |                                     Instance                                    |                                    Module                                    |   min   |    max    |    min    |    max    |  min |    max    |   Type  |
+        +---------------------------------------------------------------------------------+------------------------------------------------------------------------------+---------+-----------+-----------+-----------+------+-----------+---------+
+        |entry_proc_U0                                                                    |entry_proc                                                                    |        0|          0|       0 ns|       0 ns|     0|          0|       no|
+        |AXIvideo2MultiPixStream_U0                                                       |AXIvideo2MultiPixStream                                                       |        2|     928806|  26.936 ns|  12.509 ms|     2|     928806|       no|
+        |VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc_U0  |VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc  |        0|          0|       0 ns|       0 ns|     0|          0|       no|
+        |AXIMMvideo2Bytes_1_U0                                                            |AXIMMvideo2Bytes_1_s                                                          |        1|   17938801|  13.468 ns|  0.242 sec|     1|   17938801|       no|
+        |v_mix_420_to_422_false_1_U0                                                      |v_mix_420_to_422_false_1                                                      |        1|     924481|  13.468 ns|  12.451 ms|     1|     924481|       no|
+        |Bytes2MultiPixStream_13_U0                                                       |Bytes2MultiPixStream_13_s                                                     |        1|  141566401|  13.468 ns|  1.907 sec|     1|  141566401|       no|
+        |v_mix_422_to_444_false_2_U0                                                      |v_mix_422_to_444_false_2                                                      |        1|     924481|  13.468 ns|  12.451 ms|     1|     924481|       no|
+        |v_mix_420_to_422_false_U0                                                        |v_mix_420_to_422_false_s                                                      |        1|     924481|  13.468 ns|  12.451 ms|     1|     924481|       no|
+        |v_mix_upsample_alpha_false_U0                                                    |v_mix_upsample_alpha_false_s                                                  |        1|     924481|  13.468 ns|  12.451 ms|     1|     924481|       no|
+        |v_mix_yuv2rgb_false_3_U0                                                         |v_mix_yuv2rgb_false_3                                                         |        1|     924481|  13.468 ns|  12.451 ms|     1|     924481|       no|
+        |v_mix_422_to_444_false_U0                                                        |v_mix_422_to_444_false_s                                                      |        1|     924481|  13.468 ns|  12.451 ms|     1|     924481|       no|
+        |v_mix_yuv2rgb_false_U0                                                           |v_mix_yuv2rgb_false_s                                                         |        1|     924481|  13.468 ns|  12.451 ms|     1|     924481|       no|
+        |v_mix_upsample_false_U0                                                          |v_mix_upsample_false_s                                                        |        1|     924481|  13.468 ns|  12.451 ms|     1|     924481|       no|
+        |v_mix_core_alpha_true_true_U0                                                    |v_mix_core_alpha_true_true_s                                                  |     4610|     927362|  62.087 us|  12.490 ms|  4610|     927362|       no|
+        |v_mix_rgb2yuv_false_U0                                                           |v_mix_rgb2yuv_false_s                                                         |     4353|     924481|  58.626 us|  12.451 ms|  4353|     924481|       no|
+        |v_mix_444_to_422_false_U0                                                        |v_mix_444_to_422_false_s                                                      |     4353|     924481|  58.626 us|  12.451 ms|  4353|     924481|       no|
+        |v_mix_422_to_420_false_U0                                                        |v_mix_422_to_420_false_s                                                      |     4353|     924481|  58.626 us|  12.451 ms|  4353|     924481|       no|
+        |MultiPixStream2AXIvideo_U0                                                       |MultiPixStream2AXIvideo                                                       |        2|     925202|  26.936 ns|  12.461 ms|     2|     925202|       no|
+        +---------------------------------------------------------------------------------+------------------------------------------------------------------------------+---------+-----------+-----------+-----------+------+-----------+---------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     22|    -|
+|FIFO             |        -|    -|    4455|   3055|    -|
+|Instance         |        -|    3|    1474|   5033|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     36|    -|
+|Register         |        -|    -|       4|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    3|    5933|   8146|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    1|       5|     15|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +---------------------------------------------------------------------------------+------------------------------------------------------------------------------+---------+----+-----+-----+-----+
+    |                                     Instance                                    |                                    Module                                    | BRAM_18K| DSP|  FF | LUT | URAM|
+    +---------------------------------------------------------------------------------+------------------------------------------------------------------------------+---------+----+-----+-----+-----+
+    |AXIMMvideo2Bytes_1_U0                                                            |AXIMMvideo2Bytes_1_s                                                          |        0|   0|  317|  996|    0|
+    |AXIvideo2MultiPixStream_U0                                                       |AXIvideo2MultiPixStream                                                       |        0|   0|  152|  437|    0|
+    |Bytes2MultiPixStream_13_U0                                                       |Bytes2MultiPixStream_13_s                                                     |        0|   0|  141|  334|    0|
+    |MultiPixStream2AXIvideo_U0                                                       |MultiPixStream2AXIvideo                                                       |        0|   0|   96|  232|    0|
+    |VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc_U0  |VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc  |        0|   0|   17|   38|    0|
+    |entry_proc_U0                                                                    |entry_proc                                                                    |        0|   0|    3|   65|    0|
+    |v_mix_420_to_422_false_1_U0                                                      |v_mix_420_to_422_false_1                                                      |        0|   0|   31|  195|    0|
+    |v_mix_420_to_422_false_U0                                                        |v_mix_420_to_422_false_s                                                      |        0|   0|   52|  231|    0|
+    |v_mix_422_to_420_false_U0                                                        |v_mix_422_to_420_false_s                                                      |        0|   0|   30|  177|    0|
+    |v_mix_422_to_444_false_2_U0                                                      |v_mix_422_to_444_false_2                                                      |        0|   0|   31|  195|    0|
+    |v_mix_422_to_444_false_U0                                                        |v_mix_422_to_444_false_s                                                      |        0|   0|   52|  231|    0|
+    |v_mix_444_to_422_false_U0                                                        |v_mix_444_to_422_false_s                                                      |        0|   0|   30|  177|    0|
+    |v_mix_core_alpha_true_true_U0                                                    |v_mix_core_alpha_true_true_s                                                  |        0|   3|  308|  732|    0|
+    |v_mix_rgb2yuv_false_U0                                                           |v_mix_rgb2yuv_false_s                                                         |        0|   0|   30|  177|    0|
+    |v_mix_upsample_alpha_false_U0                                                    |v_mix_upsample_alpha_false_s                                                  |        0|   0|   51|  195|    0|
+    |v_mix_upsample_false_U0                                                          |v_mix_upsample_false_s                                                        |        0|   0|   51|  213|    0|
+    |v_mix_yuv2rgb_false_3_U0                                                         |v_mix_yuv2rgb_false_3                                                         |        0|   0|   30|  177|    0|
+    |v_mix_yuv2rgb_false_U0                                                           |v_mix_yuv2rgb_false_s                                                         |        0|   0|   52|  231|    0|
+    +---------------------------------------------------------------------------------+------------------------------------------------------------------------------+---------+----+-----+-----+-----+
+    |Total                                                                            |                                                                              |        0|   3| 1474| 5033|    0|
+    +---------------------------------------------------------------------------------+------------------------------------------------------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    +------------------------------------+---------+----+----+-----+------+-----+---------+
+    |                Name                | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +------------------------------------+---------+----+----+-----+------+-----+---------+
+    |HwReg_layerAlpha_1_val14_c_U        |        0|  99|   0|    -|     9|    9|       81|
+    |HwReg_layerEnableFlag_0_val_c5_U    |        0|  99|   0|    -|     2|    1|        2|
+    |HwReg_layerEnableFlag_0_val_c6_U    |        0|  99|   0|    -|     2|    1|        2|
+    |HwReg_layerEnableFlag_0_val_c_U     |        0|  99|   0|    -|     2|    1|        2|
+    |HwReg_layerEnableFlag_1_val_c10_U   |        0|  99|   0|    -|     2|    1|        2|
+    |HwReg_layerEnableFlag_1_val_c11_U   |        0|  99|   0|    -|     2|    1|        2|
+    |HwReg_layerEnableFlag_1_val_c7_U    |        0|  99|   0|    -|     2|    1|        2|
+    |HwReg_layerEnableFlag_1_val_c8_U    |        0|  99|   0|    -|     2|    1|        2|
+    |HwReg_layerEnableFlag_1_val_c9_U    |        0|  99|   0|    -|     2|    1|        2|
+    |HwReg_layerEnableFlag_1_val_c_U     |        0|  99|   0|    -|     2|    1|        2|
+    |HwReg_layerEnable_val13_c_U         |        0|  99|   0|    -|     9|    2|       18|
+    |HwReg_layerHeight_1_val_c18_U       |        0|  99|   0|    -|     2|   10|       20|
+    |HwReg_layerHeight_1_val_c19_U       |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerHeight_1_val_c20_U       |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerHeight_1_val_c21_U       |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerHeight_1_val_c22_U       |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerHeight_1_val_c23_U       |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerHeight_1_val_c_U         |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerScaleFactor_1_val19_c_U  |        0|  99|   0|    -|     9|    8|       72|
+    |HwReg_layerStartX_1_val15_c_U       |        0|  99|   0|    -|     9|   16|      144|
+    |HwReg_layerStartY_1_val16_c_U       |        0|  99|   0|    -|     9|   16|      144|
+    |HwReg_layerWidth_1_val_c12_U        |        0|  99|   0|    -|     2|   11|       22|
+    |HwReg_layerWidth_1_val_c13_U        |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerWidth_1_val_c14_U        |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerWidth_1_val_c15_U        |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerWidth_1_val_c16_U        |        0|  99|   0|    -|     2|   16|       32|
+    |HwReg_layerWidth_1_val_c17_U        |        0|  99|   0|    -|     3|   16|       48|
+    |HwReg_layerWidth_1_val_c_U          |        0|  99|   0|    -|     2|   16|       32|
+    |bytesLayer1_plane0_U                |        0|  99|   0|    -|     2|   64|      128|
+    |layer1WidthInBytes_loc_channel_U    |        0|  99|   0|    -|     2|   16|       32|
+    |out420_U                            |        0|  99|   0|    -|     2|   24|       48|
+    |out422_U                            |        0|  99|   0|    -|     2|   24|       48|
+    |outLayer0_U                         |        0|  99|   0|    -|     2|   24|       48|
+    |outLayer1_U                         |        0|  99|   0|    -|     2|   24|       48|
+    |outYuv_U                            |        0|  99|   0|    -|     2|   24|       48|
+    |srcLayer0Yuv422_U                   |        0|  99|   0|    -|     2|   24|       48|
+    |srcLayer0Yuv_U                      |        0|  99|   0|    -|     2|   24|       48|
+    |srcLayer0_U                         |        0|  99|   0|    -|     2|   24|       48|
+    |srcLayer1Alpha_U                    |        0|  99|   0|    -|    16|    8|      128|
+    |srcLayer1Alphax_U                   |        0|  99|   0|    -|    16|    8|      128|
+    |srcLayer1Rgb_U                      |        0|  99|   0|    -|     2|   24|       48|
+    |srcLayer1Yuv422_U                   |        0|  99|   0|    -|     2|   24|       48|
+    |srcLayer1Yuv_U                      |        0|  99|   0|    -|     2|   24|       48|
+    |srcLayer1_U                         |        0|  99|   0|    -|     2|   24|       48|
+    |srcLayer1x_U                        |        0|  99|   0|    -|     2|   24|       48|
+    +------------------------------------+---------+----+----+-----+------+-----+---------+
+    |Total                               |        0|4455|   0|    0|   154|  681|     1959|
+    +------------------------------------+---------+----+----+-----+------+-----+---------+
+
+    * Expression: 
+    +--------------------------------------------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                                           Variable Name                                          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------------------------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |AXIMMvideo2Bytes_1_U0_ap_start                                                                    |       and|   0|  0|   2|           1|           1|
+    |AXIvideo2MultiPixStream_U0_ap_start                                                               |       and|   0|  0|   2|           1|           1|
+    |Bytes2MultiPixStream_13_U0_start_full_n                                                           |       and|   0|  0|   2|           1|           1|
+    |VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc_U0_ap_start          |       and|   0|  0|   2|           1|           1|
+    |ap_idle                                                                                           |       and|   0|  0|   2|           1|           1|
+    |ap_sync_ready                                                                                     |       and|   0|  0|   2|           1|           1|
+    |entry_proc_U0_ap_start                                                                            |       and|   0|  0|   2|           1|           1|
+    |ap_sync_AXIMMvideo2Bytes_1_U0_ap_ready                                                            |        or|   0|  0|   2|           1|           1|
+    |ap_sync_AXIvideo2MultiPixStream_U0_ap_ready                                                       |        or|   0|  0|   2|           1|           1|
+    |ap_sync_VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc_U0_ap_ready  |        or|   0|  0|   2|           1|           1|
+    |ap_sync_entry_proc_U0_ap_ready                                                                    |        or|   0|  0|   2|           1|           1|
+    +--------------------------------------------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                                                             |          |   0|  0|  22|          11|          11|
+    +--------------------------------------------------------------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +------------------------------------------------------------------------------------------------------+----+-----------+-----+-----------+
+    |                                                 Name                                                 | LUT| Input Size| Bits| Total Bits|
+    +------------------------------------------------------------------------------------------------------+----+-----------+-----+-----------+
+    |ap_sync_reg_AXIMMvideo2Bytes_1_U0_ap_ready                                                            |   9|          2|    1|          2|
+    |ap_sync_reg_AXIvideo2MultiPixStream_U0_ap_ready                                                       |   9|          2|    1|          2|
+    |ap_sync_reg_VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc_U0_ap_ready  |   9|          2|    1|          2|
+    |ap_sync_reg_entry_proc_U0_ap_ready                                                                    |   9|          2|    1|          2|
+    +------------------------------------------------------------------------------------------------------+----+-----------+-----+-----------+
+    |Total                                                                                                 |  36|          8|    4|          8|
+    +------------------------------------------------------------------------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +------------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |                                                 Name                                                 | FF| LUT| Bits| Const Bits|
+    +------------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |ap_sync_reg_AXIMMvideo2Bytes_1_U0_ap_ready                                                            |  1|   0|    1|          0|
+    |ap_sync_reg_AXIvideo2MultiPixStream_U0_ap_ready                                                       |  1|   0|    1|          0|
+    |ap_sync_reg_VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc_U0_ap_ready  |  1|   0|    1|          0|
+    |ap_sync_reg_entry_proc_U0_ap_ready                                                                    |  1|   0|    1|          0|
+    +------------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |Total                                                                                                 |  4|   0|    4|          0|
+    +------------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------------------------------+-----+-----+------------+--------------------------------+--------------+
+|               RTL Ports               | Dir | Bits|  Protocol  |          Source Object         |    C Type    |
++---------------------------------------+-----+-----+------------+--------------------------------+--------------+
+|HwReg_width_val                        |   in|   11|     ap_none|                 HwReg_width_val|        scalar|
+|HwReg_width_val_ap_vld                 |   in|    1|     ap_none|                 HwReg_width_val|        scalar|
+|HwReg_height_val                       |   in|   10|     ap_none|                HwReg_height_val|        scalar|
+|HwReg_height_val_ap_vld                |   in|    1|     ap_none|                HwReg_height_val|        scalar|
+|HwReg_background_Y_R_val10             |   in|    8|     ap_none|      HwReg_background_Y_R_val10|        scalar|
+|HwReg_background_Y_R_val10_ap_vld      |   in|    1|     ap_none|      HwReg_background_Y_R_val10|        scalar|
+|HwReg_background_U_G_val11             |   in|    8|     ap_none|      HwReg_background_U_G_val11|        scalar|
+|HwReg_background_U_G_val11_ap_vld      |   in|    1|     ap_none|      HwReg_background_U_G_val11|        scalar|
+|HwReg_background_V_B_val12             |   in|    8|     ap_none|      HwReg_background_V_B_val12|        scalar|
+|HwReg_background_V_B_val12_ap_vld      |   in|    1|     ap_none|      HwReg_background_V_B_val12|        scalar|
+|HwReg_layerEnable_val13                |   in|    2|     ap_none|         HwReg_layerEnable_val13|        scalar|
+|HwReg_layerEnable_val13_ap_vld         |   in|    1|     ap_none|         HwReg_layerEnable_val13|        scalar|
+|m_axi_mm_video1_AWVALID                |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWREADY                |   in|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWADDR                 |  out|   32|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWID                   |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWLEN                  |  out|   32|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWSIZE                 |  out|    3|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWBURST                |  out|    2|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWLOCK                 |  out|    2|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWCACHE                |  out|    4|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWPROT                 |  out|    3|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWQOS                  |  out|    4|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWREGION               |  out|    4|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_AWUSER                 |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_WVALID                 |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_WREADY                 |   in|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_WDATA                  |  out|   64|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_WSTRB                  |  out|    8|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_WLAST                  |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_WID                    |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_WUSER                  |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARVALID                |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARREADY                |   in|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARADDR                 |  out|   32|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARID                   |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARLEN                  |  out|   32|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARSIZE                 |  out|    3|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARBURST                |  out|    2|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARLOCK                 |  out|    2|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARCACHE                |  out|    4|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARPROT                 |  out|    3|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARQOS                  |  out|    4|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARREGION               |  out|    4|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_ARUSER                 |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_RVALID                 |   in|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_RREADY                 |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_RDATA                  |   in|   64|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_RLAST                  |   in|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_RID                    |   in|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_RFIFONUM               |   in|    7|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_RUSER                  |   in|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_RRESP                  |   in|    2|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_BVALID                 |   in|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_BREADY                 |  out|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_BRESP                  |   in|    2|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_BID                    |   in|    1|       m_axi|                       mm_video1|       pointer|
+|m_axi_mm_video1_BUSER                  |   in|    1|       m_axi|                       mm_video1|       pointer|
+|HwReg_layer1_buf1                      |   in|   32|     ap_none|               HwReg_layer1_buf1|        scalar|
+|HwReg_layer1_buf1_ap_vld               |   in|    1|     ap_none|               HwReg_layer1_buf1|        scalar|
+|HwReg_layerEnableFlag_0_val            |   in|    1|     ap_none|     HwReg_layerEnableFlag_0_val|        scalar|
+|HwReg_layerEnableFlag_0_val_ap_vld     |   in|    1|     ap_none|     HwReg_layerEnableFlag_0_val|        scalar|
+|HwReg_layerEnableFlag_1_val            |   in|    1|     ap_none|     HwReg_layerEnableFlag_1_val|        scalar|
+|HwReg_layerEnableFlag_1_val_ap_vld     |   in|    1|     ap_none|     HwReg_layerEnableFlag_1_val|        scalar|
+|HwReg_layerAlpha_1_val14               |   in|    9|     ap_none|        HwReg_layerAlpha_1_val14|        scalar|
+|HwReg_layerAlpha_1_val14_ap_vld        |   in|    1|     ap_none|        HwReg_layerAlpha_1_val14|        scalar|
+|HwReg_layerStartX_1_val15              |   in|   16|     ap_none|       HwReg_layerStartX_1_val15|        scalar|
+|HwReg_layerStartX_1_val15_ap_vld       |   in|    1|     ap_none|       HwReg_layerStartX_1_val15|        scalar|
+|HwReg_layerStartY_1_val16              |   in|   16|     ap_none|       HwReg_layerStartY_1_val16|        scalar|
+|HwReg_layerStartY_1_val16_ap_vld       |   in|    1|     ap_none|       HwReg_layerStartY_1_val16|        scalar|
+|HwReg_layerWidth_1_val                 |   in|   16|     ap_none|          HwReg_layerWidth_1_val|        scalar|
+|HwReg_layerWidth_1_val_ap_vld          |   in|    1|     ap_none|          HwReg_layerWidth_1_val|        scalar|
+|HwReg_layerHeight_1_val                |   in|   16|     ap_none|         HwReg_layerHeight_1_val|        scalar|
+|HwReg_layerHeight_1_val_ap_vld         |   in|    1|     ap_none|         HwReg_layerHeight_1_val|        scalar|
+|HwReg_layerScaleFactor_1_val19         |   in|    8|     ap_none|  HwReg_layerScaleFactor_1_val19|        scalar|
+|HwReg_layerScaleFactor_1_val19_ap_vld  |   in|    1|     ap_none|  HwReg_layerScaleFactor_1_val19|        scalar|
+|HwReg_layerStride_1_val                |   in|   16|     ap_none|         HwReg_layerStride_1_val|        scalar|
+|HwReg_layerStride_1_val_ap_vld         |   in|    1|     ap_none|         HwReg_layerStride_1_val|        scalar|
+|s_axis_video_TDATA                     |   in|   24|        axis|           s_axis_video_V_data_V|       pointer|
+|s_axis_video_TKEEP                     |   in|    3|        axis|           s_axis_video_V_keep_V|       pointer|
+|s_axis_video_TSTRB                     |   in|    3|        axis|           s_axis_video_V_strb_V|       pointer|
+|s_axis_video_TUSER                     |   in|    1|        axis|           s_axis_video_V_user_V|       pointer|
+|s_axis_video_TLAST                     |   in|    1|        axis|           s_axis_video_V_last_V|       pointer|
+|s_axis_video_TID                       |   in|    1|        axis|             s_axis_video_V_id_V|       pointer|
+|s_axis_video_TDEST                     |   in|    1|        axis|           s_axis_video_V_dest_V|       pointer|
+|s_axis_video_TVALID                    |   in|    1|        axis|           s_axis_video_V_dest_V|       pointer|
+|s_axis_video_TREADY                    |  out|    1|        axis|           s_axis_video_V_dest_V|       pointer|
+|m_axis_video_TDATA                     |  out|   24|        axis|           m_axis_video_V_data_V|       pointer|
+|m_axis_video_TKEEP                     |  out|    3|        axis|           m_axis_video_V_keep_V|       pointer|
+|m_axis_video_TSTRB                     |  out|    3|        axis|           m_axis_video_V_strb_V|       pointer|
+|m_axis_video_TUSER                     |  out|    1|        axis|           m_axis_video_V_user_V|       pointer|
+|m_axis_video_TLAST                     |  out|    1|        axis|           m_axis_video_V_last_V|       pointer|
+|m_axis_video_TID                       |  out|    1|        axis|             m_axis_video_V_id_V|       pointer|
+|m_axis_video_TDEST                     |  out|    1|        axis|           m_axis_video_V_dest_V|       pointer|
+|m_axis_video_TVALID                    |  out|    1|        axis|           m_axis_video_V_dest_V|       pointer|
+|m_axis_video_TREADY                    |   in|    1|        axis|           m_axis_video_V_dest_V|       pointer|
+|ap_clk                                 |   in|    1|  ap_ctrl_hs|         VMixHlsDataFlowFunction|  return value|
+|ap_rst                                 |   in|    1|  ap_ctrl_hs|         VMixHlsDataFlowFunction|  return value|
+|ap_start                               |   in|    1|  ap_ctrl_hs|         VMixHlsDataFlowFunction|  return value|
+|ap_done                                |  out|    1|  ap_ctrl_hs|         VMixHlsDataFlowFunction|  return value|
+|ap_ready                               |  out|    1|  ap_ctrl_hs|         VMixHlsDataFlowFunction|  return value|
+|ap_idle                                |  out|    1|  ap_ctrl_hs|         VMixHlsDataFlowFunction|  return value|
+|ap_continue                            |   in|    1|  ap_ctrl_hs|         VMixHlsDataFlowFunction|  return value|
++---------------------------------------+-----+-----+------------+--------------------------------+--------------+
+
