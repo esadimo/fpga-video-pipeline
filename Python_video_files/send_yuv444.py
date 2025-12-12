@@ -14,7 +14,7 @@ FRAME_SIZE_PACKED = FRAME_PIXELS * 3  # Y Cb Cr Y Cb Cr...
 PKT_PAYLOAD = 1440
 TS_INCREMENT = 3000  # small increment; FPGA does frame-boundary
 
-YUV_FILE_PATH = "output_444.yuv"
+YUV_FILE_PATH = "cheetah444.yuv"
 
 sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 
