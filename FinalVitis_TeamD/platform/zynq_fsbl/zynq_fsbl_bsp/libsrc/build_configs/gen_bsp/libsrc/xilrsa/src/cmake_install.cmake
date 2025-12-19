@@ -1,4 +1,4 @@
-# Install script for directory: C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/xilrsa/src
+# Install script for directory: C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/xilrsa/src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

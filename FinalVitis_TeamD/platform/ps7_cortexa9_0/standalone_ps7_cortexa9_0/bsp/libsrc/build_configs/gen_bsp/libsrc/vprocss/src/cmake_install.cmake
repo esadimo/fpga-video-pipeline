@@ -1,4 +1,4 @@
-# Install script for directory: C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/vprocss/src
+# Install script for directory: C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/vprocss/src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -39,6 +39,6 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/libsrc/vprocss/src/vdma/cmake_install.cmake")
+  include("C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/libsrc/vprocss/src/vdma/cmake_install.cmake")
 endif()
 

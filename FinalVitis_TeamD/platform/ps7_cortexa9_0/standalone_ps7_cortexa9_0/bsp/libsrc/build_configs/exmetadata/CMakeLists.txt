@@ -14,7 +14,7 @@ while(${index} LESS ${no_of_drivers})
     set(exp_dir "${drv_dir}/examples")
     add_custom_target(
         ${drv}_example ALL
-        COMMAND lopper -f -O C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/${drv} C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/hw_artifacts/ps7_cortexa9_0_baremetal.dts -- bmcmake_metadata_xlnx ps7_cortexa9_0 ${exp_dir} drvcmake_metadata
+        COMMAND lopper -f -O C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/${drv} C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/hw_artifacts/ps7_cortexa9_0_baremetal.dts -- bmcmake_metadata_xlnx ps7_cortexa9_0 ${exp_dir} drvcmake_metadata
         BYPRODUCTS x${drv}_exlist.yaml)
     MATH(EXPR index "${index}+1")
 endwhile()

@@ -1,4 +1,4 @@
-# Install script for directory: C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/standalone/src
+# Install script for directory: C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/standalone/src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -39,35 +39,35 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/common/cmake_install.cmake")
+  include("C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/common/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/arm/cmake_install.cmake")
+  include("C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/arm/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   list(APPEND CMAKE_ABSOLUTE_DESTINATION_FILES
-   "C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/lib/libxilstandalone.a")
+   "C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/lib/libxilstandalone.a")
   if(CMAKE_WARN_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(WARNING "ABSOLUTE path INSTALL DESTINATION : ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
   if(CMAKE_ERROR_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(FATAL_ERROR "ABSOLUTE path INSTALL DESTINATION forbidden (by caller): ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
-  file(INSTALL DESTINATION "C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/lib" TYPE STATIC_LIBRARY MESSAGE_LAZY FILES "C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/libxilstandalone.a")
+  file(INSTALL DESTINATION "C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/lib" TYPE STATIC_LIBRARY MESSAGE_LAZY FILES "C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/libxilstandalone.a")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   list(APPEND CMAKE_ABSOLUTE_DESTINATION_FILES
-   "C:\EmbeddedSystems\git_project\FinalPart6_EDID\platform\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\include/../include")
+   "C:\EmbeddedSystems\git_project\FinalVitis_TeamD\platform\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\include/../include")
   if(CMAKE_WARN_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(WARNING "ABSOLUTE path INSTALL DESTINATION : ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
   if(CMAKE_ERROR_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(FATAL_ERROR "ABSOLUTE path INSTALL DESTINATION forbidden (by caller): ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
-  file(INSTALL DESTINATION "C:\EmbeddedSystems\git_project\FinalPart6_EDID\platform\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\include/.." TYPE DIRECTORY MESSAGE_LAZY FILES "C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/include")
+  file(INSTALL DESTINATION "C:\EmbeddedSystems\git_project\FinalVitis_TeamD\platform\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\include/.." TYPE DIRECTORY MESSAGE_LAZY FILES "C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/include")
 endif()
 

@@ -1,4 +1,4 @@
-# Install script for directory: C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/xiltimer/src/core/scutimer
+# Install script for directory: C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/xiltimer/src/core/scutimer
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

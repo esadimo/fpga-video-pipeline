@@ -11,9 +11,9 @@
                 lop_1 {
                     compatible = "system-device-tree-v1,lop,assist-v1";
                     node = "/";
-                    outdir = "C:/EmbeddedSystems/git_project/FinalPart6_EDID/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp";
+                    outdir = "C:/EmbeddedSystems/git_project/FinalVitis_TeamD/platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp";
                     id = "module,baremetal_validate_comp_xlnx";
-                    options = "ps7_cortexa9_0 C:/Xilinx/Vitis/2024.1/data/embeddedsw/ThirdParty/sw_services/lwip220_v1_0/src C:/EmbeddedSystems/git_project/FinalPart6_EDID/.wsdata/.repo.yaml";
+                    options = "ps7_cortexa9_0 C:/Xilinx/Vitis/2024.1/data/embeddedsw/ThirdParty/sw_services/lwip220_v1_0/src C:/EmbeddedSystems/git_project/FinalVitis_TeamD/.wsdata/.repo.yaml";
                 };
 
         };

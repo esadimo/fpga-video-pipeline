@@ -631,7 +631,7 @@ rule C_STATIC_LIBRARY_LINKER__xilrsa_
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = C:\Xilinx\Vitis\2024.1\tps\win64\cmake-3.24.2\bin\cmake.exe --regenerate-during-build -SC:\EmbeddedSystems\git_project\FinalPart6_EDID\platform\zynq_fsbl\zynq_fsbl_bsp -BC:\EmbeddedSystems\git_project\FinalPart6_EDID\platform\zynq_fsbl\zynq_fsbl_bsp\libsrc\build_configs\gen_bsp
+  command = C:\Xilinx\Vitis\2024.1\tps\win64\cmake-3.24.2\bin\cmake.exe --regenerate-during-build -SC:\EmbeddedSystems\git_project\FinalVitis_TeamD\platform\zynq_fsbl\zynq_fsbl_bsp -BC:\EmbeddedSystems\git_project\FinalVitis_TeamD\platform\zynq_fsbl\zynq_fsbl_bsp\libsrc\build_configs\gen_bsp
   description = Re-running CMake...
   generator = 1
 

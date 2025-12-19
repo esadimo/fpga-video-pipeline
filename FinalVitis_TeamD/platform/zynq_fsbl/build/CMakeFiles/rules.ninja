@@ -52,7 +52,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = C:\Xilinx\Vitis\2024.1\tps\win64\cmake-3.24.2\bin\cmake.exe --regenerate-during-build -SC:\EmbeddedSystems\git_project\FinalPart6_EDID\platform\zynq_fsbl -BC:\EmbeddedSystems\git_project\FinalPart6_EDID\platform\zynq_fsbl\build
+  command = C:\Xilinx\Vitis\2024.1\tps\win64\cmake-3.24.2\bin\cmake.exe --regenerate-during-build -SC:\EmbeddedSystems\git_project\FinalVitis_TeamD\platform\zynq_fsbl -BC:\EmbeddedSystems\git_project\FinalVitis_TeamD\platform\zynq_fsbl\build
   description = Re-running CMake...
   generator = 1
 
