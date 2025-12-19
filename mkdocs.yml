@@ -27,20 +27,20 @@ theme:
       primary: light green
       accent: lime
 
-plugins:
-  - search
-  - build_plantuml:
-      render: 'local' # or "local" for local rendering
-      bin_path: '/usr/bin/plantuml' # ignored when render: server
-      server: 'http://www.plantuml.com/plantuml' # official plantuml server
-      disable_ssl_certificate_validation: true # for self-signed and invalid certs
-      output_format: 'svg' # or "png"
-      allow_multiple_roots: false # in case your codebase contains more locations for diagrams (all ending in diagram_root)
-      diagram_root: 'docs/diagrams' # should reside under docs_dir
-      output_folder: 'out'
-      input_folder: 'src'
-      input_extensions: '' # comma separated list of extensions to parse, by default every file is parsed
-  # - with-pdf
+# plugins:
+#   - search
+#   - build_plantuml:
+#       render: 'local' # or "local" for local rendering
+#       bin_path: '/usr/bin/plantuml' # ignored when render: server
+#       server: 'http://www.plantuml.com/plantuml' # official plantuml server
+#       disable_ssl_certificate_validation: true # for self-signed and invalid certs
+#       output_format: 'svg' # or "png"
+#       allow_multiple_roots: false # in case your codebase contains more locations for diagrams (all ending in diagram_root)
+#       diagram_root: 'docs/diagrams' # should reside under docs_dir
+#       output_folder: 'out'
+#       input_folder: 'src'
+#       input_extensions: '' # comma separated list of extensions to parse, by default every file is parsed
+#   # - with-pdf
 
 
 extra:
@@ -52,7 +52,7 @@ extra_javascript:
   - https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/MathJax.js?config=TeX-AMS-MML_HTMLorMML
 
 markdown_extensions:
-  - mdx_math
+  # - mdx_math
   - pymdownx.highlight:
       anchor_linenums: true
   - pymdownx.inlinehilite
@@ -75,12 +75,20 @@ copyright: |
 
 nav:
  - Project: # This can be a grouping header, in that case do not put a file name behind it 
+   - Introduction:
+     - Subtasks: project/introduction.md
    - Overview:
      - Subtasks: project/overview.md
    - Kria SoM:
      - More info : kria.md
-   - MkDocs : 
-     - Info : index.md
-     - Markdown : extra.md
- - Team X:
+
+ - Team D:
    - Description : project/description.md
+
+ - Display Pipeline: project/DisplayPipeline.md
+ - EDID: project/EDID.md
+ - Video Processing : project/VideoProcessing.md
+ - Ethernet:
+   - Per milestones : project/Ethernet.md
+ - Camera Capture: project/Camera.md
+ - Apendix: project/apendix.md
