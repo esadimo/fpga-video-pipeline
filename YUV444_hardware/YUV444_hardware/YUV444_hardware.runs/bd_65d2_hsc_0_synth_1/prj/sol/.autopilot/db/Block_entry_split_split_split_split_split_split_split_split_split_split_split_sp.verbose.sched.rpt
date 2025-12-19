@@ -1,0 +1,108 @@
+
+
+================================================================
+== Vitis HLS Report for 'Block_entry_split_split_split_split_split_split_split_split_split_split_split_sp'
+================================================================
+* Date:           Thu Dec 11 22:00:48 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  1.915 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        0|        0|      0 ns|      0 ns|    0|    0|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 0
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 1
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.91>
+ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%ColorMode_read = read i8 @_ssdm_op_Read.ap_auto.i8P0A, i8 %ColorMode" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_hsc_0_synth_1/prj/sol/.autopilot/db/v_hscaler.cpp:150]   --->   Operation 2 'read' 'ColorMode_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 3 [1/1] (1.91ns)   --->   "%bPassThruHcr1 = icmp_ne  i8 %ColorMode_read, i8 2" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_hsc_0_synth_1/prj/sol/.autopilot/db/v_hscaler.cpp:150]   --->   Operation 3 'icmp' 'bPassThruHcr1' <Predicate = true> <Delay = 1.91> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.91> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%ret_ln150 = ret i1 %bPassThruHcr1" [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_hsc_0_synth_1/prj/sol/.autopilot/db/v_hscaler.cpp:150]   --->   Operation 4 'ret' 'ret_ln150' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 13.468ns, clock uncertainty: 3.636ns.
+
+ <State 1>: 1.915ns
+The critical path consists of the following:
+	wire read operation ('ColorMode_read', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_hsc_0_synth_1/prj/sol/.autopilot/db/v_hscaler.cpp:150) on port 'ColorMode' (C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_hsc_0_synth_1/prj/sol/.autopilot/db/v_hscaler.cpp:150) [2]  (0.000 ns)
+	'icmp' operation 1 bit ('bPassThruHcr1', C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_hsc_0_synth_1/prj/sol/.autopilot/db/v_hscaler.cpp:150) [3]  (1.915 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

@@ -1,0 +1,1726 @@
+<stg><name>hscale_core_polyphase</name>
+
+
+<trans_list>
+
+<trans id="76" from="1" to="2">
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+</trans>
+
+<trans id="77" from="2" to="3">
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+</trans>
+
+<trans id="78" from="3" to="4">
+<condition id="-1">
+<or_exp><and_exp><literal name="icmp_ln682" val="0"/>
+</and_exp></or_exp>
+</condition>
+</trans>
+
+<trans id="80" from="4" to="3">
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+</trans>
+</trans_list>
+
+
+
+<state_list>
+
+<state id="1" st_id="1">
+
+<operation id="5" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="8" bw="10" op_0_bw="32">
+<![CDATA[
+entry:0 %y = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="y"/></StgValue>
+</operation>
+
+<operation id="6" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="9" bw="8" op_0_bw="32">
+<![CDATA[
+entry:1 %PixArray_1_0_val1_lcssa75 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_1_0_val1_lcssa75"/></StgValue>
+</operation>
+
+<operation id="7" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="10" bw="8" op_0_bw="32">
+<![CDATA[
+entry:2 %PixArray_1_1_val4_lcssa77 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_1_1_val4_lcssa77"/></StgValue>
+</operation>
+
+<operation id="8" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="11" bw="8" op_0_bw="32">
+<![CDATA[
+entry:3 %PixArray_1_2_val7_lcssa79 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_1_2_val7_lcssa79"/></StgValue>
+</operation>
+
+<operation id="9" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="12" bw="8" op_0_bw="32">
+<![CDATA[
+entry:4 %PixArray_0_0_val10_lcssa81 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_0_0_val10_lcssa81"/></StgValue>
+</operation>
+
+<operation id="10" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="13" bw="8" op_0_bw="32">
+<![CDATA[
+entry:5 %PixArray_0_1_val13_lcssa83 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_0_1_val13_lcssa83"/></StgValue>
+</operation>
+
+<operation id="11" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="14" bw="8" op_0_bw="32">
+<![CDATA[
+entry:6 %PixArray_0_2_val16_lcssa85 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_0_2_val16_lcssa85"/></StgValue>
+</operation>
+
+<operation id="12" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="15" bw="8" op_0_bw="32">
+<![CDATA[
+entry:7 %PixArray_2_0_val19_lcssa87 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_2_0_val19_lcssa87"/></StgValue>
+</operation>
+
+<operation id="13" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="16" bw="8" op_0_bw="32">
+<![CDATA[
+entry:8 %PixArray_2_1_val22_lcssa89 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_2_1_val22_lcssa89"/></StgValue>
+</operation>
+
+<operation id="14" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="17" bw="8" op_0_bw="32">
+<![CDATA[
+entry:9 %PixArray_2_2_val25_lcssa91 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_2_2_val25_lcssa91"/></StgValue>
+</operation>
+
+<operation id="15" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="18" bw="8" op_0_bw="32">
+<![CDATA[
+entry:10 %PixArray_3_0_val28_lcssa93 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_3_0_val28_lcssa93"/></StgValue>
+</operation>
+
+<operation id="16" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="19" bw="8" op_0_bw="32">
+<![CDATA[
+entry:11 %PixArray_3_1_val31_lcssa95 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_3_1_val31_lcssa95"/></StgValue>
+</operation>
+
+<operation id="17" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="20" bw="8" op_0_bw="32">
+<![CDATA[
+entry:12 %PixArray_3_2_val34_lcssa97 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_3_2_val34_lcssa97"/></StgValue>
+</operation>
+
+<operation id="18" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="21" bw="8" op_0_bw="32">
+<![CDATA[
+entry:13 %PixArray_4_0_val37_lcssa99 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_4_0_val37_lcssa99"/></StgValue>
+</operation>
+
+<operation id="19" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="22" bw="8" op_0_bw="32">
+<![CDATA[
+entry:14 %PixArray_4_1_val40_lcssa101 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_4_1_val40_lcssa101"/></StgValue>
+</operation>
+
+<operation id="20" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="23" bw="8" op_0_bw="32">
+<![CDATA[
+entry:15 %PixArray_4_2_val43_lcssa103 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_4_2_val43_lcssa103"/></StgValue>
+</operation>
+
+<operation id="21" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="24" bw="8" op_0_bw="32">
+<![CDATA[
+entry:16 %PixArray_5_0_val46_lcssa105 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_5_0_val46_lcssa105"/></StgValue>
+</operation>
+
+<operation id="22" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="25" bw="8" op_0_bw="32">
+<![CDATA[
+entry:17 %PixArray_5_1_val49_lcssa107 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_5_1_val49_lcssa107"/></StgValue>
+</operation>
+
+<operation id="23" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="26" bw="8" op_0_bw="32">
+<![CDATA[
+entry:18 %PixArray_5_2_val52_lcssa109 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_5_2_val52_lcssa109"/></StgValue>
+</operation>
+
+<operation id="24" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="27" bw="8" op_0_bw="32">
+<![CDATA[
+entry:19 %PixArray_6_0_val55_lcssa111 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_6_0_val55_lcssa111"/></StgValue>
+</operation>
+
+<operation id="25" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="28" bw="8" op_0_bw="32">
+<![CDATA[
+entry:20 %PixArray_6_1_val57_lcssa113 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_6_1_val57_lcssa113"/></StgValue>
+</operation>
+
+<operation id="26" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="29" bw="8" op_0_bw="32">
+<![CDATA[
+entry:21 %PixArray_6_2_val59_lcssa115 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_6_2_val59_lcssa115"/></StgValue>
+</operation>
+
+<operation id="27" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="30" bw="8" op_0_bw="32">
+<![CDATA[
+entry:22 %PixArray_7_0_val61_lcssa117 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_7_0_val61_lcssa117"/></StgValue>
+</operation>
+
+<operation id="28" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="31" bw="8" op_0_bw="32">
+<![CDATA[
+entry:23 %PixArray_7_1_val64_lcssa119 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_7_1_val64_lcssa119"/></StgValue>
+</operation>
+
+<operation id="29" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="32" bw="8" op_0_bw="32">
+<![CDATA[
+entry:24 %PixArray_7_2_val67_lcssa121 = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="PixArray_7_2_val67_lcssa121"/></StgValue>
+</operation>
+
+<operation id="30" st_id="1" stage="1" lat="1">
+<core>RAM_1P_LUTRAM</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="42" bw="16" op_0_bw="64">
+<![CDATA[
+entry:34 %FiltCoeff = alloca i64 1
+
+]]></Node>
+<StgValue><ssdm name="FiltCoeff"/><MemPortTyVec>2 </MemPortTyVec>
+</StgValue>
+</operation>
+
+<operation id="31" st_id="1" stage="1" lat="1">
+<core>RAM_1P_LUTRAM</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="43" bw="16" op_0_bw="64">
+<![CDATA[
+entry:35 %FiltCoeff_1 = alloca i64 1
+
+]]></Node>
+<StgValue><ssdm name="FiltCoeff_1"/><MemPortTyVec>2 </MemPortTyVec>
+</StgValue>
+</operation>
+
+<operation id="32" st_id="1" stage="1" lat="1">
+<core>RAM_1P_LUTRAM</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="44" bw="16" op_0_bw="64">
+<![CDATA[
+entry:36 %FiltCoeff_2 = alloca i64 1
+
+]]></Node>
+<StgValue><ssdm name="FiltCoeff_2"/><MemPortTyVec>2 </MemPortTyVec>
+</StgValue>
+</operation>
+
+<operation id="33" st_id="1" stage="1" lat="1">
+<core>RAM_1P_LUTRAM</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="45" bw="16" op_0_bw="64">
+<![CDATA[
+entry:37 %FiltCoeff_3 = alloca i64 1
+
+]]></Node>
+<StgValue><ssdm name="FiltCoeff_3"/><MemPortTyVec>2 </MemPortTyVec>
+</StgValue>
+</operation>
+
+<operation id="34" st_id="1" stage="1" lat="1">
+<core>RAM_1P_LUTRAM</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="46" bw="16" op_0_bw="64">
+<![CDATA[
+entry:38 %FiltCoeff_4 = alloca i64 1
+
+]]></Node>
+<StgValue><ssdm name="FiltCoeff_4"/><MemPortTyVec>2 </MemPortTyVec>
+</StgValue>
+</operation>
+
+<operation id="35" st_id="1" stage="1" lat="1">
+<core>RAM_1P_LUTRAM</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="47" bw="16" op_0_bw="64">
+<![CDATA[
+entry:39 %FiltCoeff_5 = alloca i64 1
+
+]]></Node>
+<StgValue><ssdm name="FiltCoeff_5"/><MemPortTyVec>2 </MemPortTyVec>
+</StgValue>
+</operation>
+
+<operation id="36" st_id="1" stage="2" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="61" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16" op_3_bw="16" op_4_bw="16" op_5_bw="16" op_6_bw="16" op_7_bw="16">
+<![CDATA[
+entry:53 %call_ln0 = call void @hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap, i16 %FiltCoeff, i16 %FiltCoeff_1, i16 %FiltCoeff_2, i16 %FiltCoeff_3, i16 %FiltCoeff_4, i16 %FiltCoeff_5, i16 %hfltCoeff
+
+]]></Node>
+<StgValue><ssdm name="call_ln0"/></StgValue>
+</operation>
+
+<operation id="37" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="64" bw="0" op_0_bw="10" op_1_bw="10">
+<![CDATA[
+entry:56 %store_ln632 = store i10 0, i10 %y
+
+]]></Node>
+<StgValue><ssdm name="store_ln632"/></StgValue>
+</operation>
+</state>
+
+<state id="2" st_id="2">
+
+<operation id="38" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="33" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="0">
+<![CDATA[
+entry:25 %specstablecontent_ln0 = specstablecontent void @_ssdm_op_SpecStableContent, i16 %WidthOut, void 
+
+]]></Node>
+<StgValue><ssdm name="specstablecontent_ln0"/></StgValue>
+</operation>
+
+<operation id="39" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="34" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="0">
+<![CDATA[
+entry:26 %specstablecontent_ln0 = specstablecontent void @_ssdm_op_SpecStableContent, i16 %WidthIn, void 
+
+]]></Node>
+<StgValue><ssdm name="specstablecontent_ln0"/></StgValue>
+</operation>
+
+<operation id="40" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="35" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="0">
+<![CDATA[
+entry:27 %specstablecontent_ln0 = specstablecontent void @_ssdm_op_SpecStableContent, i16 %Height, void 
+
+]]></Node>
+<StgValue><ssdm name="specstablecontent_ln0"/></StgValue>
+</operation>
+
+<operation id="41" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="36" bw="0" op_0_bw="0" op_1_bw="9" op_2_bw="64" op_3_bw="64" op_4_bw="64">
+<![CDATA[
+entry:28 %specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i9 %phasesH, i64 666, i64 207, i64 1
+
+]]></Node>
+<StgValue><ssdm name="specmemcore_ln0"/></StgValue>
+</operation>
+
+<operation id="42" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="37" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="64" op_3_bw="64" op_4_bw="64">
+<![CDATA[
+entry:29 %specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i16 %hfltCoeff, i64 666, i64 207, i64 1
+
+]]></Node>
+<StgValue><ssdm name="specmemcore_ln0"/></StgValue>
+</operation>
+
+<operation id="43" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="38" bw="0" op_0_bw="0" op_1_bw="24" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
+<![CDATA[
+entry:30 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i24 %stream_scaled, void @empty_11, i32 0, i32 0, void @empty_12, i32 0, i32 0, void @empty_12, void @empty_12, void @empty_12, i32 0, i32 0, i32 0, i32 0, void @empty_12, void @empty_12, i32 4294967295, i32 0, i32 0
+
+]]></Node>
+<StgValue><ssdm name="specinterface_ln0"/></StgValue>
+</operation>
+
+<operation id="44" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="39" bw="0" op_0_bw="0" op_1_bw="24" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
+<![CDATA[
+entry:31 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i24 %stream_upsampled, void @empty_11, i32 0, i32 0, void @empty_12, i32 0, i32 0, void @empty_12, void @empty_12, void @empty_12, i32 0, i32 0, i32 0, i32 0, void @empty_12, void @empty_12, i32 4294967295, i32 0, i32 0
+
+]]></Node>
+<StgValue><ssdm name="specinterface_ln0"/></StgValue>
+</operation>
+
+<operation id="45" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="40" bw="0" op_0_bw="0" op_1_bw="9" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
+<![CDATA[
+entry:32 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i9 %phasesH, void @empty_1, i32 0, i32 0, void @empty_12, i32 1, i32 0, void @empty_12, void @empty_12, void @empty_12, i32 0, i32 0, i32 0, i32 0, void @empty_12, void @empty_12, i32 4294967295, i32 0, i32 0
+
+]]></Node>
+<StgValue><ssdm name="specinterface_ln0"/></StgValue>
+</operation>
+
+<operation id="46" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="41" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
+<![CDATA[
+entry:33 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %hfltCoeff, void @empty_1, i32 0, i32 0, void @empty_12, i32 1, i32 0, void @empty_12, void @empty_12, void @empty_12, i32 0, i32 0, i32 0, i32 0, void @empty_12, void @empty_12, i32 4294967295, i32 0, i32 0
+
+]]></Node>
+<StgValue><ssdm name="specinterface_ln0"/></StgValue>
+</operation>
+
+<operation id="47" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="48" bw="16" op_0_bw="16" op_1_bw="16">
+<![CDATA[
+entry:40 %Height_read = read i16 @_ssdm_op_Read.ap_auto.i16P0A, i16 %Height
+
+]]></Node>
+<StgValue><ssdm name="Height_read"/></StgValue>
+</operation>
+
+<operation id="48" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="49" bw="10" op_0_bw="16">
+<![CDATA[
+entry:41 %trunc_ln642 = trunc i16 %Height_read
+
+]]></Node>
+<StgValue><ssdm name="trunc_ln642"/></StgValue>
+</operation>
+
+<operation id="49" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="50" bw="16" op_0_bw="16" op_1_bw="16">
+<![CDATA[
+entry:42 %WidthOut_read = read i16 @_ssdm_op_Read.ap_auto.i16P0A, i16 %WidthOut
+
+]]></Node>
+<StgValue><ssdm name="WidthOut_read"/></StgValue>
+</operation>
+
+<operation id="50" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="51" bw="16" op_0_bw="16" op_1_bw="16">
+<![CDATA[
+entry:43 %WidthIn_read = read i16 @_ssdm_op_Read.ap_auto.i16P0A, i16 %WidthIn
+
+]]></Node>
+<StgValue><ssdm name="WidthIn_read"/></StgValue>
+</operation>
+
+<operation id="51" st_id="2" stage="1" lat="1">
+<core>Cmp</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="52" bw="1" op_0_bw="16" op_1_bw="16">
+<![CDATA[
+entry:44 %icmp_ln224 = icmp_ult  i16 %WidthOut_read, i16 %WidthIn_read
+
+]]></Node>
+<StgValue><ssdm name="icmp_ln224"/></StgValue>
+</operation>
+
+<operation id="52" st_id="2" stage="1" lat="1">
+<core>Sel</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="53" bw="16" op_0_bw="1" op_1_bw="16" op_2_bw="16">
+<![CDATA[
+entry:45 %select_ln645 = select i1 %icmp_ln224, i16 %WidthIn_read, i16 %WidthOut_read
+
+]]></Node>
+<StgValue><ssdm name="select_ln645"/></StgValue>
+</operation>
+
+<operation id="53" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="54" bw="11" op_0_bw="16">
+<![CDATA[
+entry:46 %TotalPixels = trunc i16 %select_ln645
+
+]]></Node>
+<StgValue><ssdm name="TotalPixels"/></StgValue>
+</operation>
+
+<operation id="54" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="55" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="64" op_3_bw="64" op_4_bw="64">
+<![CDATA[
+entry:47 %specmemcore_ln666 = specmemcore void @_ssdm_op_SpecMemCore, i16 %FiltCoeff_5, i64 666, i64 19, i64 18446744073709551615
+
+]]></Node>
+<StgValue><ssdm name="specmemcore_ln666"/></StgValue>
+</operation>
+
+<operation id="55" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="56" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="64" op_3_bw="64" op_4_bw="64">
+<![CDATA[
+entry:48 %specmemcore_ln666 = specmemcore void @_ssdm_op_SpecMemCore, i16 %FiltCoeff_4, i64 666, i64 19, i64 18446744073709551615
+
+]]></Node>
+<StgValue><ssdm name="specmemcore_ln666"/></StgValue>
+</operation>
+
+<operation id="56" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="57" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="64" op_3_bw="64" op_4_bw="64">
+<![CDATA[
+entry:49 %specmemcore_ln666 = specmemcore void @_ssdm_op_SpecMemCore, i16 %FiltCoeff_3, i64 666, i64 19, i64 18446744073709551615
+
+]]></Node>
+<StgValue><ssdm name="specmemcore_ln666"/></StgValue>
+</operation>
+
+<operation id="57" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="58" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="64" op_3_bw="64" op_4_bw="64">
+<![CDATA[
+entry:50 %specmemcore_ln666 = specmemcore void @_ssdm_op_SpecMemCore, i16 %FiltCoeff_2, i64 666, i64 19, i64 18446744073709551615
+
+]]></Node>
+<StgValue><ssdm name="specmemcore_ln666"/></StgValue>
+</operation>
+
+<operation id="58" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="59" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="64" op_3_bw="64" op_4_bw="64">
+<![CDATA[
+entry:51 %specmemcore_ln666 = specmemcore void @_ssdm_op_SpecMemCore, i16 %FiltCoeff_1, i64 666, i64 19, i64 18446744073709551615
+
+]]></Node>
+<StgValue><ssdm name="specmemcore_ln666"/></StgValue>
+</operation>
+
+<operation id="59" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="60" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="64" op_3_bw="64" op_4_bw="64">
+<![CDATA[
+entry:52 %specmemcore_ln666 = specmemcore void @_ssdm_op_SpecMemCore, i16 %FiltCoeff, i64 666, i64 19, i64 18446744073709551615
+
+]]></Node>
+<StgValue><ssdm name="specmemcore_ln666"/></StgValue>
+</operation>
+
+<operation id="60" st_id="2" stage="1" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="61" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16" op_3_bw="16" op_4_bw="16" op_5_bw="16" op_6_bw="16" op_7_bw="16">
+<![CDATA[
+entry:53 %call_ln0 = call void @hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap, i16 %FiltCoeff, i16 %FiltCoeff_1, i16 %FiltCoeff_2, i16 %FiltCoeff_3, i16 %FiltCoeff_4, i16 %FiltCoeff_5, i16 %hfltCoeff
+
+]]></Node>
+<StgValue><ssdm name="call_ln0"/></StgValue>
+</operation>
+
+<operation id="61" st_id="2" stage="1" lat="1">
+<core>Adder</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="62" bw="11" op_0_bw="11" op_1_bw="11">
+<![CDATA[
+entry:54 %LoopSize = add i11 %TotalPixels, i11 4
+
+]]></Node>
+<StgValue><ssdm name="LoopSize"/></StgValue>
+</operation>
+
+<operation id="62" st_id="2" stage="1" lat="1">
+<core>Adder</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="63" bw="11" op_0_bw="11" op_1_bw="11">
+<![CDATA[
+entry:55 %add_ln682 = add i11 %TotalPixels, i11 5
+
+]]></Node>
+<StgValue><ssdm name="add_ln682"/></StgValue>
+</operation>
+
+<operation id="63" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="65" bw="0" op_0_bw="0">
+<![CDATA[
+entry:57 %br_ln682 = br void %loop_width
+
+]]></Node>
+<StgValue><ssdm name="br_ln682"/></StgValue>
+</operation>
+</state>
+
+<state id="3" st_id="3">
+
+<operation id="64" st_id="3" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="67" bw="10" op_0_bw="10" op_1_bw="0">
+<![CDATA[
+loop_width:0 %y_3 = load i10 %y
+
+]]></Node>
+<StgValue><ssdm name="y_3"/></StgValue>
+</operation>
+
+<operation id="65" st_id="3" stage="1" lat="1">
+<core>Cmp</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="68" bw="1" op_0_bw="10" op_1_bw="10">
+<![CDATA[
+loop_width:1 %icmp_ln682 = icmp_eq  i10 %y_3, i10 %trunc_ln642
+
+]]></Node>
+<StgValue><ssdm name="icmp_ln682"/></StgValue>
+</operation>
+
+<operation id="66" st_id="3" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="69" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
+<![CDATA[
+loop_width:2 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 16, i64 720, i64 0
+
+]]></Node>
+<StgValue><ssdm name="speclooptripcount_ln0"/></StgValue>
+</operation>
+
+<operation id="67" st_id="3" stage="1" lat="1">
+<core>Adder</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="70" bw="10" op_0_bw="10" op_1_bw="10">
+<![CDATA[
+loop_width:3 %y_4 = add i10 %y_3, i10 1
+
+]]></Node>
+<StgValue><ssdm name="y_4"/></StgValue>
+</operation>
+
+<operation id="68" st_id="3" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="71" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
+<![CDATA[
+loop_width:4 %br_ln682 = br i1 %icmp_ln682, void %loop_width.split, void %for.end192
+
+]]></Node>
+<StgValue><ssdm name="br_ln682"/></StgValue>
+</operation>
+
+<operation id="69" st_id="3" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp><literal name="icmp_ln682" val="0"/>
+</and_exp></or_exp>
+</condition>
+
+<Node id="74" bw="32" op_0_bw="32">
+<![CDATA[
+loop_width.split:1 %empty = wait i32 @_ssdm_op_Wait
+
+]]></Node>
+<StgValue><ssdm name="empty"/></StgValue>
+</operation>
+
+<operation id="70" st_id="3" stage="2" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp><literal name="icmp_ln682" val="0"/>
+</and_exp></or_exp>
+</condition>
+
+<Node id="75" bw="0" op_0_bw="0" op_1_bw="11" op_2_bw="9" op_3_bw="16" op_4_bw="16" op_5_bw="16" op_6_bw="16" op_7_bw="16" op_8_bw="16" op_9_bw="11" op_10_bw="16" op_11_bw="24" op_12_bw="24" op_13_bw="8" op_14_bw="8" op_15_bw="8" op_16_bw="8" op_17_bw="8" op_18_bw="8" op_19_bw="8" op_20_bw="8" op_21_bw="8" op_22_bw="8" op_23_bw="8" op_24_bw="8" op_25_bw="8" op_26_bw="8" op_27_bw="8" op_28_bw="8" op_29_bw="8" op_30_bw="8" op_31_bw="8" op_32_bw="8" op_33_bw="8" op_34_bw="8" op_35_bw="8" op_36_bw="8" op_37_bw="0" op_38_bw="0">
+<![CDATA[
+loop_width.split:2 %call_ln682 = call void @hscale_core_polyphase_Pipeline_loop_width, i11 %add_ln682, i9 %phasesH, i16 %FiltCoeff, i16 %FiltCoeff_1, i16 %FiltCoeff_2, i16 %FiltCoeff_3, i16 %FiltCoeff_4, i16 %FiltCoeff_5, i11 %LoopSize, i16 %WidthIn_read, i24 %stream_upsampled, i24 %stream_scaled, i8 %PixArray_7_2_val67_lcssa121, i8 %PixArray_7_1_val64_lcssa119, i8 %PixArray_7_0_val61_lcssa117, i8 %PixArray_6_2_val59_lcssa115, i8 %PixArray_6_1_val57_lcssa113, i8 %PixArray_6_0_val55_lcssa111, i8 %PixArray_5_2_val52_lcssa109, i8 %PixArray_5_1_val49_lcssa107, i8 %PixArray_5_0_val46_lcssa105, i8 %PixArray_4_2_val43_lcssa103, i8 %PixArray_4_1_val40_lcssa101, i8 %PixArray_4_0_val37_lcssa99, i8 %PixArray_3_2_val34_lcssa97, i8 %PixArray_3_1_val31_lcssa95, i8 %PixArray_3_0_val28_lcssa93, i8 %PixArray_2_2_val25_lcssa91, i8 %PixArray_2_1_val22_lcssa89, i8 %PixArray_2_0_val19_lcssa87, i8 %PixArray_0_2_val16_lcssa85, i8 %PixArray_0_1_val13_lcssa83, i8 %PixArray_0_0_val10_lcssa81, i8 %PixArray_1_2_val7_lcssa79, i8 %PixArray_1_1_val4_lcssa77, i8 %PixArray_1_0_val1_lcssa75
+
+]]></Node>
+<StgValue><ssdm name="call_ln682"/></StgValue>
+</operation>
+
+<operation id="71" st_id="3" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp><literal name="icmp_ln682" val="0"/>
+</and_exp></or_exp>
+</condition>
+
+<Node id="76" bw="0" op_0_bw="10" op_1_bw="10" op_2_bw="0" op_3_bw="0">
+<![CDATA[
+loop_width.split:3 %store_ln632 = store i10 %y_4, i10 %y
+
+]]></Node>
+<StgValue><ssdm name="store_ln632"/></StgValue>
+</operation>
+
+<operation id="72" st_id="3" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp><literal name="icmp_ln682" val="1"/>
+</and_exp></or_exp>
+</condition>
+
+<Node id="79" bw="0">
+<![CDATA[
+for.end192:0 %ret_ln981 = ret
+
+]]></Node>
+<StgValue><ssdm name="ret_ln981"/></StgValue>
+</operation>
+</state>
+
+<state id="4" st_id="4">
+
+<operation id="73" st_id="4" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="73" bw="0" op_0_bw="0" op_1_bw="0">
+<![CDATA[
+loop_width.split:0 %specloopname_ln682 = specloopname void @_ssdm_op_SpecLoopName, void @empty_20
+
+]]></Node>
+<StgValue><ssdm name="specloopname_ln682"/></StgValue>
+</operation>
+
+<operation id="74" st_id="4" stage="1" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="75" bw="0" op_0_bw="0" op_1_bw="11" op_2_bw="9" op_3_bw="16" op_4_bw="16" op_5_bw="16" op_6_bw="16" op_7_bw="16" op_8_bw="16" op_9_bw="11" op_10_bw="16" op_11_bw="24" op_12_bw="24" op_13_bw="8" op_14_bw="8" op_15_bw="8" op_16_bw="8" op_17_bw="8" op_18_bw="8" op_19_bw="8" op_20_bw="8" op_21_bw="8" op_22_bw="8" op_23_bw="8" op_24_bw="8" op_25_bw="8" op_26_bw="8" op_27_bw="8" op_28_bw="8" op_29_bw="8" op_30_bw="8" op_31_bw="8" op_32_bw="8" op_33_bw="8" op_34_bw="8" op_35_bw="8" op_36_bw="8" op_37_bw="0" op_38_bw="0">
+<![CDATA[
+loop_width.split:2 %call_ln682 = call void @hscale_core_polyphase_Pipeline_loop_width, i11 %add_ln682, i9 %phasesH, i16 %FiltCoeff, i16 %FiltCoeff_1, i16 %FiltCoeff_2, i16 %FiltCoeff_3, i16 %FiltCoeff_4, i16 %FiltCoeff_5, i11 %LoopSize, i16 %WidthIn_read, i24 %stream_upsampled, i24 %stream_scaled, i8 %PixArray_7_2_val67_lcssa121, i8 %PixArray_7_1_val64_lcssa119, i8 %PixArray_7_0_val61_lcssa117, i8 %PixArray_6_2_val59_lcssa115, i8 %PixArray_6_1_val57_lcssa113, i8 %PixArray_6_0_val55_lcssa111, i8 %PixArray_5_2_val52_lcssa109, i8 %PixArray_5_1_val49_lcssa107, i8 %PixArray_5_0_val46_lcssa105, i8 %PixArray_4_2_val43_lcssa103, i8 %PixArray_4_1_val40_lcssa101, i8 %PixArray_4_0_val37_lcssa99, i8 %PixArray_3_2_val34_lcssa97, i8 %PixArray_3_1_val31_lcssa95, i8 %PixArray_3_0_val28_lcssa93, i8 %PixArray_2_2_val25_lcssa91, i8 %PixArray_2_1_val22_lcssa89, i8 %PixArray_2_0_val19_lcssa87, i8 %PixArray_0_2_val16_lcssa85, i8 %PixArray_0_1_val13_lcssa83, i8 %PixArray_0_0_val10_lcssa81, i8 %PixArray_1_2_val7_lcssa79, i8 %PixArray_1_1_val4_lcssa77, i8 %PixArray_1_0_val1_lcssa75
+
+]]></Node>
+<StgValue><ssdm name="call_ln682"/></StgValue>
+</operation>
+
+<operation id="75" st_id="4" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="77" bw="0" op_0_bw="0">
+<![CDATA[
+loop_width.split:4 %br_ln682 = br void %loop_width
+
+]]></Node>
+<StgValue><ssdm name="br_ln682"/></StgValue>
+</operation>
+</state>
+</state_list>
+
+
+<ports>
+<port id="81" name="stream_upsampled" dir="0" iftype="3">
+<core>NULL</core><StgValue><ssdm name="stream_upsampled"/></StgValue>
+</port>
+<port id="82" name="Height" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="Height"/></StgValue>
+</port>
+<port id="83" name="WidthIn" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="WidthIn"/></StgValue>
+</port>
+<port id="84" name="WidthOut" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="WidthOut"/></StgValue>
+</port>
+<port id="85" name="hfltCoeff" dir="0" iftype="1">
+<core>RAM_1P</core><StgValue><ssdm name="hfltCoeff"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="86" name="phasesH" dir="0" iftype="1">
+<core>RAM_1P</core><StgValue><ssdm name="phasesH"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="87" name="stream_scaled" dir="1" iftype="3">
+<core>NULL</core><StgValue><ssdm name="stream_scaled"/></StgValue>
+</port>
+</ports>
+
+
+<dataflows>
+<dataflow id="89" from="StgValue_88" to="y" fromId="88" toId="5">
+</dataflow>
+<dataflow id="90" from="StgValue_88" to="PixArray_1_0_val1_lcssa75" fromId="88" toId="6">
+</dataflow>
+<dataflow id="91" from="StgValue_88" to="PixArray_1_1_val4_lcssa77" fromId="88" toId="7">
+</dataflow>
+<dataflow id="92" from="StgValue_88" to="PixArray_1_2_val7_lcssa79" fromId="88" toId="8">
+</dataflow>
+<dataflow id="93" from="StgValue_88" to="PixArray_0_0_val10_lcssa81" fromId="88" toId="9">
+</dataflow>
+<dataflow id="94" from="StgValue_88" to="PixArray_0_1_val13_lcssa83" fromId="88" toId="10">
+</dataflow>
+<dataflow id="95" from="StgValue_88" to="PixArray_0_2_val16_lcssa85" fromId="88" toId="11">
+</dataflow>
+<dataflow id="96" from="StgValue_88" to="PixArray_2_0_val19_lcssa87" fromId="88" toId="12">
+</dataflow>
+<dataflow id="97" from="StgValue_88" to="PixArray_2_1_val22_lcssa89" fromId="88" toId="13">
+</dataflow>
+<dataflow id="98" from="StgValue_88" to="PixArray_2_2_val25_lcssa91" fromId="88" toId="14">
+</dataflow>
+<dataflow id="99" from="StgValue_88" to="PixArray_3_0_val28_lcssa93" fromId="88" toId="15">
+</dataflow>
+<dataflow id="100" from="StgValue_88" to="PixArray_3_1_val31_lcssa95" fromId="88" toId="16">
+</dataflow>
+<dataflow id="101" from="StgValue_88" to="PixArray_3_2_val34_lcssa97" fromId="88" toId="17">
+</dataflow>
+<dataflow id="102" from="StgValue_88" to="PixArray_4_0_val37_lcssa99" fromId="88" toId="18">
+</dataflow>
+<dataflow id="103" from="StgValue_88" to="PixArray_4_1_val40_lcssa101" fromId="88" toId="19">
+</dataflow>
+<dataflow id="104" from="StgValue_88" to="PixArray_4_2_val43_lcssa103" fromId="88" toId="20">
+</dataflow>
+<dataflow id="105" from="StgValue_88" to="PixArray_5_0_val46_lcssa105" fromId="88" toId="21">
+</dataflow>
+<dataflow id="106" from="StgValue_88" to="PixArray_5_1_val49_lcssa107" fromId="88" toId="22">
+</dataflow>
+<dataflow id="107" from="StgValue_88" to="PixArray_5_2_val52_lcssa109" fromId="88" toId="23">
+</dataflow>
+<dataflow id="108" from="StgValue_88" to="PixArray_6_0_val55_lcssa111" fromId="88" toId="24">
+</dataflow>
+<dataflow id="109" from="StgValue_88" to="PixArray_6_1_val57_lcssa113" fromId="88" toId="25">
+</dataflow>
+<dataflow id="110" from="StgValue_88" to="PixArray_6_2_val59_lcssa115" fromId="88" toId="26">
+</dataflow>
+<dataflow id="111" from="StgValue_88" to="PixArray_7_0_val61_lcssa117" fromId="88" toId="27">
+</dataflow>
+<dataflow id="112" from="StgValue_88" to="PixArray_7_1_val64_lcssa119" fromId="88" toId="28">
+</dataflow>
+<dataflow id="113" from="StgValue_88" to="PixArray_7_2_val67_lcssa121" fromId="88" toId="29">
+</dataflow>
+<dataflow id="115" from="StgValue_114" to="FiltCoeff" fromId="114" toId="30">
+</dataflow>
+<dataflow id="116" from="StgValue_114" to="FiltCoeff_1" fromId="114" toId="31">
+</dataflow>
+<dataflow id="117" from="StgValue_114" to="FiltCoeff_2" fromId="114" toId="32">
+</dataflow>
+<dataflow id="118" from="StgValue_114" to="FiltCoeff_3" fromId="114" toId="33">
+</dataflow>
+<dataflow id="119" from="StgValue_114" to="FiltCoeff_4" fromId="114" toId="34">
+</dataflow>
+<dataflow id="120" from="StgValue_114" to="FiltCoeff_5" fromId="114" toId="35">
+</dataflow>
+<dataflow id="122" from="hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap" to="call_ln0" fromId="121" toId="36">
+</dataflow>
+<dataflow id="123" from="FiltCoeff" to="call_ln0" fromId="30" toId="36">
+</dataflow>
+<dataflow id="124" from="FiltCoeff_1" to="call_ln0" fromId="31" toId="36">
+</dataflow>
+<dataflow id="125" from="FiltCoeff_2" to="call_ln0" fromId="32" toId="36">
+</dataflow>
+<dataflow id="126" from="FiltCoeff_3" to="call_ln0" fromId="33" toId="36">
+</dataflow>
+<dataflow id="127" from="FiltCoeff_4" to="call_ln0" fromId="34" toId="36">
+</dataflow>
+<dataflow id="128" from="FiltCoeff_5" to="call_ln0" fromId="35" toId="36">
+</dataflow>
+<dataflow id="129" from="hfltCoeff" to="call_ln0" fromId="85" toId="36">
+</dataflow>
+<dataflow id="131" from="StgValue_130" to="store_ln632" fromId="130" toId="37">
+</dataflow>
+<dataflow id="132" from="y" to="store_ln632" fromId="5" toId="37">
+</dataflow>
+<dataflow id="134" from="_ssdm_op_SpecStableContent" to="specstablecontent_ln0" fromId="133" toId="38">
+</dataflow>
+<dataflow id="135" from="WidthOut" to="specstablecontent_ln0" fromId="84" toId="38">
+</dataflow>
+<dataflow id="137" from="StgValue_136" to="specstablecontent_ln0" fromId="136" toId="38">
+</dataflow>
+<dataflow id="138" from="_ssdm_op_SpecStableContent" to="specstablecontent_ln0" fromId="133" toId="39">
+</dataflow>
+<dataflow id="139" from="WidthIn" to="specstablecontent_ln0" fromId="83" toId="39">
+</dataflow>
+<dataflow id="140" from="StgValue_136" to="specstablecontent_ln0" fromId="136" toId="39">
+</dataflow>
+<dataflow id="141" from="_ssdm_op_SpecStableContent" to="specstablecontent_ln0" fromId="133" toId="40">
+</dataflow>
+<dataflow id="142" from="Height" to="specstablecontent_ln0" fromId="82" toId="40">
+</dataflow>
+<dataflow id="143" from="StgValue_136" to="specstablecontent_ln0" fromId="136" toId="40">
+</dataflow>
+<dataflow id="145" from="_ssdm_op_SpecMemCore" to="specmemcore_ln0" fromId="144" toId="41">
+</dataflow>
+<dataflow id="146" from="phasesH" to="specmemcore_ln0" fromId="86" toId="41">
+</dataflow>
+<dataflow id="148" from="StgValue_147" to="specmemcore_ln0" fromId="147" toId="41">
+</dataflow>
+<dataflow id="150" from="StgValue_149" to="specmemcore_ln0" fromId="149" toId="41">
+</dataflow>
+<dataflow id="151" from="StgValue_114" to="specmemcore_ln0" fromId="114" toId="41">
+</dataflow>
+<dataflow id="152" from="_ssdm_op_SpecMemCore" to="specmemcore_ln0" fromId="144" toId="42">
+</dataflow>
+<dataflow id="153" from="hfltCoeff" to="specmemcore_ln0" fromId="85" toId="42">
+</dataflow>
+<dataflow id="154" from="StgValue_147" to="specmemcore_ln0" fromId="147" toId="42">
+</dataflow>
+<dataflow id="155" from="StgValue_149" to="specmemcore_ln0" fromId="149" toId="42">
+</dataflow>
+<dataflow id="156" from="StgValue_114" to="specmemcore_ln0" fromId="114" toId="42">
+</dataflow>
+<dataflow id="158" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="157" toId="43">
+</dataflow>
+<dataflow id="159" from="stream_scaled" to="specinterface_ln0" fromId="87" toId="43">
+</dataflow>
+<dataflow id="161" from="empty_11" to="specinterface_ln0" fromId="160" toId="43">
+</dataflow>
+<dataflow id="163" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="164" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="166" from="empty_12" to="specinterface_ln0" fromId="165" toId="43">
+</dataflow>
+<dataflow id="167" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="168" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="169" from="empty_12" to="specinterface_ln0" fromId="165" toId="43">
+</dataflow>
+<dataflow id="170" from="empty_12" to="specinterface_ln0" fromId="165" toId="43">
+</dataflow>
+<dataflow id="171" from="empty_12" to="specinterface_ln0" fromId="165" toId="43">
+</dataflow>
+<dataflow id="172" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="173" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="174" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="175" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="176" from="empty_12" to="specinterface_ln0" fromId="165" toId="43">
+</dataflow>
+<dataflow id="177" from="empty_12" to="specinterface_ln0" fromId="165" toId="43">
+</dataflow>
+<dataflow id="179" from="StgValue_178" to="specinterface_ln0" fromId="178" toId="43">
+</dataflow>
+<dataflow id="180" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="181" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="43">
+</dataflow>
+<dataflow id="182" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="157" toId="44">
+</dataflow>
+<dataflow id="183" from="stream_upsampled" to="specinterface_ln0" fromId="81" toId="44">
+</dataflow>
+<dataflow id="184" from="empty_11" to="specinterface_ln0" fromId="160" toId="44">
+</dataflow>
+<dataflow id="185" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="186" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="187" from="empty_12" to="specinterface_ln0" fromId="165" toId="44">
+</dataflow>
+<dataflow id="188" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="189" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="190" from="empty_12" to="specinterface_ln0" fromId="165" toId="44">
+</dataflow>
+<dataflow id="191" from="empty_12" to="specinterface_ln0" fromId="165" toId="44">
+</dataflow>
+<dataflow id="192" from="empty_12" to="specinterface_ln0" fromId="165" toId="44">
+</dataflow>
+<dataflow id="193" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="194" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="195" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="196" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="197" from="empty_12" to="specinterface_ln0" fromId="165" toId="44">
+</dataflow>
+<dataflow id="198" from="empty_12" to="specinterface_ln0" fromId="165" toId="44">
+</dataflow>
+<dataflow id="199" from="StgValue_178" to="specinterface_ln0" fromId="178" toId="44">
+</dataflow>
+<dataflow id="200" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="201" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="44">
+</dataflow>
+<dataflow id="202" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="157" toId="45">
+</dataflow>
+<dataflow id="203" from="phasesH" to="specinterface_ln0" fromId="86" toId="45">
+</dataflow>
+<dataflow id="205" from="empty_1" to="specinterface_ln0" fromId="204" toId="45">
+</dataflow>
+<dataflow id="206" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="45">
+</dataflow>
+<dataflow id="207" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="45">
+</dataflow>
+<dataflow id="208" from="empty_12" to="specinterface_ln0" fromId="165" toId="45">
+</dataflow>
+<dataflow id="209" from="StgValue_88" to="specinterface_ln0" fromId="88" toId="45">
+</dataflow>
+<dataflow id="210" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="45">
+</dataflow>
+<dataflow id="211" from="empty_12" to="specinterface_ln0" fromId="165" toId="45">
+</dataflow>
+<dataflow id="212" from="empty_12" to="specinterface_ln0" fromId="165" toId="45">
+</dataflow>
+<dataflow id="213" from="empty_12" to="specinterface_ln0" fromId="165" toId="45">
+</dataflow>
+<dataflow id="214" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="45">
+</dataflow>
+<dataflow id="215" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="45">
+</dataflow>
+<dataflow id="216" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="45">
+</dataflow>
+<dataflow id="217" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="45">
+</dataflow>
+<dataflow id="218" from="empty_12" to="specinterface_ln0" fromId="165" toId="45">
+</dataflow>
+<dataflow id="219" from="empty_12" to="specinterface_ln0" fromId="165" toId="45">
+</dataflow>
+<dataflow id="220" from="StgValue_178" to="specinterface_ln0" fromId="178" toId="45">
+</dataflow>
+<dataflow id="221" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="45">
+</dataflow>
+<dataflow id="222" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="45">
+</dataflow>
+<dataflow id="223" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="157" toId="46">
+</dataflow>
+<dataflow id="224" from="hfltCoeff" to="specinterface_ln0" fromId="85" toId="46">
+</dataflow>
+<dataflow id="225" from="empty_1" to="specinterface_ln0" fromId="204" toId="46">
+</dataflow>
+<dataflow id="226" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="46">
+</dataflow>
+<dataflow id="227" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="46">
+</dataflow>
+<dataflow id="228" from="empty_12" to="specinterface_ln0" fromId="165" toId="46">
+</dataflow>
+<dataflow id="229" from="StgValue_88" to="specinterface_ln0" fromId="88" toId="46">
+</dataflow>
+<dataflow id="230" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="46">
+</dataflow>
+<dataflow id="231" from="empty_12" to="specinterface_ln0" fromId="165" toId="46">
+</dataflow>
+<dataflow id="232" from="empty_12" to="specinterface_ln0" fromId="165" toId="46">
+</dataflow>
+<dataflow id="233" from="empty_12" to="specinterface_ln0" fromId="165" toId="46">
+</dataflow>
+<dataflow id="234" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="46">
+</dataflow>
+<dataflow id="235" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="46">
+</dataflow>
+<dataflow id="236" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="46">
+</dataflow>
+<dataflow id="237" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="46">
+</dataflow>
+<dataflow id="238" from="empty_12" to="specinterface_ln0" fromId="165" toId="46">
+</dataflow>
+<dataflow id="239" from="empty_12" to="specinterface_ln0" fromId="165" toId="46">
+</dataflow>
+<dataflow id="240" from="StgValue_178" to="specinterface_ln0" fromId="178" toId="46">
+</dataflow>
+<dataflow id="241" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="46">
+</dataflow>
+<dataflow id="242" from="StgValue_162" to="specinterface_ln0" fromId="162" toId="46">
+</dataflow>
+<dataflow id="244" from="_ssdm_op_Read.ap_auto.i16P0A" to="Height_read" fromId="243" toId="47">
+</dataflow>
+<dataflow id="245" from="Height" to="Height_read" fromId="82" toId="47">
+</dataflow>
+<dataflow id="246" from="Height_read" to="trunc_ln642" fromId="47" toId="48">
+</dataflow>
+<dataflow id="247" from="_ssdm_op_Read.ap_auto.i16P0A" to="WidthOut_read" fromId="243" toId="49">
+</dataflow>
+<dataflow id="248" from="WidthOut" to="WidthOut_read" fromId="84" toId="49">
+</dataflow>
+<dataflow id="249" from="_ssdm_op_Read.ap_auto.i16P0A" to="WidthIn_read" fromId="243" toId="50">
+</dataflow>
+<dataflow id="250" from="WidthIn" to="WidthIn_read" fromId="83" toId="50">
+</dataflow>
+<dataflow id="251" from="WidthOut_read" to="icmp_ln224" fromId="49" toId="51">
+</dataflow>
+<dataflow id="252" from="WidthIn_read" to="icmp_ln224" fromId="50" toId="51">
+</dataflow>
+<dataflow id="253" from="icmp_ln224" to="select_ln645" fromId="51" toId="52">
+</dataflow>
+<dataflow id="254" from="WidthIn_read" to="select_ln645" fromId="50" toId="52">
+</dataflow>
+<dataflow id="255" from="WidthOut_read" to="select_ln645" fromId="49" toId="52">
+</dataflow>
+<dataflow id="256" from="select_ln645" to="TotalPixels" fromId="52" toId="53">
+</dataflow>
+<dataflow id="257" from="_ssdm_op_SpecMemCore" to="specmemcore_ln666" fromId="144" toId="54">
+</dataflow>
+<dataflow id="258" from="FiltCoeff_5" to="specmemcore_ln666" fromId="35" toId="54">
+</dataflow>
+<dataflow id="259" from="StgValue_147" to="specmemcore_ln666" fromId="147" toId="54">
+</dataflow>
+<dataflow id="261" from="StgValue_260" to="specmemcore_ln666" fromId="260" toId="54">
+</dataflow>
+<dataflow id="263" from="StgValue_262" to="specmemcore_ln666" fromId="262" toId="54">
+</dataflow>
+<dataflow id="264" from="_ssdm_op_SpecMemCore" to="specmemcore_ln666" fromId="144" toId="55">
+</dataflow>
+<dataflow id="265" from="FiltCoeff_4" to="specmemcore_ln666" fromId="34" toId="55">
+</dataflow>
+<dataflow id="266" from="StgValue_147" to="specmemcore_ln666" fromId="147" toId="55">
+</dataflow>
+<dataflow id="267" from="StgValue_260" to="specmemcore_ln666" fromId="260" toId="55">
+</dataflow>
+<dataflow id="268" from="StgValue_262" to="specmemcore_ln666" fromId="262" toId="55">
+</dataflow>
+<dataflow id="269" from="_ssdm_op_SpecMemCore" to="specmemcore_ln666" fromId="144" toId="56">
+</dataflow>
+<dataflow id="270" from="FiltCoeff_3" to="specmemcore_ln666" fromId="33" toId="56">
+</dataflow>
+<dataflow id="271" from="StgValue_147" to="specmemcore_ln666" fromId="147" toId="56">
+</dataflow>
+<dataflow id="272" from="StgValue_260" to="specmemcore_ln666" fromId="260" toId="56">
+</dataflow>
+<dataflow id="273" from="StgValue_262" to="specmemcore_ln666" fromId="262" toId="56">
+</dataflow>
+<dataflow id="274" from="_ssdm_op_SpecMemCore" to="specmemcore_ln666" fromId="144" toId="57">
+</dataflow>
+<dataflow id="275" from="FiltCoeff_2" to="specmemcore_ln666" fromId="32" toId="57">
+</dataflow>
+<dataflow id="276" from="StgValue_147" to="specmemcore_ln666" fromId="147" toId="57">
+</dataflow>
+<dataflow id="277" from="StgValue_260" to="specmemcore_ln666" fromId="260" toId="57">
+</dataflow>
+<dataflow id="278" from="StgValue_262" to="specmemcore_ln666" fromId="262" toId="57">
+</dataflow>
+<dataflow id="279" from="_ssdm_op_SpecMemCore" to="specmemcore_ln666" fromId="144" toId="58">
+</dataflow>
+<dataflow id="280" from="FiltCoeff_1" to="specmemcore_ln666" fromId="31" toId="58">
+</dataflow>
+<dataflow id="281" from="StgValue_147" to="specmemcore_ln666" fromId="147" toId="58">
+</dataflow>
+<dataflow id="282" from="StgValue_260" to="specmemcore_ln666" fromId="260" toId="58">
+</dataflow>
+<dataflow id="283" from="StgValue_262" to="specmemcore_ln666" fromId="262" toId="58">
+</dataflow>
+<dataflow id="284" from="_ssdm_op_SpecMemCore" to="specmemcore_ln666" fromId="144" toId="59">
+</dataflow>
+<dataflow id="285" from="FiltCoeff" to="specmemcore_ln666" fromId="30" toId="59">
+</dataflow>
+<dataflow id="286" from="StgValue_147" to="specmemcore_ln666" fromId="147" toId="59">
+</dataflow>
+<dataflow id="287" from="StgValue_260" to="specmemcore_ln666" fromId="260" toId="59">
+</dataflow>
+<dataflow id="288" from="StgValue_262" to="specmemcore_ln666" fromId="262" toId="59">
+</dataflow>
+<dataflow id="289" from="hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap" to="call_ln0" fromId="121" toId="60">
+</dataflow>
+<dataflow id="290" from="FiltCoeff" to="call_ln0" fromId="30" toId="60">
+</dataflow>
+<dataflow id="291" from="FiltCoeff_1" to="call_ln0" fromId="31" toId="60">
+</dataflow>
+<dataflow id="292" from="FiltCoeff_2" to="call_ln0" fromId="32" toId="60">
+</dataflow>
+<dataflow id="293" from="FiltCoeff_3" to="call_ln0" fromId="33" toId="60">
+</dataflow>
+<dataflow id="294" from="FiltCoeff_4" to="call_ln0" fromId="34" toId="60">
+</dataflow>
+<dataflow id="295" from="FiltCoeff_5" to="call_ln0" fromId="35" toId="60">
+</dataflow>
+<dataflow id="296" from="hfltCoeff" to="call_ln0" fromId="85" toId="60">
+</dataflow>
+<dataflow id="297" from="TotalPixels" to="LoopSize" fromId="53" toId="61">
+</dataflow>
+<dataflow id="299" from="StgValue_298" to="LoopSize" fromId="298" toId="61">
+</dataflow>
+<dataflow id="300" from="TotalPixels" to="add_ln682" fromId="53" toId="62">
+</dataflow>
+<dataflow id="302" from="StgValue_301" to="add_ln682" fromId="301" toId="62">
+</dataflow>
+<dataflow id="303" from="y" to="y_3" fromId="5" toId="64">
+</dataflow>
+<dataflow id="304" from="y_3" to="icmp_ln682" fromId="64" toId="65">
+</dataflow>
+<dataflow id="305" from="trunc_ln642" to="icmp_ln682" fromId="48" toId="65">
+</dataflow>
+<dataflow id="307" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln0" fromId="306" toId="66">
+</dataflow>
+<dataflow id="309" from="StgValue_308" to="speclooptripcount_ln0" fromId="308" toId="66">
+</dataflow>
+<dataflow id="311" from="StgValue_310" to="speclooptripcount_ln0" fromId="310" toId="66">
+</dataflow>
+<dataflow id="313" from="StgValue_312" to="speclooptripcount_ln0" fromId="312" toId="66">
+</dataflow>
+<dataflow id="314" from="y_3" to="y_4" fromId="64" toId="67">
+</dataflow>
+<dataflow id="316" from="StgValue_315" to="y_4" fromId="315" toId="67">
+</dataflow>
+<dataflow id="317" from="icmp_ln682" to="br_ln682" fromId="65" toId="68">
+</dataflow>
+<dataflow id="319" from="_ssdm_op_Wait" to="empty" fromId="318" toId="69">
+</dataflow>
+<dataflow id="321" from="hscale_core_polyphase_Pipeline_loop_width" to="call_ln682" fromId="320" toId="70">
+</dataflow>
+<dataflow id="322" from="add_ln682" to="call_ln682" fromId="62" toId="70">
+</dataflow>
+<dataflow id="323" from="phasesH" to="call_ln682" fromId="86" toId="70">
+</dataflow>
+<dataflow id="324" from="FiltCoeff" to="call_ln682" fromId="30" toId="70">
+</dataflow>
+<dataflow id="325" from="FiltCoeff_1" to="call_ln682" fromId="31" toId="70">
+</dataflow>
+<dataflow id="326" from="FiltCoeff_2" to="call_ln682" fromId="32" toId="70">
+</dataflow>
+<dataflow id="327" from="FiltCoeff_3" to="call_ln682" fromId="33" toId="70">
+</dataflow>
+<dataflow id="328" from="FiltCoeff_4" to="call_ln682" fromId="34" toId="70">
+</dataflow>
+<dataflow id="329" from="FiltCoeff_5" to="call_ln682" fromId="35" toId="70">
+</dataflow>
+<dataflow id="330" from="LoopSize" to="call_ln682" fromId="61" toId="70">
+</dataflow>
+<dataflow id="331" from="WidthIn_read" to="call_ln682" fromId="50" toId="70">
+</dataflow>
+<dataflow id="332" from="stream_upsampled" to="call_ln682" fromId="81" toId="70">
+</dataflow>
+<dataflow id="333" from="stream_scaled" to="call_ln682" fromId="87" toId="70">
+</dataflow>
+<dataflow id="334" from="PixArray_7_2_val67_lcssa121" to="call_ln682" fromId="29" toId="70">
+</dataflow>
+<dataflow id="335" from="PixArray_7_1_val64_lcssa119" to="call_ln682" fromId="28" toId="70">
+</dataflow>
+<dataflow id="336" from="PixArray_7_0_val61_lcssa117" to="call_ln682" fromId="27" toId="70">
+</dataflow>
+<dataflow id="337" from="PixArray_6_2_val59_lcssa115" to="call_ln682" fromId="26" toId="70">
+</dataflow>
+<dataflow id="338" from="PixArray_6_1_val57_lcssa113" to="call_ln682" fromId="25" toId="70">
+</dataflow>
+<dataflow id="339" from="PixArray_6_0_val55_lcssa111" to="call_ln682" fromId="24" toId="70">
+</dataflow>
+<dataflow id="340" from="PixArray_5_2_val52_lcssa109" to="call_ln682" fromId="23" toId="70">
+</dataflow>
+<dataflow id="341" from="PixArray_5_1_val49_lcssa107" to="call_ln682" fromId="22" toId="70">
+</dataflow>
+<dataflow id="342" from="PixArray_5_0_val46_lcssa105" to="call_ln682" fromId="21" toId="70">
+</dataflow>
+<dataflow id="343" from="PixArray_4_2_val43_lcssa103" to="call_ln682" fromId="20" toId="70">
+</dataflow>
+<dataflow id="344" from="PixArray_4_1_val40_lcssa101" to="call_ln682" fromId="19" toId="70">
+</dataflow>
+<dataflow id="345" from="PixArray_4_0_val37_lcssa99" to="call_ln682" fromId="18" toId="70">
+</dataflow>
+<dataflow id="346" from="PixArray_3_2_val34_lcssa97" to="call_ln682" fromId="17" toId="70">
+</dataflow>
+<dataflow id="347" from="PixArray_3_1_val31_lcssa95" to="call_ln682" fromId="16" toId="70">
+</dataflow>
+<dataflow id="348" from="PixArray_3_0_val28_lcssa93" to="call_ln682" fromId="15" toId="70">
+</dataflow>
+<dataflow id="349" from="PixArray_2_2_val25_lcssa91" to="call_ln682" fromId="14" toId="70">
+</dataflow>
+<dataflow id="350" from="PixArray_2_1_val22_lcssa89" to="call_ln682" fromId="13" toId="70">
+</dataflow>
+<dataflow id="351" from="PixArray_2_0_val19_lcssa87" to="call_ln682" fromId="12" toId="70">
+</dataflow>
+<dataflow id="352" from="PixArray_0_2_val16_lcssa85" to="call_ln682" fromId="11" toId="70">
+</dataflow>
+<dataflow id="353" from="PixArray_0_1_val13_lcssa83" to="call_ln682" fromId="10" toId="70">
+</dataflow>
+<dataflow id="354" from="PixArray_0_0_val10_lcssa81" to="call_ln682" fromId="9" toId="70">
+</dataflow>
+<dataflow id="355" from="PixArray_1_2_val7_lcssa79" to="call_ln682" fromId="8" toId="70">
+</dataflow>
+<dataflow id="356" from="PixArray_1_1_val4_lcssa77" to="call_ln682" fromId="7" toId="70">
+</dataflow>
+<dataflow id="357" from="PixArray_1_0_val1_lcssa75" to="call_ln682" fromId="6" toId="70">
+</dataflow>
+<dataflow id="358" from="y_4" to="store_ln632" fromId="67" toId="71">
+</dataflow>
+<dataflow id="359" from="y" to="store_ln632" fromId="5" toId="71">
+</dataflow>
+<dataflow id="361" from="_ssdm_op_SpecLoopName" to="specloopname_ln682" fromId="360" toId="73">
+</dataflow>
+<dataflow id="363" from="empty_20" to="specloopname_ln682" fromId="362" toId="73">
+</dataflow>
+<dataflow id="364" from="hscale_core_polyphase_Pipeline_loop_width" to="call_ln682" fromId="320" toId="74">
+</dataflow>
+<dataflow id="365" from="add_ln682" to="call_ln682" fromId="62" toId="74">
+</dataflow>
+<dataflow id="366" from="phasesH" to="call_ln682" fromId="86" toId="74">
+</dataflow>
+<dataflow id="367" from="FiltCoeff" to="call_ln682" fromId="30" toId="74">
+</dataflow>
+<dataflow id="368" from="FiltCoeff_1" to="call_ln682" fromId="31" toId="74">
+</dataflow>
+<dataflow id="369" from="FiltCoeff_2" to="call_ln682" fromId="32" toId="74">
+</dataflow>
+<dataflow id="370" from="FiltCoeff_3" to="call_ln682" fromId="33" toId="74">
+</dataflow>
+<dataflow id="371" from="FiltCoeff_4" to="call_ln682" fromId="34" toId="74">
+</dataflow>
+<dataflow id="372" from="FiltCoeff_5" to="call_ln682" fromId="35" toId="74">
+</dataflow>
+<dataflow id="373" from="LoopSize" to="call_ln682" fromId="61" toId="74">
+</dataflow>
+<dataflow id="374" from="WidthIn_read" to="call_ln682" fromId="50" toId="74">
+</dataflow>
+<dataflow id="375" from="stream_upsampled" to="call_ln682" fromId="81" toId="74">
+</dataflow>
+<dataflow id="376" from="stream_scaled" to="call_ln682" fromId="87" toId="74">
+</dataflow>
+<dataflow id="377" from="PixArray_7_2_val67_lcssa121" to="call_ln682" fromId="29" toId="74">
+</dataflow>
+<dataflow id="378" from="PixArray_7_1_val64_lcssa119" to="call_ln682" fromId="28" toId="74">
+</dataflow>
+<dataflow id="379" from="PixArray_7_0_val61_lcssa117" to="call_ln682" fromId="27" toId="74">
+</dataflow>
+<dataflow id="380" from="PixArray_6_2_val59_lcssa115" to="call_ln682" fromId="26" toId="74">
+</dataflow>
+<dataflow id="381" from="PixArray_6_1_val57_lcssa113" to="call_ln682" fromId="25" toId="74">
+</dataflow>
+<dataflow id="382" from="PixArray_6_0_val55_lcssa111" to="call_ln682" fromId="24" toId="74">
+</dataflow>
+<dataflow id="383" from="PixArray_5_2_val52_lcssa109" to="call_ln682" fromId="23" toId="74">
+</dataflow>
+<dataflow id="384" from="PixArray_5_1_val49_lcssa107" to="call_ln682" fromId="22" toId="74">
+</dataflow>
+<dataflow id="385" from="PixArray_5_0_val46_lcssa105" to="call_ln682" fromId="21" toId="74">
+</dataflow>
+<dataflow id="386" from="PixArray_4_2_val43_lcssa103" to="call_ln682" fromId="20" toId="74">
+</dataflow>
+<dataflow id="387" from="PixArray_4_1_val40_lcssa101" to="call_ln682" fromId="19" toId="74">
+</dataflow>
+<dataflow id="388" from="PixArray_4_0_val37_lcssa99" to="call_ln682" fromId="18" toId="74">
+</dataflow>
+<dataflow id="389" from="PixArray_3_2_val34_lcssa97" to="call_ln682" fromId="17" toId="74">
+</dataflow>
+<dataflow id="390" from="PixArray_3_1_val31_lcssa95" to="call_ln682" fromId="16" toId="74">
+</dataflow>
+<dataflow id="391" from="PixArray_3_0_val28_lcssa93" to="call_ln682" fromId="15" toId="74">
+</dataflow>
+<dataflow id="392" from="PixArray_2_2_val25_lcssa91" to="call_ln682" fromId="14" toId="74">
+</dataflow>
+<dataflow id="393" from="PixArray_2_1_val22_lcssa89" to="call_ln682" fromId="13" toId="74">
+</dataflow>
+<dataflow id="394" from="PixArray_2_0_val19_lcssa87" to="call_ln682" fromId="12" toId="74">
+</dataflow>
+<dataflow id="395" from="PixArray_0_2_val16_lcssa85" to="call_ln682" fromId="11" toId="74">
+</dataflow>
+<dataflow id="396" from="PixArray_0_1_val13_lcssa83" to="call_ln682" fromId="10" toId="74">
+</dataflow>
+<dataflow id="397" from="PixArray_0_0_val10_lcssa81" to="call_ln682" fromId="9" toId="74">
+</dataflow>
+<dataflow id="398" from="PixArray_1_2_val7_lcssa79" to="call_ln682" fromId="8" toId="74">
+</dataflow>
+<dataflow id="399" from="PixArray_1_1_val4_lcssa77" to="call_ln682" fromId="7" toId="74">
+</dataflow>
+<dataflow id="400" from="PixArray_1_0_val1_lcssa75" to="call_ln682" fromId="6" toId="74">
+</dataflow>
+<dataflow id="401" from="icmp_ln682" to="StgValue_3" fromId="65" toId="3">
+</dataflow>
+</dataflows>
+
+
+</stg>

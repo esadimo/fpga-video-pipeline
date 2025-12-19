@@ -1,0 +1,512 @@
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_axi_io.h', 
+                   Line: 85, Column: 2 }
+Function:        _ZN3hls15AXIGetBitFieldsILi24E7ap_uintILi8EEEEvNS_4axisIS1_IXT_EELm1ELm1ELm1ELh56ELb0EEEiiRT0_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'void hls::AXIGetBitFields<24, ap_uint<8> >(ap_uint<24>, int, int, ap_uint<8>&)'
+    DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_axi_io.h', 
+                       Line: 60, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void hls::AXIGetBitFields<24, ap_uint<8> >(hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, int, int, ap_uint<8>&)'
+    DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_axi_io.h', 
+                       Line: 83, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 289, Column: 21 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::Scalar<3, ap_uint<8> >::Scalar()'
+    DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                       Line: 196, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'AXIvideo2MultiPixStream(hls::stream<hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&, unsigned short&, unsigned short&, unsigned short&)'
+    DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                       Line: 286, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 336, Column: 21 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'void hls::AXIGetBitFields<24, ap_uint<8> >(hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, int, int, ap_uint<8>&)'
+    DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_axi_io.h', 
+                       Line: 83, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'AXIvideo2MultiPixStream(hls::stream<hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&, unsigned short&, unsigned short&, unsigned short&)'
+    DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                       Line: 286, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 335, Column: 21 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'void hls::AXIGetBitFields<24, ap_uint<8> >(hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, int, int, ap_uint<8>&)'
+    DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_axi_io.h', 
+                       Line: 83, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'AXIvideo2MultiPixStream(hls::stream<hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&, unsigned short&, unsigned short&, unsigned short&)'
+    DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                       Line: 286, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 334, Column: 2 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'void hls::AXIGetBitFields<24, ap_uint<8> >(hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, int, int, ap_uint<8>&)'
+    DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_axi_io.h', 
+                       Line: 83, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'AXIvideo2MultiPixStream(hls::stream<hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&, unsigned short&, unsigned short&, unsigned short&)'
+    DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                       Line: 286, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 204, Column: 19 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::Scalar<3, ap_uint<8> >::Scalar()'
+    DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                       Line: 196, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'v_letterbox_core(hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&)'
+    DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                       Line: 187, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 205, Column: 19 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::Scalar<3, ap_uint<8> >::Scalar()'
+    DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                       Line: 196, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'v_letterbox_core(hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, unsigned short&, hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&)'
+    DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                       Line: 187, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 381, Column: 21 }
+Function:        _ZL23MultiPixStream2AXIvideoRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERNS0_INS_4axisIS2_ILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtSC_SC_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::Scalar<3, ap_uint<8> >::Scalar()'
+    DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                       Line: 196, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'MultiPixStream2AXIvideo(hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&, hls::stream<hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, unsigned short&, unsigned short&, unsigned short&)'
+    DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                       Line: 379, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-reg2mem-ssa
+Name:            DisaggrReason
+DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                   Line: 198, Column: 9 }
+Function:        _ZL23MultiPixStream2AXIvideoRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERNS0_INS_4axisIS2_ILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtSC_SC_
+Args:            
+  - String:          'Adding '''
+  - Name:            pix
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-reg2mem-ssa
+Name:            DisaggrReason
+DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                   Line: 198, Column: 9 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Adding '''
+  - Name:            dstpix
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-reg2mem-ssa
+Name:            DisaggrReason
+DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                   Line: 198, Column: 9 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Adding '''
+  - Name:            srcpix
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-reg2mem-ssa
+Name:            DisaggrReason
+DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                   Line: 198, Column: 9 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Adding '''
+  - Name:            pix
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrReason
+DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                   Line: 198, Column: 9 }
+Function:        _ZL23MultiPixStream2AXIvideoRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERNS0_INS_4axisIS2_ILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtSC_SC_
+Args:            
+  - String:          'Adding '''
+  - Name:            pix
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrReason
+DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                   Line: 198, Column: 9 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Adding '''
+  - Name:            dstpix
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrReason
+DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                   Line: 198, Column: 9 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Adding '''
+  - Name:            srcpix
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrReason
+DebugLoc:        { File: 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/src/hls/hls_video_core.h', 
+                   Line: 198, Column: 9 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Adding '''
+  - Name:            pix
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrSucc
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 289, Column: 21 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Disaggregating variable '''
+  - Name:            pix
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrSucc
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 205, Column: 19 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Disaggregating variable '''
+  - Name:            dstpix
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrSucc
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 204, Column: 19 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Disaggregating variable '''
+  - Name:            srcpix
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrSucc
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 381, Column: 21 }
+Function:        _ZL23MultiPixStream2AXIvideoRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERNS0_INS_4axisIS2_ILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtSC_SC_
+Args:            
+  - String:          'Disaggregating variable '''
+  - Name:            pix
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 443, Column: 31 }
+Function:        _ZL23MultiPixStream2AXIvideoRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERNS0_INS_4axisIS2_ILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtSC_SC_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_443_3
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 445, Column: 35 }
+Function:        _ZL23MultiPixStream2AXIvideoRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERNS0_INS_4axisIS2_ILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtSC_SC_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_445_4
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 219, Column: 25 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_219_3
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 327, Column: 31 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_327_1
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 329, Column: 35 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_329_2
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 379, Column: 0 }
+Function:        _ZL23MultiPixStream2AXIvideoRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERNS0_INS_4axisIS2_ILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtSC_SC_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_443_3
+  - String:          ''' ('
+  - LoopLoc:         'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp:443:31'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          MultiPixStream2AXIvideo
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 379, Column: 0 }
+Function:        _ZL23MultiPixStream2AXIvideoRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERNS0_INS_4axisIS2_ILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtSC_SC_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_445_4
+  - String:          ''' ('
+  - LoopLoc:         'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp:445:35'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          MultiPixStream2AXIvideo
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 187, Column: 0 }
+Function:        _ZL16v_letterbox_coreRN3hls6streamINS_6ScalarILi3E7ap_uintILi8EEEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_219_3
+  - String:          ''' ('
+  - LoopLoc:         'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp:219:25'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          v_letterbox_core
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 286, Column: 0 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_327_1
+  - String:          ''' ('
+  - LoopLoc:         'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp:327:31'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          AXIvideo2MultiPixStream
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 286, Column: 0 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_329_2
+  - String:          ''' ('
+  - LoopLoc:         'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp:329:35'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          AXIvideo2MultiPixStream
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 145, Column: 32 }
+Function:        _Z11v_letterboxRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            outYUV
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '24'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 144, Column: 32 }
+Function:        _Z11v_letterboxRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERtS7_S7_S7_S7_S7_S7_S7_S7_S7_S6_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            srcYUV
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '24'
+  - String:          '-bits'
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            CouldNotAnalyzeBoundsPattern
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 303, Column: 5 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          Could not analyze the loop bounds
+  - String:          ' _XLX_SEP_ '
+  - LoopName:        loop_wait_for_start
+  - String:          ' '
+  - LoopLoc:         'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp:303:5'
+  - String:          ' '
+  - Function:        'AXIvideo2MultiPixStream(hls::stream<hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&, unsigned short&, unsigned short&, unsigned short&)'
+    DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                       Line: 286, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            CouldNotAnalyzeBoundsPattern
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 353, Column: 9 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          Could not analyze the loop bounds
+  - String:          ' _XLX_SEP_ '
+  - LoopName:        loop_wait_for_eol
+  - String:          ' '
+  - LoopLoc:         'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp:353:9'
+  - String:          ' '
+  - Function:        'AXIvideo2MultiPixStream(hls::stream<hls::axis<ap_uint<24>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::Scalar<3, ap_uint<8> >, 0>&, unsigned short&, unsigned short&, unsigned short&)'
+    DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                       Line: 286, Column: 0 }
+  - String:          ' '
+...
+--- !Failure
+Pass:            reflow-occurrence-inference
+Name:            NonComputableLoopForm
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 353, Column: 9 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Could not analyze occurrence information within '''
+  - LoopName:        loop_wait_for_eol
+  - String:          '''('
+  - LoopLoc:         'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp:353:9'
+  - String:          ') . Requires loop in simplify form and with single exit.'
+...
+--- !Failure
+Pass:            reflow-occurrence-inference
+Name:            NonComputableLoopForm
+DebugLoc:        { File: 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp', 
+                   Line: 303, Column: 5 }
+Function:        _ZL23AXIvideo2MultiPixStreamRN3hls6streamINS_4axisI7ap_uintILi24EELm1ELm1ELm1ELh56ELb0EEELi0EEERNS0_INS_6ScalarILi3ES2_ILi8EEEELi0EEERtSC_SC_
+Args:            
+  - String:          'Could not analyze occurrence information within '''
+  - LoopName:        loop_wait_for_start
+  - String:          '''('
+  - LoopLoc:         'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_ltr_0_synth_1/prj/sol/.autopilot/db/v_letterbox.cpp:303:5'
+  - String:          ') . Requires loop in simplify form and with single exit.'
+...

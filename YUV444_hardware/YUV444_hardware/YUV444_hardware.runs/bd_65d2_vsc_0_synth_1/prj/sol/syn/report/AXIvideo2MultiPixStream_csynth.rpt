@@ -1,0 +1,230 @@
+
+
+================================================================
+== Vitis HLS Report for 'AXIvideo2MultiPixStream'
+================================================================
+* Date:           Thu Dec 11 22:01:02 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  7.268 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+--------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval   | Pipeline|
+    |   min   |   max   |    min    |    max    | min |   max  |   Type  |
+    +---------+---------+-----------+-----------+-----+--------+---------+
+    |        6|   928806|  80.808 ns|  12.509 ms|    6|  928806|       no|
+    +---------+---------+-----------+-----------+-----+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        +-----------------------------------------------------------------+------------------------------------------------------+---------+---------+-----------+-----------+-----+------+-----------------------------------------------+
+        |                                                                 |                                                      |  Latency (cycles) |   Latency (absolute)  |  Interval  |                    Pipeline                   |
+        |                             Instance                            |                        Module                        |   min   |   max   |    min    |    max    | min |  max |                      Type                     |
+        +-----------------------------------------------------------------+------------------------------------------------------+---------+---------+-----------+-----------+-----+------+-----------------------------------------------+
+        |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start_fu_188  |AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start  |        2|        2|  26.936 ns|  26.936 ns|    1|     1|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_AXIvideo2MultiPixStream_Pipeline_loop_width_fu_208           |AXIvideo2MultiPixStream_Pipeline_loop_width           |        2|     1282|  26.936 ns|  17.266 us|    1|  1281|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol_fu_237    |AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol    |        2|        2|  26.936 ns|  26.936 ns|    1|     1|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_reg_unsigned_short_s_fu_268                                  |reg_unsigned_short_s                                  |        1|        1|  13.468 ns|  13.468 ns|    1|     1|                                            yes|
+        |grp_reg_unsigned_short_s_fu_274                                  |reg_unsigned_short_s                                  |        1|        1|  13.468 ns|  13.468 ns|    1|     1|                                            yes|
+        +-----------------------------------------------------------------+------------------------------------------------------+---------+---------+-----------+-----------+-----+------+-----------------------------------------------+
+
+        * Loop: 
+        +---------------+---------+---------+-----------+-----------+-----------+---------+----------+
+        |               |  Latency (cycles) | Iteration |  Initiation Interval  |   Trip  |          |
+        |   Loop Name   |   min   |   max   |  Latency  |  achieved |   target  |  Count  | Pipelined|
+        +---------------+---------+---------+-----------+-----------+-----------+---------+----------+
+        |- loop_height  |        0|   928800|  10 ~ 1290|          -|          -|  0 ~ 720|        no|
+        +---------------+---------+---------+-----------+-----------+-----------+---------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     46|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|      77|    297|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|    187|    -|
+|Register         |        -|    -|     107|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|     184|    530|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +-----------------------------------------------------------------+------------------------------------------------------+---------+----+----+-----+-----+
+    |                             Instance                            |                        Module                        | BRAM_18K| DSP| FF | LUT | URAM|
+    +-----------------------------------------------------------------+------------------------------------------------------+---------+----+----+-----+-----+
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol_fu_237    |AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol    |        0|   0|   4|   52|    0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start_fu_188  |AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start  |        0|   0|   4|   38|    0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_width_fu_208           |AXIvideo2MultiPixStream_Pipeline_loop_width           |        0|   0|  43|  203|    0|
+    |grp_reg_unsigned_short_s_fu_268                                  |reg_unsigned_short_s                                  |        0|   0|  13|    2|    0|
+    |grp_reg_unsigned_short_s_fu_274                                  |reg_unsigned_short_s                                  |        0|   0|  13|    2|    0|
+    +-----------------------------------------------------------------+------------------------------------------------------+---------+----+----+-----+-----+
+    |Total                                                            |                                                      |        0|   0|  77|  297|    0|
+    +-----------------------------------------------------------------+------------------------------------------------------+---------+----+----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +------------------------+----------+----+---+----+------------+------------+
+    |      Variable Name     | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +------------------------+----------+----+---+----+------------+------------+
+    |i_4_fu_306_p2           |         +|   0|  0|  13|          10|           1|
+    |and_ln862_fu_316_p2     |       and|   0|  0|   2|           1|           1|
+    |cmp10643_fu_286_p2      |      icmp|   0|  0|  12|          11|           1|
+    |icmp_ln812_fu_301_p2    |      icmp|   0|  0|  13|          10|          10|
+    |ap_block_state1         |        or|   0|  0|   2|           1|           1|
+    |select_ln862_fu_334_p3  |    select|   0|  0|   2|           1|           1|
+    |xor_ln862_fu_292_p2     |       xor|   0|  0|   2|           1|           2|
+    +------------------------+----------+----+---+----+------------+------------+
+    |Total                   |          |   0|  0|  46|          35|          17|
+    +------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------------------+----+-----------+-----+-----------+
+    |               Name               | LUT| Input Size| Bits| Total Bits|
+    +----------------------------------+----+-----------+-----+-----------+
+    |ColorMode_blk_n                   |   9|          2|    1|          2|
+    |Height_blk_n                      |   9|          2|    1|          2|
+    |HwReg_ColorMode_c_blk_n           |   9|          2|    1|          2|
+    |HwReg_HeightIn_c4_blk_n           |   9|          2|    1|          2|
+    |HwReg_Width_c7_blk_n              |   9|          2|    1|          2|
+    |SrcYUV_write                      |   9|          2|    1|          2|
+    |WidthIn_blk_n                     |   9|          2|    1|          2|
+    |ap_NS_fsm                         |  59|         11|    1|         11|
+    |ap_done                           |   9|          2|    1|          2|
+    |axi_data_13_fu_100                |   9|          2|   24|         48|
+    |axi_last_2_reg_178                |   9|          2|    1|          2|
+    |i_fu_104                          |   9|          2|   10|         20|
+    |s_axis_video_TREADY_int_regslice  |  20|          4|    1|          4|
+    |sof_reg_166                       |   9|          2|    1|          2|
+    +----------------------------------+----+-----------+-----+-----------+
+    |Total                             | 187|         39|   46|        103|
+    +----------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                     Name                                     | FF | LUT| Bits| Const Bits|
+    +------------------------------------------------------------------------------+----+----+-----+-----------+
+    |ColorMode_read_reg_383                                                        |   8|   0|    8|          0|
+    |Height_read_reg_393                                                           |  10|   0|   10|          0|
+    |WidthIn_read_reg_388                                                          |  11|   0|   11|          0|
+    |and_ln862_reg_427                                                             |   1|   0|    1|          0|
+    |ap_CS_fsm                                                                     |  10|   0|   10|          0|
+    |ap_done_reg                                                                   |   1|   0|    1|          0|
+    |axi_data_13_fu_100                                                            |  24|   0|   24|          0|
+    |axi_last_2_reg_178                                                            |   1|   0|    1|          0|
+    |axi_last_4_loc_fu_108                                                         |   1|   0|    1|          0|
+    |cmp10643_reg_411                                                              |   1|   0|    1|          0|
+    |cols_reg_403                                                                  |  11|   0|   11|          0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol_fu_237_ap_start_reg    |   1|   0|    1|          0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start_fu_188_ap_start_reg  |   1|   0|    1|          0|
+    |grp_AXIvideo2MultiPixStream_Pipeline_loop_width_fu_208_ap_start_reg           |   1|   0|    1|          0|
+    |grp_reg_unsigned_short_s_fu_268_ap_start_reg                                  |   1|   0|    1|          0|
+    |grp_reg_unsigned_short_s_fu_274_ap_start_reg                                  |   1|   0|    1|          0|
+    |i_fu_104                                                                      |  10|   0|   10|          0|
+    |select_ln862_reg_438                                                          |   1|   0|    1|          0|
+    |sof_reg_166                                                                   |   1|   0|    1|          0|
+    |trunc_ln794_reg_398                                                           |  10|   0|   10|          0|
+    |xor_ln862_reg_416                                                             |   1|   0|    1|          0|
+    +------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                         | 107|   0|  107|          0|
+    +------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++----------------------------------+-----+-----+------------+-------------------------+--------------+
+|             RTL Ports            | Dir | Bits|  Protocol  |      Source Object      |    C Type    |
++----------------------------------+-----+-----+------------+-------------------------+--------------+
+|ap_clk                            |   in|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_rst                            |   in|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_start                          |   in|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_done                           |  out|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_continue                       |   in|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_idle                           |  out|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|ap_ready                          |  out|    1|  ap_ctrl_hs|  AXIvideo2MultiPixStream|  return value|
+|s_axis_video_TDATA                |   in|   24|        axis|    s_axis_video_V_data_V|       pointer|
+|s_axis_video_TVALID               |   in|    1|        axis|    s_axis_video_V_dest_V|       pointer|
+|s_axis_video_TREADY               |  out|    1|        axis|    s_axis_video_V_dest_V|       pointer|
+|s_axis_video_TDEST                |   in|    1|        axis|    s_axis_video_V_dest_V|       pointer|
+|s_axis_video_TKEEP                |   in|    3|        axis|    s_axis_video_V_keep_V|       pointer|
+|s_axis_video_TSTRB                |   in|    3|        axis|    s_axis_video_V_strb_V|       pointer|
+|s_axis_video_TUSER                |   in|    1|        axis|    s_axis_video_V_user_V|       pointer|
+|s_axis_video_TLAST                |   in|    1|        axis|    s_axis_video_V_last_V|       pointer|
+|s_axis_video_TID                  |   in|    1|        axis|      s_axis_video_V_id_V|       pointer|
+|SrcYUV_din                        |  out|   24|     ap_fifo|                   SrcYUV|       pointer|
+|SrcYUV_num_data_valid             |   in|    5|     ap_fifo|                   SrcYUV|       pointer|
+|SrcYUV_fifo_cap                   |   in|    5|     ap_fifo|                   SrcYUV|       pointer|
+|SrcYUV_full_n                     |   in|    1|     ap_fifo|                   SrcYUV|       pointer|
+|SrcYUV_write                      |  out|    1|     ap_fifo|                   SrcYUV|       pointer|
+|Height_dout                       |   in|   10|     ap_fifo|                   Height|       pointer|
+|Height_num_data_valid             |   in|    3|     ap_fifo|                   Height|       pointer|
+|Height_fifo_cap                   |   in|    3|     ap_fifo|                   Height|       pointer|
+|Height_empty_n                    |   in|    1|     ap_fifo|                   Height|       pointer|
+|Height_read                       |  out|    1|     ap_fifo|                   Height|       pointer|
+|WidthIn_dout                      |   in|   11|     ap_fifo|                  WidthIn|       pointer|
+|WidthIn_num_data_valid            |   in|    3|     ap_fifo|                  WidthIn|       pointer|
+|WidthIn_fifo_cap                  |   in|    3|     ap_fifo|                  WidthIn|       pointer|
+|WidthIn_empty_n                   |   in|    1|     ap_fifo|                  WidthIn|       pointer|
+|WidthIn_read                      |  out|    1|     ap_fifo|                  WidthIn|       pointer|
+|ColorMode_dout                    |   in|    8|     ap_fifo|                ColorMode|       pointer|
+|ColorMode_num_data_valid          |   in|    3|     ap_fifo|                ColorMode|       pointer|
+|ColorMode_fifo_cap                |   in|    3|     ap_fifo|                ColorMode|       pointer|
+|ColorMode_empty_n                 |   in|    1|     ap_fifo|                ColorMode|       pointer|
+|ColorMode_read                    |  out|    1|     ap_fifo|                ColorMode|       pointer|
+|HwReg_HeightIn_c4_din             |  out|   10|     ap_fifo|        HwReg_HeightIn_c4|       pointer|
+|HwReg_HeightIn_c4_num_data_valid  |   in|    3|     ap_fifo|        HwReg_HeightIn_c4|       pointer|
+|HwReg_HeightIn_c4_fifo_cap        |   in|    3|     ap_fifo|        HwReg_HeightIn_c4|       pointer|
+|HwReg_HeightIn_c4_full_n          |   in|    1|     ap_fifo|        HwReg_HeightIn_c4|       pointer|
+|HwReg_HeightIn_c4_write           |  out|    1|     ap_fifo|        HwReg_HeightIn_c4|       pointer|
+|HwReg_Width_c7_din                |  out|   11|     ap_fifo|           HwReg_Width_c7|       pointer|
+|HwReg_Width_c7_num_data_valid     |   in|    3|     ap_fifo|           HwReg_Width_c7|       pointer|
+|HwReg_Width_c7_fifo_cap           |   in|    3|     ap_fifo|           HwReg_Width_c7|       pointer|
+|HwReg_Width_c7_full_n             |   in|    1|     ap_fifo|           HwReg_Width_c7|       pointer|
+|HwReg_Width_c7_write              |  out|    1|     ap_fifo|           HwReg_Width_c7|       pointer|
+|HwReg_ColorMode_c_din             |  out|    8|     ap_fifo|        HwReg_ColorMode_c|       pointer|
+|HwReg_ColorMode_c_num_data_valid  |   in|    3|     ap_fifo|        HwReg_ColorMode_c|       pointer|
+|HwReg_ColorMode_c_fifo_cap        |   in|    3|     ap_fifo|        HwReg_ColorMode_c|       pointer|
+|HwReg_ColorMode_c_full_n          |   in|    1|     ap_fifo|        HwReg_ColorMode_c|       pointer|
+|HwReg_ColorMode_c_write           |  out|    1|     ap_fifo|        HwReg_ColorMode_c|       pointer|
++----------------------------------+-----+-----+------------+-------------------------+--------------+
+

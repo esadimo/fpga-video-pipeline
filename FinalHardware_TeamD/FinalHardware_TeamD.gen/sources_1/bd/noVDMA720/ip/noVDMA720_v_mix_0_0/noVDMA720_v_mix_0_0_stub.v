@@ -1,0 +1,121 @@
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+// Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+// --------------------------------------------------------------------------------
+// Tool Version: Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+// Date        : Thu Dec 11 15:43:52 2025
+// Host        : LAPTOP-D33QBRMD running 64-bit major release  (build 9200)
+// Command     : write_verilog -force -mode synth_stub
+//               c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_mix_0_0/noVDMA720_v_mix_0_0_stub.v
+// Design      : noVDMA720_v_mix_0_0
+// Purpose     : Stub declaration of top-level module interface
+// Device      : xc7z020clg400-1
+// --------------------------------------------------------------------------------
+
+// This empty module with port declaration file causes synthesis tools to infer a black box for IP.
+// The synthesis directives are for Synopsys Synplify support to prevent IO buffer insertion.
+// Please paste the declaration into a Verilog source file or add the file as an additional source.
+(* X_CORE_INFO = "noVDMA720_v_mix_0_0_v_mix,Vivado 2024.1" *)
+module noVDMA720_v_mix_0_0(s_axi_CTRL_AWADDR, s_axi_CTRL_AWVALID, 
+  s_axi_CTRL_AWREADY, s_axi_CTRL_WDATA, s_axi_CTRL_WSTRB, s_axi_CTRL_WVALID, 
+  s_axi_CTRL_WREADY, s_axi_CTRL_BRESP, s_axi_CTRL_BVALID, s_axi_CTRL_BREADY, 
+  s_axi_CTRL_ARADDR, s_axi_CTRL_ARVALID, s_axi_CTRL_ARREADY, s_axi_CTRL_RDATA, 
+  s_axi_CTRL_RRESP, s_axi_CTRL_RVALID, s_axi_CTRL_RREADY, ap_clk, ap_rst_n, interrupt, 
+  m_axi_mm_video1_AWID, m_axi_mm_video1_AWADDR, m_axi_mm_video1_AWLEN, 
+  m_axi_mm_video1_AWSIZE, m_axi_mm_video1_AWBURST, m_axi_mm_video1_AWLOCK, 
+  m_axi_mm_video1_AWREGION, m_axi_mm_video1_AWCACHE, m_axi_mm_video1_AWPROT, 
+  m_axi_mm_video1_AWQOS, m_axi_mm_video1_AWVALID, m_axi_mm_video1_AWREADY, 
+  m_axi_mm_video1_WID, m_axi_mm_video1_WDATA, m_axi_mm_video1_WSTRB, 
+  m_axi_mm_video1_WLAST, m_axi_mm_video1_WVALID, m_axi_mm_video1_WREADY, 
+  m_axi_mm_video1_BID, m_axi_mm_video1_BRESP, m_axi_mm_video1_BVALID, 
+  m_axi_mm_video1_BREADY, m_axi_mm_video1_ARID, m_axi_mm_video1_ARADDR, 
+  m_axi_mm_video1_ARLEN, m_axi_mm_video1_ARSIZE, m_axi_mm_video1_ARBURST, 
+  m_axi_mm_video1_ARLOCK, m_axi_mm_video1_ARREGION, m_axi_mm_video1_ARCACHE, 
+  m_axi_mm_video1_ARPROT, m_axi_mm_video1_ARQOS, m_axi_mm_video1_ARVALID, 
+  m_axi_mm_video1_ARREADY, m_axi_mm_video1_RID, m_axi_mm_video1_RDATA, 
+  m_axi_mm_video1_RRESP, m_axi_mm_video1_RLAST, m_axi_mm_video1_RVALID, 
+  m_axi_mm_video1_RREADY, s_axis_video_TVALID, s_axis_video_TREADY, s_axis_video_TDATA, 
+  s_axis_video_TKEEP, s_axis_video_TSTRB, s_axis_video_TUSER, s_axis_video_TLAST, 
+  s_axis_video_TID, s_axis_video_TDEST, m_axis_video_TVALID, m_axis_video_TREADY, 
+  m_axis_video_TDATA, m_axis_video_TKEEP, m_axis_video_TSTRB, m_axis_video_TUSER, 
+  m_axis_video_TLAST, m_axis_video_TID, m_axis_video_TDEST)
+/* synthesis syn_black_box black_box_pad_pin="s_axi_CTRL_AWADDR[12:0],s_axi_CTRL_AWVALID,s_axi_CTRL_AWREADY,s_axi_CTRL_WDATA[31:0],s_axi_CTRL_WSTRB[3:0],s_axi_CTRL_WVALID,s_axi_CTRL_WREADY,s_axi_CTRL_BRESP[1:0],s_axi_CTRL_BVALID,s_axi_CTRL_BREADY,s_axi_CTRL_ARADDR[12:0],s_axi_CTRL_ARVALID,s_axi_CTRL_ARREADY,s_axi_CTRL_RDATA[31:0],s_axi_CTRL_RRESP[1:0],s_axi_CTRL_RVALID,s_axi_CTRL_RREADY,ap_rst_n,interrupt,m_axi_mm_video1_AWID[0:0],m_axi_mm_video1_AWADDR[31:0],m_axi_mm_video1_AWLEN[7:0],m_axi_mm_video1_AWSIZE[2:0],m_axi_mm_video1_AWBURST[1:0],m_axi_mm_video1_AWLOCK[1:0],m_axi_mm_video1_AWREGION[3:0],m_axi_mm_video1_AWCACHE[3:0],m_axi_mm_video1_AWPROT[2:0],m_axi_mm_video1_AWQOS[3:0],m_axi_mm_video1_AWVALID,m_axi_mm_video1_AWREADY,m_axi_mm_video1_WID[0:0],m_axi_mm_video1_WDATA[63:0],m_axi_mm_video1_WSTRB[7:0],m_axi_mm_video1_WLAST,m_axi_mm_video1_WVALID,m_axi_mm_video1_WREADY,m_axi_mm_video1_BID[0:0],m_axi_mm_video1_BRESP[1:0],m_axi_mm_video1_BVALID,m_axi_mm_video1_BREADY,m_axi_mm_video1_ARID[0:0],m_axi_mm_video1_ARADDR[31:0],m_axi_mm_video1_ARLEN[7:0],m_axi_mm_video1_ARSIZE[2:0],m_axi_mm_video1_ARBURST[1:0],m_axi_mm_video1_ARLOCK[1:0],m_axi_mm_video1_ARREGION[3:0],m_axi_mm_video1_ARCACHE[3:0],m_axi_mm_video1_ARPROT[2:0],m_axi_mm_video1_ARQOS[3:0],m_axi_mm_video1_ARVALID,m_axi_mm_video1_ARREADY,m_axi_mm_video1_RID[0:0],m_axi_mm_video1_RDATA[63:0],m_axi_mm_video1_RRESP[1:0],m_axi_mm_video1_RLAST,m_axi_mm_video1_RVALID,m_axi_mm_video1_RREADY,s_axis_video_TVALID,s_axis_video_TREADY,s_axis_video_TDATA[23:0],s_axis_video_TKEEP[2:0],s_axis_video_TSTRB[2:0],s_axis_video_TUSER[0:0],s_axis_video_TLAST[0:0],s_axis_video_TID[0:0],s_axis_video_TDEST[0:0],m_axis_video_TVALID,m_axis_video_TREADY,m_axis_video_TDATA[23:0],m_axis_video_TKEEP[2:0],m_axis_video_TSTRB[2:0],m_axis_video_TUSER[0:0],m_axis_video_TLAST[0:0],m_axis_video_TID[0:0],m_axis_video_TDEST[0:0]" */
+/* synthesis syn_force_seq_prim="ap_clk" */;
+  input [12:0]s_axi_CTRL_AWADDR;
+  input s_axi_CTRL_AWVALID;
+  output s_axi_CTRL_AWREADY;
+  input [31:0]s_axi_CTRL_WDATA;
+  input [3:0]s_axi_CTRL_WSTRB;
+  input s_axi_CTRL_WVALID;
+  output s_axi_CTRL_WREADY;
+  output [1:0]s_axi_CTRL_BRESP;
+  output s_axi_CTRL_BVALID;
+  input s_axi_CTRL_BREADY;
+  input [12:0]s_axi_CTRL_ARADDR;
+  input s_axi_CTRL_ARVALID;
+  output s_axi_CTRL_ARREADY;
+  output [31:0]s_axi_CTRL_RDATA;
+  output [1:0]s_axi_CTRL_RRESP;
+  output s_axi_CTRL_RVALID;
+  input s_axi_CTRL_RREADY;
+  input ap_clk /* synthesis syn_isclock = 1 */;
+  input ap_rst_n;
+  output interrupt;
+  output [0:0]m_axi_mm_video1_AWID;
+  output [31:0]m_axi_mm_video1_AWADDR;
+  output [7:0]m_axi_mm_video1_AWLEN;
+  output [2:0]m_axi_mm_video1_AWSIZE;
+  output [1:0]m_axi_mm_video1_AWBURST;
+  output [1:0]m_axi_mm_video1_AWLOCK;
+  output [3:0]m_axi_mm_video1_AWREGION;
+  output [3:0]m_axi_mm_video1_AWCACHE;
+  output [2:0]m_axi_mm_video1_AWPROT;
+  output [3:0]m_axi_mm_video1_AWQOS;
+  output m_axi_mm_video1_AWVALID;
+  input m_axi_mm_video1_AWREADY;
+  output [0:0]m_axi_mm_video1_WID;
+  output [63:0]m_axi_mm_video1_WDATA;
+  output [7:0]m_axi_mm_video1_WSTRB;
+  output m_axi_mm_video1_WLAST;
+  output m_axi_mm_video1_WVALID;
+  input m_axi_mm_video1_WREADY;
+  input [0:0]m_axi_mm_video1_BID;
+  input [1:0]m_axi_mm_video1_BRESP;
+  input m_axi_mm_video1_BVALID;
+  output m_axi_mm_video1_BREADY;
+  output [0:0]m_axi_mm_video1_ARID;
+  output [31:0]m_axi_mm_video1_ARADDR;
+  output [7:0]m_axi_mm_video1_ARLEN;
+  output [2:0]m_axi_mm_video1_ARSIZE;
+  output [1:0]m_axi_mm_video1_ARBURST;
+  output [1:0]m_axi_mm_video1_ARLOCK;
+  output [3:0]m_axi_mm_video1_ARREGION;
+  output [3:0]m_axi_mm_video1_ARCACHE;
+  output [2:0]m_axi_mm_video1_ARPROT;
+  output [3:0]m_axi_mm_video1_ARQOS;
+  output m_axi_mm_video1_ARVALID;
+  input m_axi_mm_video1_ARREADY;
+  input [0:0]m_axi_mm_video1_RID;
+  input [63:0]m_axi_mm_video1_RDATA;
+  input [1:0]m_axi_mm_video1_RRESP;
+  input m_axi_mm_video1_RLAST;
+  input m_axi_mm_video1_RVALID;
+  output m_axi_mm_video1_RREADY;
+  input s_axis_video_TVALID;
+  output s_axis_video_TREADY;
+  input [23:0]s_axis_video_TDATA;
+  input [2:0]s_axis_video_TKEEP;
+  input [2:0]s_axis_video_TSTRB;
+  input [0:0]s_axis_video_TUSER;
+  input [0:0]s_axis_video_TLAST;
+  input [0:0]s_axis_video_TID;
+  input [0:0]s_axis_video_TDEST;
+  output m_axis_video_TVALID;
+  input m_axis_video_TREADY;
+  output [23:0]m_axis_video_TDATA;
+  output [2:0]m_axis_video_TKEEP;
+  output [2:0]m_axis_video_TSTRB;
+  output [0:0]m_axis_video_TUSER;
+  output [0:0]m_axis_video_TLAST;
+  output [0:0]m_axis_video_TID;
+  output [0:0]m_axis_video_TDEST;
+endmodule

@@ -1,0 +1,1294 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Dec 11 22:17:51 2025
+# Process ID: 20952
+# Current directory: C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1
+# Command line: vivado.exe -log noVDMA720_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source noVDMA720_wrapper.tcl -notrace
+# Log file: C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1/noVDMA720_wrapper.vdi
+# Journal file: C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1\vivado.jou
+# Running On        :LAPTOP-D33QBRMD
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :AMD Ryzen 5 5600U with Radeon Graphics         
+# CPU Frequency     :2296 MHz
+# CPU Physical cores:6
+# CPU Logical cores :12
+# Host memory       :16476 MB
+# Swap memory       :20241 MB
+# Total Virtual     :36718 MB
+# Available Virtual :7570 MB
+#-----------------------------------------------------------
+source noVDMA720_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 512.750 ; gain = 197.031
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/EmbeddedSystems/vivado-library-master'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.cache/ip 
+add_files: Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 625.879 ; gain = 104.379
+Command: link_design -top noVDMA720_wrapper -part xc7z020clg400-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Device 21-9227] Part: xc7z020clg400-1 does not have CEAM library.
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.dcp' for cell 'noVDMA720_i/axi_vdma_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_clk_wiz_0_0/noVDMA720_clk_wiz_0_0.dcp' for cell 'noVDMA720_i/clk_wiz_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_processing_system7_0_0/noVDMA720_processing_system7_0_0.dcp' for cell 'noVDMA720_i/processing_system7_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rgb2dvi_0_0/noVDMA720_rgb2dvi_0_0.dcp' for cell 'noVDMA720_i/rgb2dvi_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_clk_wiz_0_74M_0/noVDMA720_rst_clk_wiz_0_74M_0.dcp' for cell 'noVDMA720_i/rst_clk_wiz_0_74M'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_ps7_0_100M_1/noVDMA720_rst_ps7_0_100M_1.dcp' for cell 'noVDMA720_i/rst_ps7_0_100M'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_axi4s_vid_out_0_0/noVDMA720_v_axi4s_vid_out_0_0.dcp' for cell 'noVDMA720_i/v_axi4s_vid_out_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_mix_0_0/noVDMA720_v_mix_0_0.dcp' for cell 'noVDMA720_i/v_mix_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/noVDMA720_v_proc_ss_0_1.dcp' for cell 'noVDMA720_i/v_proc_ss_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_tc_0_0/noVDMA720_v_tc_0_0.dcp' for cell 'noVDMA720_i/v_tc_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_xbar_1/noVDMA720_xbar_1.dcp' for cell 'noVDMA720_i/axi_mem_intercon/xbar'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_pc_1/noVDMA720_auto_pc_1.dcp' for cell 'noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_2/noVDMA720_auto_cc_2.dcp' for cell 'noVDMA720_i/axi_mem_intercon/s01_couplers/auto_cc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_xbar_0/noVDMA720_xbar_0.dcp' for cell 'noVDMA720_i/ps7_0_axi_periph/xbar'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_0/noVDMA720_auto_cc_0.dcp' for cell 'noVDMA720_i/ps7_0_axi_periph/m01_couplers/auto_cc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_1/noVDMA720_auto_cc_1.dcp' for cell 'noVDMA720_i/ps7_0_axi_periph/m02_couplers/auto_cc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_pc_0/noVDMA720_auto_pc_0.dcp' for cell 'noVDMA720_i/ps7_0_axi_periph/s00_couplers/auto_pc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_5/bd_65d2_csc_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/csc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_14/bd_65d2_hcr_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/hcr'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_2/bd_65d2_hsc_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/hsc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_3/bd_65d2_input_size_set_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/input_size_set'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/bd_65d2_ltr_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/ltr'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_10/bd_65d2_reset_sel_axis_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/reset_sel_axis'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_11/bd_65d2_rst_axis_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/rst_axis'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_0/bd_65d2_smartconnect_0_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_12/bd_65d2_vcr_i_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/vcr_i'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_13/bd_65d2_vcr_o_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/vcr_o'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_1/bd_65d2_vsc_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/vsc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_9/bd_65d2_xbar_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/xbar'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_15/bd_65d2_m00_regslice_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m00_couplers/m00_regslice'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_23/bd_65d2_auto_ss_slidr_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m01_couplers/auto_ss_slidr'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_16/bd_65d2_m01_regslice_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m01_couplers/m01_regslice'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_24/bd_65d2_auto_ss_slidr_1.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m02_couplers/auto_ss_slidr'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_17/bd_65d2_m02_regslice_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m02_couplers/m02_regslice'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_25/bd_65d2_auto_ss_slidr_2.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m04_couplers/auto_ss_slidr'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_18/bd_65d2_m04_regslice_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m04_couplers/m04_regslice'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_26/bd_65d2_auto_ss_slidr_3.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m05_couplers/auto_ss_slidr'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_19/bd_65d2_m05_regslice_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m05_couplers/m05_regslice'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_27/bd_65d2_auto_ss_slidr_4.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m06_couplers/auto_ss_slidr'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_20/bd_65d2_m06_regslice_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m06_couplers/m06_regslice'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_28/bd_65d2_auto_ss_slidr_5.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m07_couplers/auto_ss_slidr'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_21/bd_65d2_m07_regslice_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m07_couplers/m07_regslice'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_29/bd_65d2_auto_ss_slidr_6.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m08_couplers/auto_ss_slidr'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_22/bd_65d2_m08_regslice_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m08_couplers/m08_regslice'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_30/bd_65d2_auto_ss_slid_0.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/s00_couplers/auto_ss_slid'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_31/bd_65d2_auto_ss_slid_1.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/s01_couplers/auto_ss_slid'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_32/bd_65d2_auto_ss_slid_2.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/s02_couplers/auto_ss_slid'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_33/bd_65d2_auto_ss_slid_3.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/s04_couplers/auto_ss_slid'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_34/bd_65d2_auto_ss_slid_4.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/s05_couplers/auto_ss_slid'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_35/bd_65d2_auto_ss_slid_5.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/s06_couplers/auto_ss_slid'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_36/bd_65d2_auto_ss_slid_6.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/s07_couplers/auto_ss_slid'
+INFO: [Project 1-454] Reading design checkpoint 'c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_37/bd_65d2_auto_ss_slid_7.dcp' for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/s08_couplers/auto_ss_slid'
+Netlist sorting complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1280.215 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 2367 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+WARNING: [Opt 31-32] Removing redundant IBUF since it is not being driven by a top-level port. noVDMA720_i/clk_wiz_0/inst/clkin1_ibufg 
+Resolution: The tool has removed redundant IBUF. To resolve this warning, check for redundant IBUF in the input design.
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'noVDMA720_i/clk_wiz_0/clk_in1' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_processing_system7_0_0/noVDMA720_processing_system7_0_0.xdc] for cell 'noVDMA720_i/processing_system7_0/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_processing_system7_0_0/noVDMA720_processing_system7_0_0.xdc] for cell 'noVDMA720_i/processing_system7_0/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rgb2dvi_0_0/src/rgb2dvi.xdc] for cell 'noVDMA720_i/rgb2dvi_0/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rgb2dvi_0_0/src/rgb2dvi.xdc] for cell 'noVDMA720_i/rgb2dvi_0/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_clk_wiz_0_0/noVDMA720_clk_wiz_0_0_board.xdc] for cell 'noVDMA720_i/clk_wiz_0/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_clk_wiz_0_0/noVDMA720_clk_wiz_0_0_board.xdc] for cell 'noVDMA720_i/clk_wiz_0/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_clk_wiz_0_0/noVDMA720_clk_wiz_0_0.xdc] for cell 'noVDMA720_i/clk_wiz_0/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_clk_wiz_0_0/noVDMA720_clk_wiz_0_0.xdc:54]
+INFO: [Timing 38-2] Deriving generated clocks [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_clk_wiz_0_0/noVDMA720_clk_wiz_0_0.xdc:54]
+get_clocks: Time (s): cpu = 00:00:17 ; elapsed = 00:00:15 . Memory (MB): peak = 2121.109 ; gain = 609.586
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_clk_wiz_0_0/noVDMA720_clk_wiz_0_0.xdc] for cell 'noVDMA720_i/clk_wiz_0/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_clk_wiz_0_74M_0/noVDMA720_rst_clk_wiz_0_74M_0_board.xdc] for cell 'noVDMA720_i/rst_clk_wiz_0_74M/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_clk_wiz_0_74M_0/noVDMA720_rst_clk_wiz_0_74M_0_board.xdc] for cell 'noVDMA720_i/rst_clk_wiz_0_74M/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_clk_wiz_0_74M_0/noVDMA720_rst_clk_wiz_0_74M_0.xdc] for cell 'noVDMA720_i/rst_clk_wiz_0_74M/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_clk_wiz_0_74M_0/noVDMA720_rst_clk_wiz_0_74M_0.xdc] for cell 'noVDMA720_i/rst_clk_wiz_0_74M/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc] for cell 'noVDMA720_i/axi_vdma_0/U0'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:65]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:69]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:93]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:97]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:101]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:105]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:109]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:113]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:121]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:125]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:129]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:141]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:145]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:149]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:153]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:157]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:161]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:165]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:169]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:173]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:177]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:181]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:185]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:189]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-6' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:197]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-6' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:205]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-6' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:213]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-6' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:217]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-6' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:221]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-6' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc:225]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0.xdc] for cell 'noVDMA720_i/axi_vdma_0/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_ps7_0_100M_1/noVDMA720_rst_ps7_0_100M_1_board.xdc] for cell 'noVDMA720_i/rst_ps7_0_100M/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_ps7_0_100M_1/noVDMA720_rst_ps7_0_100M_1_board.xdc] for cell 'noVDMA720_i/rst_ps7_0_100M/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_ps7_0_100M_1/noVDMA720_rst_ps7_0_100M_1.xdc] for cell 'noVDMA720_i/rst_ps7_0_100M/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rst_ps7_0_100M_1/noVDMA720_rst_ps7_0_100M_1.xdc] for cell 'noVDMA720_i/rst_ps7_0_100M/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_1/bd_86e8_psr_aclk_0_board.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_1/bd_86e8_psr_aclk_0_board.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_1/bd_86e8_psr_aclk_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_1/bd_86e8_psr_aclk_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_ar_node/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:49]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:52]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:55]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:59]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:66]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:70]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:82]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:85]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:88]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:91]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:94]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:97]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:100]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:104]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:107]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:110]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:113]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:116]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-13' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:122]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:125]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:128]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-13' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:131]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:134]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:137]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:140]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:143]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:146]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:149]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:152]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:155]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:158]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:161]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:164]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:167]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:171]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:174]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:178]
+WARNING: [Vivado_Tcl 4-935] Waiver ID 'CDC-1' is a duplicate and will not be added again. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:181]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-13' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc:184]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_12/bd_86e8_arni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_r_node/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:49]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:52]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:55]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:59]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:66]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:70]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:82]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:85]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-4' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:88]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:91]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:94]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:97]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:100]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:104]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:107]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:110]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:113]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:116]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-13' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:122]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:125]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:128]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-13' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:131]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:134]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:137]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:140]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:143]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:146]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:149]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:152]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:155]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:158]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:161]
+INFO: [Common 17-14] Message 'Vivado_Tcl 4-921' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:161]
+WARNING: [Vivado_Tcl 4-935] Waiver ID 'CDC-1' is a duplicate and will not be added again. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc:181]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_13/bd_86e8_rni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_14/bd_86e8_awni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_aw_node/inst'
+INFO: [Common 17-14] Message 'Vivado 12-180' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_14/bd_86e8_awni_0_clocks.xdc:116]
+WARNING: [Vivado_Tcl 4-935] Waiver ID 'CDC-1' is a duplicate and will not be added again. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_14/bd_86e8_awni_0_clocks.xdc:181]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_14/bd_86e8_awni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_15/bd_86e8_wni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_w_node/inst'
+WARNING: [Vivado_Tcl 4-935] Waiver ID 'CDC-1' is a duplicate and will not be added again. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_15/bd_86e8_wni_0_clocks.xdc:181]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_15/bd_86e8_wni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_16/bd_86e8_bni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_b_node/inst'
+WARNING: [Vivado_Tcl 4-935] Waiver ID 'CDC-1' is a duplicate and will not be added again. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_16/bd_86e8_bni_0_clocks.xdc:181]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_16/bd_86e8_bni_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/switchboards/i_nodes/i_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_21/bd_86e8_sarn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_21/bd_86e8_sarn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_22/bd_86e8_srn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_22/bd_86e8_srn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_23/bd_86e8_sawn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_23/bd_86e8_sawn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_24/bd_86e8_swn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_24/bd_86e8_swn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_25/bd_86e8_sbn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_25/bd_86e8_sbn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_27/bd_86e8_m00arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_27/bd_86e8_m00arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_28/bd_86e8_m00rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_28/bd_86e8_m00rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_29/bd_86e8_m00awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_29/bd_86e8_m00awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_30/bd_86e8_m00wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_30/bd_86e8_m00wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_31/bd_86e8_m00bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_31/bd_86e8_m00bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_34/bd_86e8_m01arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_34/bd_86e8_m01arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_35/bd_86e8_m01rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_35/bd_86e8_m01rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_36/bd_86e8_m01awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_36/bd_86e8_m01awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_37/bd_86e8_m01wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_37/bd_86e8_m01wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_38/bd_86e8_m01bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_38/bd_86e8_m01bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m01_nodes/m01_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_41/bd_86e8_m02arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_41/bd_86e8_m02arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_42/bd_86e8_m02rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_42/bd_86e8_m02rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_43/bd_86e8_m02awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_43/bd_86e8_m02awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_44/bd_86e8_m02wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_44/bd_86e8_m02wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_45/bd_86e8_m02bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_45/bd_86e8_m02bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_48/bd_86e8_m03arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_48/bd_86e8_m03arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_49/bd_86e8_m03rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_49/bd_86e8_m03rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_50/bd_86e8_m03awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_50/bd_86e8_m03awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_51/bd_86e8_m03wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_51/bd_86e8_m03wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_52/bd_86e8_m03bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_52/bd_86e8_m03bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_55/bd_86e8_m04arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_55/bd_86e8_m04arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_56/bd_86e8_m04rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_56/bd_86e8_m04rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_57/bd_86e8_m04awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_57/bd_86e8_m04awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_58/bd_86e8_m04wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_58/bd_86e8_m04wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_59/bd_86e8_m04bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_59/bd_86e8_m04bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_62/bd_86e8_m05arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_62/bd_86e8_m05arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_63/bd_86e8_m05rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_63/bd_86e8_m05rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_64/bd_86e8_m05awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_64/bd_86e8_m05awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_65/bd_86e8_m05wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_65/bd_86e8_m05wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_66/bd_86e8_m05bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_66/bd_86e8_m05bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m05_nodes/m05_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_69/bd_86e8_m06arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_69/bd_86e8_m06arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_70/bd_86e8_m06rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_70/bd_86e8_m06rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_71/bd_86e8_m06awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_71/bd_86e8_m06awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_72/bd_86e8_m06wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_72/bd_86e8_m06wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_73/bd_86e8_m06bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_73/bd_86e8_m06bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m06_nodes/m06_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_76/bd_86e8_m07arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_76/bd_86e8_m07arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_77/bd_86e8_m07rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_77/bd_86e8_m07rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_78/bd_86e8_m07awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_78/bd_86e8_m07awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_79/bd_86e8_m07wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_79/bd_86e8_m07wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_80/bd_86e8_m07bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_80/bd_86e8_m07bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m07_nodes/m07_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_83/bd_86e8_m08arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_ar_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_83/bd_86e8_m08arn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_ar_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_84/bd_86e8_m08rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_r_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_84/bd_86e8_m08rn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_r_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_85/bd_86e8_m08awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_aw_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_85/bd_86e8_m08awn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_aw_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_86/bd_86e8_m08wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_w_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_86/bd_86e8_m08wn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_w_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_87/bd_86e8_m08bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_b_node/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_1/ip/ip_87/bd_86e8_m08bn_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_b_node/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_0/smartconnect.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst'
+WARNING: [Vivado_Tcl 4-919] Waiver ID 'CDC-1' -from list should not be empty. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_0/smartconnect.xdc:10]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_0/smartconnect.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_10/bd_65d2_reset_sel_axis_0_board.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/reset_sel_axis/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_10/bd_65d2_reset_sel_axis_0_board.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/reset_sel_axis/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_10/bd_65d2_reset_sel_axis_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/reset_sel_axis/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_10/bd_65d2_reset_sel_axis_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/reset_sel_axis/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_11/bd_65d2_rst_axis_0_board.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/rst_axis/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_11/bd_65d2_rst_axis_0_board.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/rst_axis/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_11/bd_65d2_rst_axis_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/rst_axis/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_11/bd_65d2_rst_axis_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/rst_axis/U0'
+Parsing XDC File [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.srcs/constrs_1/new/720constraints.xdc]
+Finished Parsing XDC File [C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.srcs/constrs_1/new/720constraints.xdc]
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_tc_0_0/noVDMA720_v_tc_0_0_clocks.xdc] for cell 'noVDMA720_i/v_tc_0/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_tc_0_0/noVDMA720_v_tc_0_0_clocks.xdc] for cell 'noVDMA720_i/v_tc_0/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_axi4s_vid_out_0_0/noVDMA720_v_axi4s_vid_out_0_0_clocks.xdc] for cell 'noVDMA720_i/v_axi4s_vid_out_0/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_axi4s_vid_out_0_0/noVDMA720_v_axi4s_vid_out_0_0_clocks.xdc] for cell 'noVDMA720_i/v_axi4s_vid_out_0/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rgb2dvi_0_0/src/rgb2dvi_clocks.xdc] for cell 'noVDMA720_i/rgb2dvi_0/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_rgb2dvi_0_0/src/rgb2dvi_clocks.xdc] for cell 'noVDMA720_i/rgb2dvi_0/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_0/noVDMA720_auto_cc_0_clocks.xdc] for cell 'noVDMA720_i/ps7_0_axi_periph/m01_couplers/auto_cc/inst'
+WARNING: [Vivado_Tcl 4-939] Waiver ID 'LUTAR-1' object list should not be empty (perhaps an invalid wildcard was used or only unsupported objects). [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_0/noVDMA720_auto_cc_0_clocks.xdc:17]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_0/noVDMA720_auto_cc_0_clocks.xdc] for cell 'noVDMA720_i/ps7_0_axi_periph/m01_couplers/auto_cc/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_1/noVDMA720_auto_cc_1_clocks.xdc] for cell 'noVDMA720_i/ps7_0_axi_periph/m02_couplers/auto_cc/inst'
+WARNING: [Vivado_Tcl 4-939] Waiver ID 'LUTAR-1' object list should not be empty (perhaps an invalid wildcard was used or only unsupported objects). [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_1/noVDMA720_auto_cc_1_clocks.xdc:17]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_1/noVDMA720_auto_cc_1_clocks.xdc] for cell 'noVDMA720_i/ps7_0_axi_periph/m02_couplers/auto_cc/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0_clocks.xdc] for cell 'noVDMA720_i/axi_vdma_0/U0'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/noVDMA720_axi_vdma_0_0_clocks.xdc] for cell 'noVDMA720_i/axi_vdma_0/U0'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_2/noVDMA720_auto_cc_2_clocks.xdc] for cell 'noVDMA720_i/axi_mem_intercon/s01_couplers/auto_cc/inst'
+WARNING: [Vivado_Tcl 4-2057] Waiver ID 'LUTAR-1' object list specifies likely unusable hierarchical instance 'noVDMA720_i/axi_mem_intercon/s01_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi'. [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_2/noVDMA720_auto_cc_2_clocks.xdc:30]
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_auto_cc_2/noVDMA720_auto_cc_2_clocks.xdc] for cell 'noVDMA720_i/axi_mem_intercon/s01_couplers/auto_cc/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_1/bd_65d2_vsc_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/vsc/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_1/bd_65d2_vsc_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/vsc/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_2/bd_65d2_hsc_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/hsc/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_2/bd_65d2_hsc_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/hsc/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/bd_65d2_ltr_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/ltr/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_4/bd_65d2_ltr_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/ltr/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_5/bd_65d2_csc_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/csc/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_5/bd_65d2_csc_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/csc/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_15/bd_65d2_m00_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m00_couplers/m00_regslice/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_15/bd_65d2_m00_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m00_couplers/m00_regslice/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_16/bd_65d2_m01_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m01_couplers/m01_regslice/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_16/bd_65d2_m01_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m01_couplers/m01_regslice/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_17/bd_65d2_m02_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m02_couplers/m02_regslice/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_17/bd_65d2_m02_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m02_couplers/m02_regslice/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_18/bd_65d2_m04_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m04_couplers/m04_regslice/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_18/bd_65d2_m04_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m04_couplers/m04_regslice/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_19/bd_65d2_m05_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m05_couplers/m05_regslice/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_19/bd_65d2_m05_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m05_couplers/m05_regslice/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_20/bd_65d2_m06_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m06_couplers/m06_regslice/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_20/bd_65d2_m06_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m06_couplers/m06_regslice/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_21/bd_65d2_m07_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m07_couplers/m07_regslice/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_21/bd_65d2_m07_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m07_couplers/m07_regslice/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_22/bd_65d2_m08_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m08_couplers/m08_regslice/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_22/bd_65d2_m08_regslice_0_clocks.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/video_router/m08_couplers/m08_regslice/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_12/bd_65d2_vcr_i_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/vcr_i/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_12/bd_65d2_vcr_i_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/vcr_i/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_13/bd_65d2_vcr_o_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/vcr_o/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_13/bd_65d2_vcr_o_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/vcr_o/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_14/bd_65d2_hcr_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/hcr/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_proc_ss_0_1/bd_0/ip/ip_14/bd_65d2_hcr_0.xdc] for cell 'noVDMA720_i/v_proc_ss_0/inst/hcr/inst'
+Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_mix_0_0/noVDMA720_v_mix_0_0.xdc] for cell 'noVDMA720_i/v_mix_0/inst'
+Finished Parsing XDC File [c:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.gen/sources_1/bd/noVDMA720/ip/noVDMA720_v_mix_0_0/noVDMA720_v_mix_0_0.xdc] for cell 'noVDMA720_i/v_mix_0/inst'
+WARNING: [XPM_CDC_GRAY: TCL-1000] The source and destination clocks are the same. 
+     Instance: noVDMA720_i/v_axi4s_vid_out_0/inst/COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst 
+  This will add unnecessary latency to the design. Please check the design for the following: 
+ 1) Manually instantiated XPM_CDC modules: AMD recommends that you remove these modules. 
+ 2) AMD IP that contains XPM_CDC modules: Verify the connections to the IP to determine whether you can safely ignore this message.
+ [C:/Xilinx/Vivado/2024.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl:16]
+WARNING: [XPM_CDC_GRAY: TCL-1000] The source and destination clocks are the same. 
+     Instance: noVDMA720_i/v_axi4s_vid_out_0/inst/COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst 
+  This will add unnecessary latency to the design. Please check the design for the following: 
+ 1) Manually instantiated XPM_CDC modules: AMD recommends that you remove these modules. 
+ 2) AMD IP that contains XPM_CDC modules: Verify the connections to the IP to determine whether you can safely ignore this message.
+ [C:/Xilinx/Vivado/2024.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl:16]
+WARNING: [XPM_CDC_GRAY: TCL-1000] The source and destination clocks are the same. 
+     Instance: noVDMA720_i/v_axi4s_vid_out_0/inst/COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_dc_inst 
+  This will add unnecessary latency to the design. Please check the design for the following: 
+ 1) Manually instantiated XPM_CDC modules: AMD recommends that you remove these modules. 
+ 2) AMD IP that contains XPM_CDC modules: Verify the connections to the IP to determine whether you can safely ignore this message.
+ [C:/Xilinx/Vivado/2024.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl:16]
+WARNING: [XPM_CDC_GRAY: TCL-1000] The source and destination clocks are the same. 
+     Instance: noVDMA720_i/v_axi4s_vid_out_0/inst/COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst 
+  This will add unnecessary latency to the design. Please check the design for the following: 
+ 1) Manually instantiated XPM_CDC modules: AMD recommends that you remove these modules. 
+ 2) AMD IP that contains XPM_CDC modules: Verify the connections to the IP to determine whether you can safely ignore this message.
+ [C:/Xilinx/Vivado/2024.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl:16]
+WARNING: [XPM_CDC_HANDSHAKE: TCL-1000] The source and destination clocks are the same. 
+     Instance: noVDMA720_i/v_proc_ss_0/inst/video_router/xbar/inst/gen_static_router.gen_synch.inst_cdc_handshake/inst_xpm_cdc_handshake 
+  This will add unnecessary latency to the design. Please check the design for the following: 
+ 1) Manually instantiated XPM_CDC modules: AMD recommends that you remove these modules. 
+ 2) AMD IP that contains XPM_CDC modules: Verify the connections to the IP to determine whether you can safely ignore this message.
+ [C:/Xilinx/Vivado/2024.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_handshake.tcl:19]
+INFO: [Project 1-1714] 203 XPM XDC files have been applied to the design.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-1687] 2557 scoped IP constraints or related sub-commands were skipped due to synthesis logic optimizations usually triggered by constant connectivity or unconnected output pins. To review the skipped constraints and messages, run the command 'set_param netlist.IPMsgFiltering false' before opening the design.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.045 . Memory (MB): peak = 2140.191 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 246 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 46 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 8 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 192 instances
+
+69 Infos, 117 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:01:02 ; elapsed = 00:01:09 . Memory (MB): peak = 2140.191 ; gain = 1514.312
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 2140.191 ; gain = 0.000
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: d35fafd2
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:04 . Memory (MB): peak = 2140.191 ; gain = 0.000
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: d35fafd2
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 2489.301 ; gain = 0.000
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: d35fafd2
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.096 . Memory (MB): peak = 2489.301 ; gain = 0.000
+Phase 1 Initialization | Checksum: d35fafd2
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.117 . Memory (MB): peak = 2489.301 ; gain = 0.000
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Timer Update
+Phase 2.1 Timer Update | Checksum: d35fafd2
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2517.293 ; gain = 27.992
+
+Phase 2.2 Timing Data Collection
+Phase 2.2 Timing Data Collection | Checksum: d35fafd2
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2517.293 ; gain = 27.992
+Phase 2 Timer Update And Timing Data Collection | Checksum: d35fafd2
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2517.293 ; gain = 27.992
+
+Phase 3 Retarget
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 24 inverters resulting in an inversion of 247 pins
+INFO: [Opt 31-138] Pushed 8 inverter(s) to 23 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 1975b2c05
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 2517.293 ; gain = 27.992
+Retarget | Checksum: 1975b2c05
+INFO: [Opt 31-389] Phase Retarget created 167 cells and removed 462 cells
+INFO: [Opt 31-1021] In phase Retarget, 295 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 1d5b0663b
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 2517.293 ; gain = 27.992
+Constant propagation | Checksum: 1d5b0663b
+INFO: [Opt 31-389] Phase Constant propagation created 677 cells and removed 1512 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 281 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 5 Sweep
+Phase 5 Sweep | Checksum: 167556a53
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 2517.293 ; gain = 27.992
+Sweep | Checksum: 167556a53
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 2332 cells
+INFO: [Opt 31-1021] In phase Sweep, 555 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 6 BUFG optimization
+INFO: [Opt 31-194] Inserted BUFG noVDMA720_i/rgb2dvi_0/U0/ClockGenInternal.ClockGenX/PixelClk_BUFG_inst to drive 8 load(s) on clock net noVDMA720_i/rgb2dvi_0/U0/ClockGenInternal.ClockGenX/PixelClk_BUFG
+INFO: [Opt 31-194] Inserted BUFG noVDMA720_i/rgb2dvi_0/U0/ClockGenInternal.ClockGenX/SerialClk_BUFG_inst to drive 8 load(s) on clock net noVDMA720_i/rgb2dvi_0/U0/ClockGenInternal.ClockGenX/SerialClk_BUFG
+INFO: [Opt 31-193] Inserted 2 BUFG(s) on clock nets
+Phase 6 BUFG optimization | Checksum: 19c7282ef
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 2517.293 ; gain = 27.992
+BUFG optimization | Checksum: 19c7282ef
+INFO: [Opt 31-662] Phase BUFG optimization created 2 cells of which 2 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 19c7282ef
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:10 . Memory (MB): peak = 2517.293 ; gain = 27.992
+Shift Register Optimization | Checksum: 19c7282ef
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 1c544d3a6
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:10 . Memory (MB): peak = 2517.293 ; gain = 27.992
+Post Processing Netlist | Checksum: 1c544d3a6
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+INFO: [Opt 31-1021] In phase Post Processing Netlist, 350 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: e9899ea8
+
+Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2517.293 ; gain = 27.992
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.237 . Memory (MB): peak = 2517.293 ; gain = 0.000
+Phase 9.2 Verifying Netlist Connectivity | Checksum: e9899ea8
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:13 . Memory (MB): peak = 2517.293 ; gain = 27.992
+Phase 9 Finalization | Checksum: e9899ea8
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:13 . Memory (MB): peak = 2517.293 ; gain = 27.992
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |             167  |             462  |                                            295  |
+|  Constant propagation         |             677  |            1512  |                                            281  |
+|  Sweep                        |               0  |            2332  |                                            555  |
+|  BUFG optimization            |               2  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                            350  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: e9899ea8
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:13 . Memory (MB): peak = 2517.293 ; gain = 27.992
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 41 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 1 WE to EN ports
+Number of BRAM Ports augmented: 29 newly gated: 2 Total Ports: 82
+Ending PowerOpt Patch Enables Task | Checksum: c3a68718
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.418 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Ending Power Optimization Task | Checksum: c3a68718
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:20 . Memory (MB): peak = 2925.445 ; gain = 408.152
+
+Starting Final Cleanup Task
+
+Starting Logic Optimization Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Logic Optimization Task | Checksum: 195ae6809
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Ending Final Cleanup Task | Checksum: 195ae6809
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:12 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Ending Netlist Obfuscation Task | Checksum: 195ae6809
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.047 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+101 Infos, 117 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:01:18 ; elapsed = 00:00:59 . Memory (MB): peak = 2925.445 ; gain = 785.254
+INFO: [Vivado 12-24828] Executing command : report_drc -file noVDMA720_wrapper_drc_opted.rpt -pb noVDMA720_wrapper_drc_opted.pb -rpx noVDMA720_wrapper_drc_opted.rpx
+Command: report_drc -file noVDMA720_wrapper_drc_opted.rpt -pb noVDMA720_wrapper_drc_opted.pb -rpx noVDMA720_wrapper_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1/noVDMA720_wrapper_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.041 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.161 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.207 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.300 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1/noVDMA720_wrapper_opt.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:15 ; elapsed = 00:00:11 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-83] Releasing license: Implementation
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: ab7b302d
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.050 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: dabf0b54
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:04 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 1ebb5f17d
+
+Time (s): cpu = 00:00:23 ; elapsed = 00:00:17 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 1ebb5f17d
+
+Time (s): cpu = 00:00:23 ; elapsed = 00:00:17 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 1ebb5f17d
+
+Time (s): cpu = 00:00:23 ; elapsed = 00:00:17 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 1a39e8d16
+
+Time (s): cpu = 00:00:29 ; elapsed = 00:00:21 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 16e3697b3
+
+Time (s): cpu = 00:00:33 ; elapsed = 00:00:24 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 16e3697b3
+
+Time (s): cpu = 00:00:33 ; elapsed = 00:00:24 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 2.4 Global Placement Core
+
+Phase 2.4.1 UpdateTiming Before Physical Synthesis
+Phase 2.4.1 UpdateTiming Before Physical Synthesis | Checksum: 11cd9365e
+
+Time (s): cpu = 00:01:14 ; elapsed = 00:00:53 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 2.4.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 0 LUTNM shape to break, 1600 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 0, two critical 0, total 0, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 706 nets or LUTs. Breaked 0 LUT, combined 706 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-670] No setup violation found.  DSP Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register to Pipeline Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  BRAM Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  URAM Register Optimization was not performed.
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |            0  |            706  |                   706  |           0  |           1  |  00:00:01  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:01  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |            0  |            706  |                   706  |           0  |           4  |  00:00:02  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.4.2 Physical Synthesis In Placer | Checksum: 1346ec1ca
+
+Time (s): cpu = 00:01:23 ; elapsed = 00:01:01 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Phase 2.4 Global Placement Core | Checksum: ded13804
+
+Time (s): cpu = 00:01:26 ; elapsed = 00:01:04 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Phase 2 Global Placement | Checksum: ded13804
+
+Time (s): cpu = 00:01:26 ; elapsed = 00:01:04 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 77151fcc
+
+Time (s): cpu = 00:01:32 ; elapsed = 00:01:07 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: d1570f82
+
+Time (s): cpu = 00:01:41 ; elapsed = 00:01:13 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 18944e738
+
+Time (s): cpu = 00:01:41 ; elapsed = 00:01:13 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: c50b2f4a
+
+Time (s): cpu = 00:01:41 ; elapsed = 00:01:14 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 3.5 Small Shape Detail Placement
+Phase 3.5 Small Shape Detail Placement | Checksum: efbea3dc
+
+Time (s): cpu = 00:01:56 ; elapsed = 00:01:30 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 3.6 Re-assign LUT pins
+Phase 3.6 Re-assign LUT pins | Checksum: 176f99365
+
+Time (s): cpu = 00:01:59 ; elapsed = 00:01:32 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 3.7 Pipeline Register Optimization
+Phase 3.7 Pipeline Register Optimization | Checksum: 1863ac021
+
+Time (s): cpu = 00:02:00 ; elapsed = 00:01:33 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Phase 3 Detail Placement | Checksum: 1863ac021
+
+Time (s): cpu = 00:02:00 ; elapsed = 00:01:33 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 116d95599
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=0.391 | TNS=0.000 |
+Phase 1 Physical Synthesis Initialization | Checksum: 16f2d5c81
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:03 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Place 46-33] Processed net noVDMA720_i/v_proc_ss_0/inst/csc/inst/CTRL_s_axi_U/ap_rst_n_inv, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-33] Processed net noVDMA720_i/v_mix_0/inst/grp_VMixHlsDataFlowFunction_fu_425/AXIMMvideo2Bytes_1_U0/grp_AXIMMvideo2Bytes_1_Pipeline_VITIS_LOOP_75_2_fu_158/flow_control_loop_pipe_sequential_init_U/SR[0], BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-56] BUFG insertion identified 2 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 2, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 19c36a8dc
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:04 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Phase 4.1.1.1 BUFG Insertion | Checksum: 116d95599
+
+Time (s): cpu = 00:02:28 ; elapsed = 00:01:53 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=0.781. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 1fcf194e5
+
+Time (s): cpu = 00:02:32 ; elapsed = 00:01:56 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Time (s): cpu = 00:02:32 ; elapsed = 00:01:56 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Phase 4.1 Post Commit Optimization | Checksum: 1fcf194e5
+
+Time (s): cpu = 00:02:32 ; elapsed = 00:01:56 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 1fcf194e5
+
+Time (s): cpu = 00:02:32 ; elapsed = 00:01:57 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                1x1|                2x2|
+|___________|___________________|___________________|
+|      South|                1x1|                2x2|
+|___________|___________________|___________________|
+|       East|                1x1|                1x1|
+|___________|___________________|___________________|
+|       West|                1x1|                1x1|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 1fcf194e5
+
+Time (s): cpu = 00:02:33 ; elapsed = 00:01:57 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Phase 4.3 Placer Reporting | Checksum: 1fcf194e5
+
+Time (s): cpu = 00:02:33 ; elapsed = 00:01:57 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 2925.445 ; gain = 0.000
+
+Time (s): cpu = 00:02:33 ; elapsed = 00:01:57 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 248b8a6e8
+
+Time (s): cpu = 00:02:33 ; elapsed = 00:01:58 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Ending Placer Task | Checksum: 16e90715c
+
+Time (s): cpu = 00:02:34 ; elapsed = 00:01:58 . Memory (MB): peak = 2925.445 ; gain = 0.000
+138 Infos, 117 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:02:42 ; elapsed = 00:02:02 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Vivado 12-24838] Running report commands "report_control_sets, report_io, report_utilization" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_io -file noVDMA720_wrapper_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.143 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_control_sets -verbose -file noVDMA720_wrapper_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.220 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file noVDMA720_wrapper_utilization_placed.rpt -pb noVDMA720_wrapper_utilization_placed.pb
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.308 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote PlaceDB: Time (s): cpu = 00:00:15 ; elapsed = 00:00:06 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.133 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.115 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:15 ; elapsed = 00:00:06 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1/noVDMA720_wrapper_placed.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:24 ; elapsed = 00:00:13 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:08 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 0.781 | TNS= 0.000 | 
+INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.000 ns. All physical synthesis setup optimizations will be skipped.
+INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
+INFO: [Common 17-83] Releasing license: Implementation
+149 Infos, 117 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+phys_opt_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:08 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.299 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote PlaceDB: Time (s): cpu = 00:00:15 ; elapsed = 00:00:05 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.112 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.118 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.034 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:15 ; elapsed = 00:00:06 . Memory (MB): peak = 2925.445 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1/noVDMA720_wrapper_physopt.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:17 ; elapsed = 00:00:09 . Memory (MB): peak = 2925.445 ; gain = 0.000
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command route_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 8 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: ecabac5d ConstDB: 0 ShapeSum: 6beb520f RouteDB: 15f972f0
+Post Restoration Checksum: NetGraph: dd5ee9a3 | NumContArr: bbcf75f0 | Constraints: c2a8fa9d | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 31e8054cd
+
+Time (s): cpu = 00:00:50 ; elapsed = 00:00:35 . Memory (MB): peak = 3010.215 ; gain = 84.770
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 31e8054cd
+
+Time (s): cpu = 00:00:50 ; elapsed = 00:00:35 . Memory (MB): peak = 3010.215 ; gain = 84.770
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 31e8054cd
+
+Time (s): cpu = 00:00:50 ; elapsed = 00:00:36 . Memory (MB): peak = 3010.215 ; gain = 84.770
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 280d3a5ac
+
+Time (s): cpu = 00:01:14 ; elapsed = 00:00:49 . Memory (MB): peak = 3057.582 ; gain = 132.137
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.957  | TNS=0.000  | WHS=-2.322 | THS=-596.486|
+
+
+Phase 2.4 Update Timing for Bus Skew
+
+Phase 2.4.1 Update Timing
+Phase 2.4.1 Update Timing | Checksum: 202413f4c
+
+Time (s): cpu = 00:01:28 ; elapsed = 00:00:57 . Memory (MB): peak = 3112.539 ; gain = 187.094
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.957  | TNS=0.000  | WHS=-3.679 | THS=-135.136|
+
+Phase 2.4 Update Timing for Bus Skew | Checksum: 28050b01d
+
+Time (s): cpu = 00:01:28 ; elapsed = 00:00:58 . Memory (MB): peak = 3128.637 ; gain = 203.191
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 37081
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 37080
+  Number of Partially Routed Nets     = 1
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 279819f7b
+
+Time (s): cpu = 00:01:29 ; elapsed = 00:00:58 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 279819f7b
+
+Time (s): cpu = 00:01:29 ; elapsed = 00:00:58 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 226009562
+
+Time (s): cpu = 00:01:46 ; elapsed = 00:01:02 . Memory (MB): peak = 3170.695 ; gain = 245.250
+Phase 4 Initial Routing | Checksum: 226009562
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:01:02 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 2607
+ Number of Nodes with overlaps = 84
+ Number of Nodes with overlaps = 25
+ Number of Nodes with overlaps = 13
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.842  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 5.1 Global Iteration 0 | Checksum: 1a911cdc5
+
+Time (s): cpu = 00:02:23 ; elapsed = 00:01:21 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 5.2 Global Iteration 1
+ Number of Nodes with overlaps = 6
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.842  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 5.2 Global Iteration 1 | Checksum: 275cac369
+
+Time (s): cpu = 00:02:26 ; elapsed = 00:01:23 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 5.3 Global Iteration 2
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.842  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 5.3 Global Iteration 2 | Checksum: 13517fbe8
+
+Time (s): cpu = 00:02:29 ; elapsed = 00:01:24 . Memory (MB): peak = 3170.695 ; gain = 245.250
+Phase 5 Rip-up And Reroute | Checksum: 13517fbe8
+
+Time (s): cpu = 00:02:29 ; elapsed = 00:01:24 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+Phase 6.1 Delay CleanUp | Checksum: 13517fbe8
+
+Time (s): cpu = 00:02:29 ; elapsed = 00:01:24 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 13517fbe8
+
+Time (s): cpu = 00:02:29 ; elapsed = 00:01:24 . Memory (MB): peak = 3170.695 ; gain = 245.250
+Phase 6 Delay and Skew Optimization | Checksum: 13517fbe8
+
+Time (s): cpu = 00:02:30 ; elapsed = 00:01:24 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.855  | TNS=0.000  | WHS=-0.069 | THS=-0.069 |
+
+Phase 7.1 Hold Fix Iter | Checksum: 20d2ae349
+
+Time (s): cpu = 00:02:36 ; elapsed = 00:01:27 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 7.2 Non Free Resource Hold Fix Iter
+Phase 7.2 Non Free Resource Hold Fix Iter | Checksum: 21804966d
+
+Time (s): cpu = 00:02:36 ; elapsed = 00:01:27 . Memory (MB): peak = 3170.695 ; gain = 245.250
+Phase 7 Post Hold Fix | Checksum: 21804966d
+
+Time (s): cpu = 00:02:36 ; elapsed = 00:01:27 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 6.65196 %
+  Global Horizontal Routing Utilization  = 9.75372 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 8 Route finalize | Checksum: 21804966d
+
+Time (s): cpu = 00:02:37 ; elapsed = 00:01:27 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 21804966d
+
+Time (s): cpu = 00:02:37 ; elapsed = 00:01:27 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 22b5d6071
+
+Time (s): cpu = 00:02:42 ; elapsed = 00:01:30 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 11 Post Process Routing
+Phase 11 Post Process Routing | Checksum: 22b5d6071
+
+Time (s): cpu = 00:02:43 ; elapsed = 00:01:30 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Phase 12 Post Router Timing
+
+Phase 12.1 Update Timing
+Phase 12.1 Update Timing | Checksum: 22b5d6071
+
+Time (s): cpu = 00:02:48 ; elapsed = 00:01:34 . Memory (MB): peak = 3170.695 ; gain = 245.250
+INFO: [Route 35-57] Estimated Timing Summary | WNS=0.855  | TNS=0.000  | WHS=0.054  | THS=0.000  |
+
+INFO: [Route 35-327] The final timing numbers are based on the router estimated timing analysis. For a complete and accurate timing signoff, please run report_timing_summary.
+Phase 12 Post Router Timing | Checksum: 22b5d6071
+
+Time (s): cpu = 00:02:48 ; elapsed = 00:01:34 . Memory (MB): peak = 3170.695 ; gain = 245.250
+Total Elapsed time in route_design: 93.521 secs
+
+Phase 13 Post-Route Event Processing
+Phase 13 Post-Route Event Processing | Checksum: 1b032e542
+
+Time (s): cpu = 00:02:49 ; elapsed = 00:01:34 . Memory (MB): peak = 3170.695 ; gain = 245.250
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 1b032e542
+
+Time (s): cpu = 00:02:50 ; elapsed = 00:01:35 . Memory (MB): peak = 3170.695 ; gain = 245.250
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Implementation
+166 Infos, 117 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:02:58 ; elapsed = 00:01:39 . Memory (MB): peak = 3170.695 ; gain = 245.250
+INFO: [Vivado 12-24828] Executing command : report_drc -file noVDMA720_wrapper_drc_routed.rpt -pb noVDMA720_wrapper_drc_routed.pb -rpx noVDMA720_wrapper_drc_routed.rpx
+Command: report_drc -file noVDMA720_wrapper_drc_routed.rpt -pb noVDMA720_wrapper_drc_routed.pb -rpx noVDMA720_wrapper_drc_routed.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1/noVDMA720_wrapper_drc_routed.rpt.
+report_drc completed successfully
+report_drc: Time (s): cpu = 00:00:16 ; elapsed = 00:00:07 . Memory (MB): peak = 3170.695 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_methodology -file noVDMA720_wrapper_methodology_drc_routed.rpt -pb noVDMA720_wrapper_methodology_drc_routed.pb -rpx noVDMA720_wrapper_methodology_drc_routed.rpx
+Command: report_methodology -file noVDMA720_wrapper_methodology_drc_routed.rpt -pb noVDMA720_wrapper_methodology_drc_routed.pb -rpx noVDMA720_wrapper_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1/noVDMA720_wrapper_methodology_drc_routed.rpt.
+report_methodology completed successfully
+report_methodology: Time (s): cpu = 00:00:39 ; elapsed = 00:00:22 . Memory (MB): peak = 3221.992 ; gain = 51.297
+INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -report_unconstrained -file noVDMA720_wrapper_timing_summary_routed.rpt -pb noVDMA720_wrapper_timing_summary_routed.pb -rpx noVDMA720_wrapper_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+report_timing_summary: Time (s): cpu = 00:00:21 ; elapsed = 00:00:14 . Memory (MB): peak = 3221.992 ; gain = 0.000
+INFO: [Vivado 12-24838] Running report commands "report_incremental_reuse, report_route_status" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_incremental_reuse -file noVDMA720_wrapper_incremental_reuse_routed.rpt
+INFO: [Vivado_Tcl 4-1062] Incremental flow is disabled. No incremental reuse Info to report.
+INFO: [Vivado 12-24828] Executing command : report_route_status -file noVDMA720_wrapper_route_status.rpt -pb noVDMA720_wrapper_route_status.pb
+INFO: [Vivado 12-24828] Executing command : report_power -file noVDMA720_wrapper_power_routed.rpt -pb noVDMA720_wrapper_power_summary_routed.pb -rpx noVDMA720_wrapper_power_routed.rpx
+Command: report_power -file noVDMA720_wrapper_power_routed.rpt -pb noVDMA720_wrapper_power_summary_routed.pb -rpx noVDMA720_wrapper_power_routed.rpx
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+WARNING: [Power 33-332] Found switching activity that implies high-fanout reset nets being asserted for excessive periods of time which may result in inaccurate power analysis.
+Resolution: To review and fix problems, please run Power Constraints Advisor in the GUI from Tools > Power Constraints Advisor or run report_power with the -advisory option to generate a text report.
+183 Infos, 119 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_power: Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 3252.352 ; gain = 30.359
+INFO: [Vivado 12-24828] Executing command : report_clock_utilization -file noVDMA720_wrapper_clock_utilization_routed.rpt
+WARNING: [Device 21-9320] Failed to find the Oracle tile group with name 'HSR_BOUNDARY_TOP'. This is required for Clock regions and Virtual grid.
+WARNING: [Device 21-2174] Failed to initialize Virtual grid.
+INFO: [Vivado 12-24828] Executing command : report_bus_skew -warn_on_violation -file noVDMA720_wrapper_bus_skew_routed.rpt -pb noVDMA720_wrapper_bus_skew_routed.pb -rpx noVDMA720_wrapper_bus_skew_routed.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+generate_parallel_reports: Time (s): cpu = 00:01:41 ; elapsed = 00:01:02 . Memory (MB): peak = 3252.352 ; gain = 81.656
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.258 . Memory (MB): peak = 3294.219 ; gain = 33.414
+Wrote PlaceDB: Time (s): cpu = 00:00:13 ; elapsed = 00:00:05 . Memory (MB): peak = 3300.484 ; gain = 39.680
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3300.484 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.770 . Memory (MB): peak = 3300.484 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.109 . Memory (MB): peak = 3300.484 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 3300.484 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:16 ; elapsed = 00:00:06 . Memory (MB): peak = 3300.484 ; gain = 39.680
+INFO: [Common 17-1381] The checkpoint 'C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/impl_1/noVDMA720_wrapper_routed.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:18 ; elapsed = 00:00:09 . Memory (MB): peak = 3300.484 ; gain = 48.133
+INFO: [Memdata 28-208] The XPM instance: <noVDMA720_i/v_axi4s_vid_out_0/inst/COUPLER_INST/generate_async_fifo.FIFO_INST/XPM_FIFO_ASYNC_INST/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <noVDMA720_i/v_axi4s_vid_out_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <noVDMA720_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <noVDMA720_i/axi_vdma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+Command: write_bitstream -force noVDMA720_wrapper.bit
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_mix_0/inst/grp_VMixHlsDataFlowFunction_fu_425/v_mix_core_alpha_true_true_U0/grp_v_mix_core_alpha_true_true_Pipeline_VITIS_LOOP_316_3_fu_186/mul_9ns_9ns_17_1_1_U168/tmp_product input noVDMA720_i/v_mix_0/inst/grp_VMixHlsDataFlowFunction_fu_425/v_mix_core_alpha_true_true_U0/grp_v_mix_core_alpha_true_true_Pipeline_VITIS_LOOP_316_3_fu_186/mul_9ns_9ns_17_1_1_U168/tmp_product/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln192_3_fu_749_p2 input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln192_3_fu_749_p2/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln192_3_fu_749_p2 input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln192_3_fu_749_p2/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln194_3_fu_779_p2 input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln194_3_fu_779_p2/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln194_3_fu_779_p2 input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln194_3_fu_779_p2/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln196_3_fu_809_p2 input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln196_3_fu_809_p2/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln196_3_fu_809_p2 input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln196_3_fu_809_p2/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mac_muladd_16s_8ns_22s_25_4_1_U132/bd_65d2_csc_0_mac_muladd_16s_8ns_22s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mac_muladd_16s_8ns_22s_25_4_1_U132/bd_65d2_csc_0_mac_muladd_16s_8ns_22s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mac_muladd_16s_8ns_22s_25_4_1_U133/bd_65d2_csc_0_mac_muladd_16s_8ns_22s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mac_muladd_16s_8ns_22s_25_4_1_U133/bd_65d2_csc_0_mac_muladd_16s_8ns_22s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mac_muladd_16s_8ns_22s_25_4_1_U134/bd_65d2_csc_0_mac_muladd_16s_8ns_22s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mac_muladd_16s_8ns_22s_25_4_1_U134/bd_65d2_csc_0_mac_muladd_16s_8ns_22s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U126/tmp_product input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U126/tmp_product/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U127/tmp_product input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U127/tmp_product/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U128/tmp_product input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U128/tmp_product/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U129/tmp_product input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U129/tmp_product/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U130/tmp_product input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U130/tmp_product/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U131/tmp_product input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U131/tmp_product/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln192_reg_1193_reg input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln192_reg_1193_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln192_reg_1193_reg input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln192_reg_1193_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln194_reg_1208_reg input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln194_reg_1208_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln194_reg_1208_reg input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln194_reg_1208_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln196_reg_1223_reg input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln196_reg_1223_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln196_reg_1223_reg input noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln196_reg_1223_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hcr/inst/v_hcresampler_core_U0/grp_v_hcresampler_core_Pipeline_VITIS_LOOP_204_2_fu_240/mac_muladd_16s_8ns_24s_25_4_1_U54/bd_65d2_hcr_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hcr/inst/v_hcresampler_core_U0/grp_v_hcresampler_core_Pipeline_VITIS_LOOP_204_2_fu_240/mac_muladd_16s_8ns_24s_25_4_1_U54/bd_65d2_hcr_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hcr/inst/v_hcresampler_core_U0/grp_v_hcresampler_core_Pipeline_VITIS_LOOP_204_2_fu_240/mac_muladd_16s_8ns_24s_25_4_1_U55/bd_65d2_hcr_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hcr/inst/v_hcresampler_core_U0/grp_v_hcresampler_core_Pipeline_VITIS_LOOP_204_2_fu_240/mac_muladd_16s_8ns_24s_25_4_1_U55/bd_65d2_hcr_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hcr/inst/v_hcresampler_core_U0/grp_v_hcresampler_core_Pipeline_VITIS_LOOP_204_2_fu_240/mac_muladd_16s_8ns_25s_26_4_1_U56/bd_65d2_hcr_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hcr/inst/v_hcresampler_core_U0/grp_v_hcresampler_core_Pipeline_VITIS_LOOP_204_2_fu_240/mac_muladd_16s_8ns_25s_26_4_1_U56/bd_65d2_hcr_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hcr/inst/v_hcresampler_core_U0/grp_v_hcresampler_core_Pipeline_VITIS_LOOP_204_2_fu_240/mac_muladd_16s_8ns_25s_26_4_1_U57/bd_65d2_hcr_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hcr/inst/v_hcresampler_core_U0/grp_v_hcresampler_core_Pipeline_VITIS_LOOP_204_2_fu_240/mac_muladd_16s_8ns_25s_26_4_1_U57/bd_65d2_hcr_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_24s_25_4_1_U120/bd_65d2_hsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_24s_25_4_1_U120/bd_65d2_hsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_24s_25_4_1_U121/bd_65d2_hsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_24s_25_4_1_U121/bd_65d2_hsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_24s_25_4_1_U122/bd_65d2_hsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_24s_25_4_1_U122/bd_65d2_hsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_25s_26_4_1_U123/bd_65d2_hsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_25s_26_4_1_U123/bd_65d2_hsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_25s_26_4_1_U124/bd_65d2_hsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_25s_26_4_1_U124/bd_65d2_hsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_25s_26_4_1_U125/bd_65d2_hsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_25s_26_4_1_U125/bd_65d2_hsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_26s_27_4_1_U129/bd_65d2_hsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_26s_27_4_1_U129/bd_65d2_hsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_26s_27_4_1_U130/bd_65d2_hsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_26s_27_4_1_U130/bd_65d2_hsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_26s_27_4_1_U131/bd_65d2_hsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/hsc/inst/hscale_core_polyphase_U0/grp_hscale_core_polyphase_Pipeline_loop_width_fu_232/grp_hscale_polyphase_fu_228/mac_muladd_16s_8ns_26s_27_4_1_U131/bd_65d2_hsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vcr_i/inst/v_vcresampler_core_U0/grp_v_vcresampler_core_Pipeline_VITIS_LOOP_222_2_fu_182/mac_muladd_16s_8ns_24s_25_4_1_U53/bd_65d2_vcr_i_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vcr_i/inst/v_vcresampler_core_U0/grp_v_vcresampler_core_Pipeline_VITIS_LOOP_222_2_fu_182/mac_muladd_16s_8ns_24s_25_4_1_U53/bd_65d2_vcr_i_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vcr_i/inst/v_vcresampler_core_U0/grp_v_vcresampler_core_Pipeline_VITIS_LOOP_222_2_fu_182/mac_muladd_16s_8ns_25s_26_4_1_U54/bd_65d2_vcr_i_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vcr_i/inst/v_vcresampler_core_U0/grp_v_vcresampler_core_Pipeline_VITIS_LOOP_222_2_fu_182/mac_muladd_16s_8ns_25s_26_4_1_U54/bd_65d2_vcr_i_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vcr_o/inst/v_vcresampler_core_U0/grp_v_vcresampler_core_Pipeline_VITIS_LOOP_222_2_fu_182/mac_muladd_16s_8ns_24s_25_4_1_U53/bd_65d2_vcr_i_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vcr_o/inst/v_vcresampler_core_U0/grp_v_vcresampler_core_Pipeline_VITIS_LOOP_222_2_fu_182/mac_muladd_16s_8ns_24s_25_4_1_U53/bd_65d2_vcr_i_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vcr_o/inst/v_vcresampler_core_U0/grp_v_vcresampler_core_Pipeline_VITIS_LOOP_222_2_fu_182/mac_muladd_16s_8ns_25s_26_4_1_U54/bd_65d2_vcr_i_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vcr_o/inst/v_vcresampler_core_U0/grp_v_vcresampler_core_Pipeline_VITIS_LOOP_222_2_fu_182/mac_muladd_16s_8ns_25s_26_4_1_U54/bd_65d2_vcr_i_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_24s_25_4_1_U114/bd_65d2_vsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_24s_25_4_1_U114/bd_65d2_vsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_24s_25_4_1_U115/bd_65d2_vsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_24s_25_4_1_U115/bd_65d2_vsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_24s_25_4_1_U116/bd_65d2_vsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_24s_25_4_1_U116/bd_65d2_vsc_0_mac_muladd_16s_8ns_24s_25_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_25s_26_4_1_U117/bd_65d2_vsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_25s_26_4_1_U117/bd_65d2_vsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_25s_26_4_1_U118/bd_65d2_vsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_25s_26_4_1_U118/bd_65d2_vsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_25s_26_4_1_U119/bd_65d2_vsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_25s_26_4_1_U119/bd_65d2_vsc_0_mac_muladd_16s_8ns_25s_26_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_26s_27_4_1_U123/bd_65d2_vsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_26s_27_4_1_U123/bd_65d2_vsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_26s_27_4_1_U124/bd_65d2_vsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_26s_27_4_1_U124/bd_65d2_vsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPIP-1] Input pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_26s_27_4_1_U125/bd_65d2_vsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg input noVDMA720_i/v_proc_ss_0/inst/vsc/inst/vscale_core_polyphase_U0/grp_vscale_core_polyphase_Pipeline_loop_width_for_procpix_fu_227/mac_muladd_16s_8ns_26s_27_4_1_U125/bd_65d2_vsc_0_mac_muladd_16s_8ns_26s_27_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_mix_0/inst/grp_VMixHlsDataFlowFunction_fu_425/v_mix_core_alpha_true_true_U0/grp_v_mix_core_alpha_true_true_Pipeline_VITIS_LOOP_316_3_fu_186/mul_9ns_9ns_17_1_1_U168/tmp_product output noVDMA720_i/v_mix_0/inst/grp_VMixHlsDataFlowFunction_fu_425/v_mix_core_alpha_true_true_U0/grp_v_mix_core_alpha_true_true_Pipeline_VITIS_LOOP_316_3_fu_186/mul_9ns_9ns_17_1_1_U168/tmp_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln192_3_fu_749_p2 output noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln192_3_fu_749_p2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln194_3_fu_779_p2 output noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln194_3_fu_779_p2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln196_3_fu_809_p2 output noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/add_ln196_3_fu_809_p2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U126/tmp_product output noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U126/tmp_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U127/tmp_product output noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U127/tmp_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U128/tmp_product output noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U128/tmp_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U129/tmp_product output noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U129/tmp_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U130/tmp_product output noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U130/tmp_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U131/tmp_product output noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U131/tmp_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_mix_0/inst/grp_VMixHlsDataFlowFunction_fu_425/v_mix_core_alpha_true_true_U0/grp_v_mix_core_alpha_true_true_Pipeline_VITIS_LOOP_316_3_fu_186/mul_9ns_9ns_17_1_1_U168/tmp_product multiplier stage noVDMA720_i/v_mix_0/inst/grp_VMixHlsDataFlowFunction_fu_425/v_mix_core_alpha_true_true_U0/grp_v_mix_core_alpha_true_true_Pipeline_VITIS_LOOP_316_3_fu_186/mul_9ns_9ns_17_1_1_U168/tmp_product/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U126/tmp_product multiplier stage noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U126/tmp_product/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U127/tmp_product multiplier stage noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U127/tmp_product/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U128/tmp_product multiplier stage noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U128/tmp_product/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U129/tmp_product multiplier stage noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U129/tmp_product/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U130/tmp_product multiplier stage noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U130/tmp_product/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U131/tmp_product multiplier stage noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/mul_16s_8ns_24_1_1_U131/tmp_product/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln192_reg_1193_reg multiplier stage noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln192_reg_1193_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln194_reg_1208_reg multiplier stage noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln194_reg_1208_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln196_reg_1223_reg multiplier stage noVDMA720_i/v_proc_ss_0/inst/csc/inst/v_csc_core_U0/grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354/trunc_ln196_reg_1223_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+WARNING: [DRC PDCN-1569] LUT equation term check: Used physical LUT pin 'A1' of cell noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1 (pin noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1/I1) is not included in the LUT equation: 'O6=(A4)+((~A4)*(~A3)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+WARNING: [DRC PDCN-1569] LUT equation term check: Used physical LUT pin 'A2' of cell noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1 (pin noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1/I1) is not included in the LUT equation: 'O6=(A5)+((~A5)*(~A6)*A1)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+WARNING: [DRC PDCN-1569] LUT equation term check: Used physical LUT pin 'A5' of cell noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1 (pin noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/gpregsm1.user_valid_i_1/I1) is not included in the LUT equation: 'O6=(A2)+((~A2)*(~A6)*A3)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+WARNING: [DRC RTSTAT-10] No routable loads: 128 net(s) have no routable loads. The problem bus(es) and/or net(s) are noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, noVDMA720_i/axi_mem_intercon/s01_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi/inst_fifo_gen/gaxi_full_lite.gread_ch.grdch2.axi_rdch/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, noVDMA720_i/axi_mem_intercon/s01_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi/inst_fifo_gen/gaxi_full_lite.gread_ch.grach2.axi_rach/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, noVDMA720_i/axi_mem_intercon/s01_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi/inst_fifo_gen/gaxi_full_lite.gwrite_ch.gwrch2.axi_wrch/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, noVDMA720_i/axi_mem_intercon/s01_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi/inst_fifo_gen/gaxi_full_lite.gwrite_ch.gwdch2.axi_wdch/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, noVDMA720_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, noVDMA720_i/axi_mem_intercon/s01_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi/inst_fifo_gen/gaxi_full_lite.gwrite_ch.gwach2.axi_wach/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m02_nodes/m02_w_node/inst/mi_handler_m_sc_areset_pipe, noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m00_nodes/m00_w_node/inst/mi_handler_m_sc_areset_pipe, noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m04_nodes/m04_b_node/inst/mi_handler_m_sc_areset_pipe, noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_aw_node/inst/mi_handler_m_sc_areset_pipe, noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/s00_nodes/s00_r_node/inst/mi_handler_m_sc_areset_pipe, noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m03_nodes/m03_b_node/inst/mi_handler_m_sc_areset_pipe, noVDMA720_i/v_proc_ss_0/inst/smartconnect_0/inst/m08_nodes/m08_ar_node/inst/mi_handler_m_sc_areset_pipe... and (the first 15 of 96 listed).
+INFO: [DRC REQP-165] writefirst: Synchronous clocking is detected for BRAM (noVDMA720_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1) in SDP mode with WRITE_FIRST write-mode. This is the preferred mode for best power characteristics, however it may exhibit address collisions if the same address appears on both read and write ports resulting in unknown or corrupted read data. It is suggested to confirm via simulation that an address collision never occurs and if so it is suggested to try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+INFO: [DRC REQP-181] writefirst: Synchronous clocking is detected for BRAM (noVDMA720_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0) in SDP mode with WRITE_FIRST write-mode. This is the preferred mode for best power characteristics, however it may exhibit address collisions if the same address appears on both read and write ports resulting in unknown or corrupted read data. It is suggested to confirm via simulation that an address collision never occurs and if so it is suggested to try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 72 Warnings, 2 Advisories
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+INFO: [Designutils 20-2272] Running write_bitstream with 2 threads.
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Writing bitstream ./noVDMA720_wrapper.bit...
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Common 17-83] Releasing license: Implementation
+201 Infos, 193 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:00:53 ; elapsed = 00:00:35 . Memory (MB): peak = 3752.629 ; gain = 452.145
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 11 22:26:46 2025...

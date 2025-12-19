@@ -1,0 +1,128 @@
+{
+  "0": {
+    "basicblocks": 5,
+    "calls": "7 2 4",
+    "file": "v_hcresampler.cpp",
+    "fileloc": 83,
+    "instructions": 67,
+    "name": "v_hcresampler",
+    "total_instructions": 2143
+  },
+  "1": {
+    "basicblocks": 7,
+    "calls": "",
+    "file": "hls_video_core.h",
+    "fileloc": 251,
+    "instructions": 15,
+    "loads": {
+      "L": 1
+    },
+    "name": "operator=",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 15
+  },
+  "2": {
+    "basicblocks": 141,
+    "calls": "3 3 8 8 8 8 8 8 1 1 1 1 1 1 1 1 1",
+    "file": "v_hcresampler.cpp",
+    "fileloc": 157,
+    "instructions": 652,
+    "loads": {
+      "L": 24
+    },
+    "name": "v_hcresampler_core",
+    "stores": {
+      "L": 21
+    },
+    "total_instructions": 1087
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_video_core.h",
+    "fileloc": 196,
+    "instructions": 5,
+    "name": "Scalar",
+    "total_instructions": 5
+  },
+  "4": {
+    "basicblocks": 34,
+    "calls": "3 5 5",
+    "file": "v_hcresampler.cpp",
+    "fileloc": 571,
+    "instructions": 188,
+    "loads": {
+      "L": 8
+    },
+    "name": "MultiPixStream2AXIvideo",
+    "stores": {
+      "L": 8
+    },
+    "total_instructions": 472
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 222,
+    "instructions": 1,
+    "name": "reg<unsigned short>",
+    "total_instructions": 1
+  },
+  "6": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "hls_axi_io.h",
+    "fileloc": 60,
+    "instructions": 25,
+    "loads": {
+      "L": 1
+    },
+    "name": "AXIGetBitFields<24, ap_uint<8> >",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 68
+  },
+  "7": {
+    "basicblocks": 43,
+    "calls": "3 5 5 9 9",
+    "file": "v_hcresampler.cpp",
+    "fileloc": 486,
+    "instructions": 154,
+    "loads": {
+      "L": 3
+    },
+    "name": "AXIvideo2MultiPixStream",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 515
+  },
+  "8": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_video_core.h",
+    "fileloc": 196,
+    "instructions": 5,
+    "name": "Scalar",
+    "total_instructions": 5
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "6",
+    "file": "hls_axi_io.h",
+    "fileloc": 83,
+    "instructions": 6,
+    "loads": {
+      "L": 1
+    },
+    "name": "AXIGetBitFields<24, ap_uint<8> >",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 74
+  }
+}

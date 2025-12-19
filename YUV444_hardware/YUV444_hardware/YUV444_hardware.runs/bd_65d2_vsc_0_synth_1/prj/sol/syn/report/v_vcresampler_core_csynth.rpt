@@ -1,0 +1,229 @@
+
+
+================================================================
+== Vitis HLS Report for 'v_vcresampler_core'
+================================================================
+* Date:           Thu Dec 11 22:01:04 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  9.344 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+------------+-----------+------------+-----+------------+---------+
+    |   Latency (cycles)   |   Latency (absolute)   |     Interval     | Pipeline|
+    |   min   |     max    |    min    |     max    | min |     max    |   Type  |
+    +---------+------------+-----------+------------+-----+------------+---------+
+    |        1|  1073872892|  13.468 ns|  14.463 sec|    1|  1073872892|       no|
+    +---------+------------+-----------+------------+-----+------------+---------+
+
+    + Detail: 
+        * Instance: 
+        +----------------------------------------------------------+-----------------------------------------------+---------+---------+-----------+----------+-----+-------+-----------------------------------------------+
+        |                                                          |                                               |  Latency (cycles) |  Latency (absolute)  |   Interval  |                    Pipeline                   |
+        |                         Instance                         |                     Module                    |   min   |   max   |    min    |    max   | min |  max  |                      Type                     |
+        +----------------------------------------------------------+-----------------------------------------------+---------+---------+-----------+----------+-----+-------+-----------------------------------------------+
+        |grp_v_vcresampler_core_Pipeline_VITIS_LOOP_1057_2_fu_160  |v_vcresampler_core_Pipeline_VITIS_LOOP_1057_2  |        2|    32771|  26.936 ns|  0.441 ms|    1|  32768|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +----------------------------------------------------------+-----------------------------------------------+---------+---------+-----------+----------+-----+-------+-----------------------------------------------+
+
+        * Loop: 
+        +---------------------+---------+------------+-----------+-----------+-----------+-----------+----------+
+        |                     |   Latency (cycles)   | Iteration |  Initiation Interval  |    Trip   |          |
+        |      Loop Name      |   min   |     max    |  Latency  |  achieved |   target  |   Count   | Pipelined|
+        +---------------------+---------+------------+-----------+-----------+-----------+-----------+----------+
+        |- VITIS_LOOP_1055_1  |        0|  1073872891|  4 ~ 32773|          -|          -|  0 ~ 32767|        no|
+        +---------------------+---------+------------+-----------+-----------+-----------+-----------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|    128|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        5|    -|     195|    368|    0|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|    119|    -|
+|Register         |        -|    -|     106|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        5|    0|     301|    615|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        1|    0|      ~0|      1|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +----------------------------------------------------------+-----------------------------------------------+---------+----+-----+-----+-----+
+    |                         Instance                         |                     Module                    | BRAM_18K| DSP|  FF | LUT | URAM|
+    +----------------------------------------------------------+-----------------------------------------------+---------+----+-----+-----+-----+
+    |grp_v_vcresampler_core_Pipeline_VITIS_LOOP_1057_2_fu_160  |v_vcresampler_core_Pipeline_VITIS_LOOP_1057_2  |        5|   0|  195|  368|    0|
+    +----------------------------------------------------------+-----------------------------------------------+---------+----+-----+-----+-----+
+    |Total                                                     |                                               |        5|   0|  195|  368|    0|
+    +----------------------------------------------------------+-----------------------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-------------------------+----------+----+---+----+------------+------------+
+    |      Variable Name      | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-------------------------+----------+----+---+----+------------+------------+
+    |add_ln1055_fu_234_p2     |         +|   0|  0|  12|          11|          11|
+    |y_4_fu_253_p2            |         +|   0|  0|  12|          11|           1|
+    |out_y_fu_263_p2          |         -|   0|  0|  12|          12|          12|
+    |spec_select_fu_299_p2    |       and|   0|  0|   2|           1|           1|
+    |cmp104_fu_279_p2         |      icmp|   0|  0|  12|          11|           1|
+    |cmp287_fu_224_p2         |      icmp|   0|  0|  15|           8|           2|
+    |cmp36_fu_273_p2          |      icmp|   0|  0|  12|          11|          11|
+    |icmp_ln1040_fu_182_p2    |      icmp|   0|  0|  15|           8|           8|
+    |icmp_ln1044_fu_188_p2    |      icmp|   0|  0|  15|           8|           2|
+    |icmp_ln1055_fu_248_p2    |      icmp|   0|  0|  12|          11|          11|
+    |ap_block_state1          |        or|   0|  0|   2|           1|           1|
+    |or_ln1040_fu_202_p2      |        or|   0|  0|   2|           1|           1|
+    |select_ln1040_fu_194_p3  |    select|   0|  0|   3|           1|           1|
+    |yOffset_fu_208_p3        |    select|   0|  0|   2|           1|           2|
+    +-------------------------+----------+----+---+----+------------+------------+
+    |Total                    |          |   0|  0| 128|          96|          65|
+    +-------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +------------------------+----+-----------+-----+-----------+
+    |          Name          | LUT| Input Size| Bits| Total Bits|
+    +------------------------+----+-----------+-----+-----------+
+    |ColorMode_vcr_c_blk_n   |   9|          2|    1|          2|
+    |HwReg_HeightIn_c_blk_n  |   9|          2|    1|          2|
+    |HwReg_Width_c6_blk_n    |   9|          2|    1|          2|
+    |SrcYUV422_write         |   9|          2|    1|          2|
+    |SrcYUV_read             |   9|          2|    1|          2|
+    |ap_NS_fsm               |  20|          4|    1|          4|
+    |ap_done                 |   9|          2|    1|          2|
+    |height_blk_n            |   9|          2|    1|          2|
+    |inColorMode_blk_n       |   9|          2|    1|          2|
+    |outColorMode_blk_n      |   9|          2|    1|          2|
+    |width_blk_n             |   9|          2|    1|          2|
+    |y_fu_108                |   9|          2|   11|         22|
+    +------------------------+----+-----------+-----+-----------+
+    |Total                   | 119|         26|   22|         46|
+    +------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-----------------------------------------------------------------------+----+----+-----+-----------+
+    |                                  Name                                 | FF | LUT| Bits| Const Bits|
+    +-----------------------------------------------------------------------+----+----+-----+-----------+
+    |add_ln1055_reg_377                                                     |  11|   0|   11|          0|
+    |ap_CS_fsm                                                              |   3|   0|    3|          0|
+    |ap_done_reg                                                            |   1|   0|    1|          0|
+    |cmp104_reg_395                                                         |   1|   0|    1|          0|
+    |cmp287_reg_372                                                         |   1|   0|    1|          0|
+    |cmp36_reg_390                                                          |   1|   0|    1|          0|
+    |empty_reg_385                                                          |   1|   0|    1|          0|
+    |grp_v_vcresampler_core_Pipeline_VITIS_LOOP_1057_2_fu_160_ap_start_reg  |   1|   0|    1|          0|
+    |icmp_ln1040_reg_352                                                    |   1|   0|    1|          0|
+    |icmp_ln1044_reg_357                                                    |   1|   0|    1|          0|
+    |loopWidth_reg_347                                                      |  11|   0|   11|          0|
+    |p_0_0374564_lcssa586_fu_96                                             |   8|   0|    8|          0|
+    |p_0_1_0_0_0566_lcssa589_fu_100                                         |   8|   0|    8|          0|
+    |p_lcssa571601_fu_104                                                   |   8|   0|    8|          0|
+    |pix_0_0_0_0_0_load558_lcssa577_fu_84                                   |   8|   0|    8|          0|
+    |pix_0_1_0_0_0_load560_lcssa580_fu_88                                   |   8|   0|    8|          0|
+    |pix_0_2_0_0_0_load562_lcssa583_fu_92                                   |   8|   0|    8|          0|
+    |spec_select_reg_405                                                    |   1|   0|    1|          0|
+    |tmp_reg_400                                                            |   1|   0|    1|          0|
+    |y_fu_108                                                               |  11|   0|   11|          0|
+    |zext_ln1016_reg_362                                                    |   2|   0|   12|         10|
+    |zext_ln1053_reg_367                                                    |  10|   0|   11|          1|
+    +-----------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                  | 106|   0|  117|         11|
+    +-----------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------------------------+-----+-----+------------+--------------------+--------------+
+|            RTL Ports            | Dir | Bits|  Protocol  |    Source Object   |    C Type    |
++---------------------------------+-----+-----+------------+--------------------+--------------+
+|ap_clk                           |   in|    1|  ap_ctrl_hs|  v_vcresampler_core|  return value|
+|ap_rst                           |   in|    1|  ap_ctrl_hs|  v_vcresampler_core|  return value|
+|ap_start                         |   in|    1|  ap_ctrl_hs|  v_vcresampler_core|  return value|
+|ap_done                          |  out|    1|  ap_ctrl_hs|  v_vcresampler_core|  return value|
+|ap_continue                      |   in|    1|  ap_ctrl_hs|  v_vcresampler_core|  return value|
+|ap_idle                          |  out|    1|  ap_ctrl_hs|  v_vcresampler_core|  return value|
+|ap_ready                         |  out|    1|  ap_ctrl_hs|  v_vcresampler_core|  return value|
+|SrcYUV_dout                      |   in|   24|     ap_fifo|              SrcYUV|       pointer|
+|SrcYUV_num_data_valid            |   in|    5|     ap_fifo|              SrcYUV|       pointer|
+|SrcYUV_fifo_cap                  |   in|    5|     ap_fifo|              SrcYUV|       pointer|
+|SrcYUV_empty_n                   |   in|    1|     ap_fifo|              SrcYUV|       pointer|
+|SrcYUV_read                      |  out|    1|     ap_fifo|              SrcYUV|       pointer|
+|height_dout                      |   in|   10|     ap_fifo|              height|       pointer|
+|height_num_data_valid            |   in|    3|     ap_fifo|              height|       pointer|
+|height_fifo_cap                  |   in|    3|     ap_fifo|              height|       pointer|
+|height_empty_n                   |   in|    1|     ap_fifo|              height|       pointer|
+|height_read                      |  out|    1|     ap_fifo|              height|       pointer|
+|width_dout                       |   in|   11|     ap_fifo|               width|       pointer|
+|width_num_data_valid             |   in|    3|     ap_fifo|               width|       pointer|
+|width_fifo_cap                   |   in|    3|     ap_fifo|               width|       pointer|
+|width_empty_n                    |   in|    1|     ap_fifo|               width|       pointer|
+|width_read                       |  out|    1|     ap_fifo|               width|       pointer|
+|inColorMode_dout                 |   in|    8|     ap_fifo|         inColorMode|       pointer|
+|inColorMode_num_data_valid       |   in|    3|     ap_fifo|         inColorMode|       pointer|
+|inColorMode_fifo_cap             |   in|    3|     ap_fifo|         inColorMode|       pointer|
+|inColorMode_empty_n              |   in|    1|     ap_fifo|         inColorMode|       pointer|
+|inColorMode_read                 |  out|    1|     ap_fifo|         inColorMode|       pointer|
+|outColorMode_dout                |   in|    8|     ap_fifo|        outColorMode|       pointer|
+|outColorMode_num_data_valid      |   in|    3|     ap_fifo|        outColorMode|       pointer|
+|outColorMode_fifo_cap            |   in|    3|     ap_fifo|        outColorMode|       pointer|
+|outColorMode_empty_n             |   in|    1|     ap_fifo|        outColorMode|       pointer|
+|outColorMode_read                |  out|    1|     ap_fifo|        outColorMode|       pointer|
+|SrcYUV422_din                    |  out|   24|     ap_fifo|           SrcYUV422|       pointer|
+|SrcYUV422_num_data_valid         |   in|    5|     ap_fifo|           SrcYUV422|       pointer|
+|SrcYUV422_fifo_cap               |   in|    5|     ap_fifo|           SrcYUV422|       pointer|
+|SrcYUV422_full_n                 |   in|    1|     ap_fifo|           SrcYUV422|       pointer|
+|SrcYUV422_write                  |  out|    1|     ap_fifo|           SrcYUV422|       pointer|
+|HwReg_HeightIn_c_din             |  out|   10|     ap_fifo|    HwReg_HeightIn_c|       pointer|
+|HwReg_HeightIn_c_num_data_valid  |   in|    3|     ap_fifo|    HwReg_HeightIn_c|       pointer|
+|HwReg_HeightIn_c_fifo_cap        |   in|    3|     ap_fifo|    HwReg_HeightIn_c|       pointer|
+|HwReg_HeightIn_c_full_n          |   in|    1|     ap_fifo|    HwReg_HeightIn_c|       pointer|
+|HwReg_HeightIn_c_write           |  out|    1|     ap_fifo|    HwReg_HeightIn_c|       pointer|
+|HwReg_Width_c6_din               |  out|   11|     ap_fifo|      HwReg_Width_c6|       pointer|
+|HwReg_Width_c6_num_data_valid    |   in|    3|     ap_fifo|      HwReg_Width_c6|       pointer|
+|HwReg_Width_c6_fifo_cap          |   in|    3|     ap_fifo|      HwReg_Width_c6|       pointer|
+|HwReg_Width_c6_full_n            |   in|    1|     ap_fifo|      HwReg_Width_c6|       pointer|
+|HwReg_Width_c6_write             |  out|    1|     ap_fifo|      HwReg_Width_c6|       pointer|
+|ColorMode_vcr_c_din              |  out|    8|     ap_fifo|     ColorMode_vcr_c|       pointer|
+|ColorMode_vcr_c_num_data_valid   |   in|    3|     ap_fifo|     ColorMode_vcr_c|       pointer|
+|ColorMode_vcr_c_fifo_cap         |   in|    3|     ap_fifo|     ColorMode_vcr_c|       pointer|
+|ColorMode_vcr_c_full_n           |   in|    1|     ap_fifo|     ColorMode_vcr_c|       pointer|
+|ColorMode_vcr_c_write            |  out|    1|     ap_fifo|     ColorMode_vcr_c|       pointer|
++---------------------------------+-----+-----+------------+--------------------+--------------+
+

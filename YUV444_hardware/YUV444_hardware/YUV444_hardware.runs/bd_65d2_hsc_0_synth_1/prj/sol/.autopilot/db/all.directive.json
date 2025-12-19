@@ -1,0 +1,23 @@
+[
+  {
+    "functionLabel": "",
+    "functionName": "v_hscaler",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "v_hscaler"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/EmbeddedSystems/git_project/YUV444_hardware/YUV444_hardware/YUV444_hardware.runs/bd_65d2_hsc_0_synth_1/runhls.tcl",
+    "sourceLine": 36,
+    "success": true
+  }
+]

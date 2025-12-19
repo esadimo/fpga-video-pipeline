@@ -1,0 +1,16 @@
+vhdl xil_defaultlib  \
+"../../../bd/noVDMA720/ip/noVDMA720_v_tc_0_0/sim/noVDMA720_v_tc_0_0.vhd" \
+"../../../../YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/d57c/src/ClockGen.vhd" \
+"../../../../YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/d57c/src/SyncAsync.vhd" \
+"../../../../YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/d57c/src/SyncAsyncReset.vhd" \
+"../../../../YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/d57c/src/DVI_Constants.vhd" \
+"../../../../YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/d57c/src/OutputSERDES.vhd" \
+"../../../../YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/d57c/src/TMDS_Encoder.vhd" \
+"../../../../YUV444_hardware.gen/sources_1/bd/noVDMA720/ipshared/d57c/src/rgb2dvi.vhd" \
+"../../../bd/noVDMA720/ip/noVDMA720_rgb2dvi_0_0/sim/noVDMA720_rgb2dvi_0_0.vhd" \
+"../../../bd/noVDMA720/ip/noVDMA720_rst_clk_wiz_0_74M_0/sim/noVDMA720_rst_clk_wiz_0_74M_0.vhd" \
+"../../../bd/noVDMA720/ip/noVDMA720_axi_vdma_0_0/sim/noVDMA720_axi_vdma_0_0.vhd" \
+"../../../bd/noVDMA720/ip/noVDMA720_rst_ps7_0_100M_1/sim/noVDMA720_rst_ps7_0_100M_1.vhd" \
+
+# Do not sort compile order
+nosort

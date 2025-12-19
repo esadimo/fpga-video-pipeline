@@ -1,0 +1,3 @@
+C:/EmbeddedSystems/git_project/AVIP_yuv_to_HDMI/platform/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+C:/EmbeddedSystems/git_project/AVIP_yuv_to_HDMI/platform/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+C:/EmbeddedSystems/git_project/AVIP_yuv_to_HDMI/platform/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir

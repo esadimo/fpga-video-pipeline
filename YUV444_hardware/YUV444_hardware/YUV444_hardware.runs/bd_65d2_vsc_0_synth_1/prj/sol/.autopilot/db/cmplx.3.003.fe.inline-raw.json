@@ -1,0 +1,86 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "3 4 2 5",
+    "file": "v_vscaler.cpp",
+    "fileloc": 104,
+    "instructions": 101,
+    "loads": {
+      "T": 5
+    },
+    "name": "v_vscaler",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 1240
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 222,
+    "instructions": 1,
+    "name": "reg<unsigned short>",
+    "total_instructions": 1
+  },
+  "2": {
+    "basicblocks": 36,
+    "calls": "",
+    "file": "v_vscaler.cpp",
+    "fileloc": 196,
+    "instructions": 541,
+    "loads": {
+      "L": 32
+    },
+    "name": "vscale_core_polyphase",
+    "stores": {
+      "L": 61
+    },
+    "total_instructions": 541
+  },
+  "3": {
+    "basicblocks": 29,
+    "calls": "1 1",
+    "file": "v_vscaler.cpp",
+    "fileloc": 788,
+    "instructions": 227,
+    "loads": {
+      "L": 10
+    },
+    "name": "AXIvideo2MultiPixStream",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 229
+  },
+  "4": {
+    "basicblocks": 32,
+    "calls": "",
+    "file": "v_vscaler.cpp",
+    "fileloc": 1012,
+    "instructions": 262,
+    "loads": {
+      "L": 11
+    },
+    "name": "v_vcresampler_core",
+    "stores": {
+      "L": 22
+    },
+    "total_instructions": 262
+  },
+  "5": {
+    "basicblocks": 21,
+    "calls": "1 1",
+    "file": "v_vscaler.cpp",
+    "fileloc": 883,
+    "instructions": 105,
+    "loads": {
+      "L": 3
+    },
+    "name": "MultiPixStream2AXIvideo",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 107
+  }
+}

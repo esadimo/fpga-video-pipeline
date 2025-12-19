@@ -1,0 +1,68 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "4 3 2",
+    "file": "v_letterbox.cpp",
+    "fileloc": 86,
+    "instructions": 66,
+    "loads": {
+      "T": 2
+    },
+    "name": "v_letterbox",
+    "total_instructions": 496
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 222,
+    "instructions": 1,
+    "name": "reg<unsigned short>",
+    "total_instructions": 1
+  },
+  "2": {
+    "basicblocks": 21,
+    "calls": "1 1",
+    "file": "v_letterbox.cpp",
+    "fileloc": 373,
+    "instructions": 105,
+    "loads": {
+      "L": 3
+    },
+    "name": "MultiPixStream2AXIvideo",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 107
+  },
+  "3": {
+    "basicblocks": 15,
+    "calls": "",
+    "file": "v_letterbox.cpp",
+    "fileloc": 175,
+    "instructions": 114,
+    "loads": {
+      "L": 10
+    },
+    "name": "v_letterbox_core",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 114
+  },
+  "4": {
+    "basicblocks": 17,
+    "calls": "1 1",
+    "file": "v_letterbox.cpp",
+    "fileloc": 280,
+    "instructions": 207,
+    "loads": {
+      "L": 10
+    },
+    "name": "AXIvideo2MultiPixStream",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 209
+  }
+}

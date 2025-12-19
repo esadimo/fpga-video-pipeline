@@ -1,0 +1,177 @@
+
+
+================================================================
+== Vitis HLS Report for 'hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap'
+================================================================
+* Date:           Thu Dec 11 22:01:30 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  9.815 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                     |
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |      387|      387|  5.212 us|  5.212 us|  385|  385|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +---------------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                                             |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |                  Loop Name                  |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +---------------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- loop_init_coeff_phase_loop_init_coeff_tap  |      385|      385|         3|          1|          1|   384|       yes|
+        +---------------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     94|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     54|    -|
+|Register         |        -|    -|      34|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|      34|    148|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +--------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name      | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------+----------+----+---+----+------------+------------+
+    |add_ln669_1_fu_211_p2     |         +|   0|  0|  14|           9|           1|
+    |add_ln669_fu_228_p2       |         +|   0|  0|  14|           7|           1|
+    |add_ln672_fu_301_p2       |         +|   0|  0|  11|           3|           1|
+    |empty_57_fu_290_p2        |         +|   0|  0|   9|           9|           9|
+    |empty_56_fu_280_p2        |         -|   0|  0|   9|           9|           9|
+    |icmp_ln669_fu_205_p2      |      icmp|   0|  0|  14|           9|           9|
+    |icmp_ln672_fu_234_p2      |      icmp|   0|  0|  11|           3|           3|
+    |select_ln669_1_fu_248_p3  |    select|   0|  0|   7|           1|           7|
+    |select_ln669_fu_240_p3    |    select|   0|  0|   3|           1|           1|
+    |ap_enable_pp0             |       xor|   0|  0|   2|           1|           2|
+    +--------------------------+----------+----+---+----+------------+------------+
+    |Total                     |          |   0|  0|  94|          52|          43|
+    +--------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------------------+----+-----------+-----+-----------+
+    |                 Name                 | LUT| Input Size| Bits| Total Bits|
+    +--------------------------------------+----+-----------+-----+-----------+
+    |ap_done_int                           |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1               |   9|          2|    1|          2|
+    |ap_sig_allocacmp_indvar_flatten_load  |   9|          2|    9|         18|
+    |i_fu_82                               |   9|          2|    7|         14|
+    |indvar_flatten_fu_86                  |   9|          2|    9|         18|
+    |j_fu_78                               |   9|          2|    3|          6|
+    +--------------------------------------+----+-----------+-----+-----------+
+    |Total                                 |  54|         12|   30|         60|
+    +--------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------+---+----+-----+-----------+
+    |               Name               | FF| LUT| Bits| Const Bits|
+    +----------------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                         |  1|   0|    1|          0|
+    |ap_done_reg                       |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1           |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2           |  1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg  |  1|   0|    1|          0|
+    |i_fu_82                           |  7|   0|    7|          0|
+    |indvar_flatten_fu_86              |  9|   0|    9|          0|
+    |j_fu_78                           |  3|   0|    3|          0|
+    |select_ln669_1_reg_355            |  7|   0|    7|          0|
+    |select_ln669_reg_351              |  3|   0|    3|          0|
+    +----------------------------------+---+----+-----+-----------+
+    |Total                             | 34|   0|   34|          0|
+    +----------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++----------------------+-----+-----+------------+--------------------------------------------------------------------------+--------------+
+|       RTL Ports      | Dir | Bits|  Protocol  |                               Source Object                              |    C Type    |
++----------------------+-----+-----+------------+--------------------------------------------------------------------------+--------------+
+|ap_clk                |   in|    1|  ap_ctrl_hs|  hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap|  return value|
+|ap_rst                |   in|    1|  ap_ctrl_hs|  hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap|  return value|
+|ap_start              |   in|    1|  ap_ctrl_hs|  hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap|  return value|
+|ap_done               |  out|    1|  ap_ctrl_hs|  hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap|  return value|
+|ap_idle               |  out|    1|  ap_ctrl_hs|  hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap|  return value|
+|ap_ready              |  out|    1|  ap_ctrl_hs|  hscale_core_polyphase_Pipeline_loop_init_coeff_phase_loop_init_coeff_tap|  return value|
+|FiltCoeff_address0    |  out|    6|   ap_memory|                                                                 FiltCoeff|         array|
+|FiltCoeff_ce0         |  out|    1|   ap_memory|                                                                 FiltCoeff|         array|
+|FiltCoeff_we0         |  out|    1|   ap_memory|                                                                 FiltCoeff|         array|
+|FiltCoeff_d0          |  out|   16|   ap_memory|                                                                 FiltCoeff|         array|
+|FiltCoeff_1_address0  |  out|    6|   ap_memory|                                                               FiltCoeff_1|         array|
+|FiltCoeff_1_ce0       |  out|    1|   ap_memory|                                                               FiltCoeff_1|         array|
+|FiltCoeff_1_we0       |  out|    1|   ap_memory|                                                               FiltCoeff_1|         array|
+|FiltCoeff_1_d0        |  out|   16|   ap_memory|                                                               FiltCoeff_1|         array|
+|FiltCoeff_2_address0  |  out|    6|   ap_memory|                                                               FiltCoeff_2|         array|
+|FiltCoeff_2_ce0       |  out|    1|   ap_memory|                                                               FiltCoeff_2|         array|
+|FiltCoeff_2_we0       |  out|    1|   ap_memory|                                                               FiltCoeff_2|         array|
+|FiltCoeff_2_d0        |  out|   16|   ap_memory|                                                               FiltCoeff_2|         array|
+|FiltCoeff_3_address0  |  out|    6|   ap_memory|                                                               FiltCoeff_3|         array|
+|FiltCoeff_3_ce0       |  out|    1|   ap_memory|                                                               FiltCoeff_3|         array|
+|FiltCoeff_3_we0       |  out|    1|   ap_memory|                                                               FiltCoeff_3|         array|
+|FiltCoeff_3_d0        |  out|   16|   ap_memory|                                                               FiltCoeff_3|         array|
+|FiltCoeff_4_address0  |  out|    6|   ap_memory|                                                               FiltCoeff_4|         array|
+|FiltCoeff_4_ce0       |  out|    1|   ap_memory|                                                               FiltCoeff_4|         array|
+|FiltCoeff_4_we0       |  out|    1|   ap_memory|                                                               FiltCoeff_4|         array|
+|FiltCoeff_4_d0        |  out|   16|   ap_memory|                                                               FiltCoeff_4|         array|
+|FiltCoeff_5_address0  |  out|    6|   ap_memory|                                                               FiltCoeff_5|         array|
+|FiltCoeff_5_ce0       |  out|    1|   ap_memory|                                                               FiltCoeff_5|         array|
+|FiltCoeff_5_we0       |  out|    1|   ap_memory|                                                               FiltCoeff_5|         array|
+|FiltCoeff_5_d0        |  out|   16|   ap_memory|                                                               FiltCoeff_5|         array|
+|hfltCoeff_address0    |  out|    9|   ap_memory|                                                                 hfltCoeff|         array|
+|hfltCoeff_ce0         |  out|    1|   ap_memory|                                                                 hfltCoeff|         array|
+|hfltCoeff_q0          |   in|   16|   ap_memory|                                                                 hfltCoeff|         array|
++----------------------+-----+-----+------------+--------------------------------------------------------------------------+--------------+
+

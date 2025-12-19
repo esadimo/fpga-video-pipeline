@@ -1,0 +1,178 @@
+
+
+================================================================
+== Vitis HLS Report for 'v_mix_420_to_422_false_1'
+================================================================
+* Date:           Thu Dec 11 15:40:46 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  7.268 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+--------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval   | Pipeline|
+    |   min   |   max   |    min    |    max    | min |   max  |   Type  |
+    +---------+---------+-----------+-----------+-----+--------+---------+
+    |        1|   924481|  13.468 ns|  12.451 ms|    1|  924481|       no|
+    +---------+---------+-----------+-----------+-----+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        +-------------------------------------------------------------+---------------------------------------------------+---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+        |                                                             |                                                   |  Latency (cycles) |  Latency (absolute)  |  Interval  |                    Pipeline                   |
+        |                           Instance                          |                       Module                      |   min   |   max   |    min   |    max    | min |  max |                      Type                     |
+        +-------------------------------------------------------------+---------------------------------------------------+---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+        |grp_v_mix_420_to_422_false_1_Pipeline_VITIS_LOOP_76_2_fu_96  |v_mix_420_to_422_false_1_Pipeline_VITIS_LOOP_76_2  |       66|     1282|  0.889 us|  17.266 us|   65|  1281|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +-------------------------------------------------------------+---------------------------------------------------+---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+
+        * Loop: 
+        +-------------------+---------+---------+-----------+-----------+-----------+----------+----------+
+        |                   |  Latency (cycles) | Iteration |  Initiation Interval  |   Trip   |          |
+        |     Loop Name     |   min   |   max   |  Latency  |  achieved |   target  |   Count  | Pipelined|
+        +-------------------+---------+---------+-----------+-----------+-----------+----------+----------+
+        |- VITIS_LOOP_74_1  |     4352|   924480|  68 ~ 1284|          -|          -|  64 ~ 720|        no|
+        +-------------------+---------+---------+-----------+-----------+-----------+----------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     28|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|      14|     84|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     83|    -|
+|Register         |        -|    -|      17|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|      31|    195|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------------------------------------------------+---------------------------------------------------+---------+----+----+----+-----+
+    |                           Instance                          |                       Module                      | BRAM_18K| DSP| FF | LUT| URAM|
+    +-------------------------------------------------------------+---------------------------------------------------+---------+----+----+----+-----+
+    |grp_v_mix_420_to_422_false_1_Pipeline_VITIS_LOOP_76_2_fu_96  |v_mix_420_to_422_false_1_Pipeline_VITIS_LOOP_76_2  |        0|   0|  14|  84|    0|
+    +-------------------------------------------------------------+---------------------------------------------------+---------+----+----+----+-----+
+    |Total                                                        |                                                   |        0|   0|  14|  84|    0|
+    +-------------------------------------------------------------+---------------------------------------------------+---------+----+----+----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------+----------+----+---+----+------------+------------+
+    |    Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------+----------+----+---+----+------------+------------+
+    |y_19_fu_118_p2       |         +|   0|  0|  13|          10|           1|
+    |icmp_ln74_fu_113_p2  |      icmp|   0|  0|  13|          10|          10|
+    |ap_block_state1      |        or|   0|  0|   2|           1|           1|
+    +---------------------+----------+----+---+----+------------+------------+
+    |Total                |          |   0|  0|  28|          21|          12|
+    +---------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------------------+----+-----------+-----+-----------+
+    |                 Name                 | LUT| Input Size| Bits| Total Bits|
+    +--------------------------------------+----+-----------+-----+-----------+
+    |HwReg_layerEnableFlag_0_val_c5_blk_n  |   9|          2|    1|          2|
+    |ap_NS_fsm                             |  20|          4|    1|          4|
+    |ap_done                               |   9|          2|    1|          2|
+    |layerEnableFlag_blk_n                 |   9|          2|    1|          2|
+    |real_start                            |   9|          2|    1|          2|
+    |srcLayer0Yuv422_write                 |   9|          2|    1|          2|
+    |srcLayer0_read                        |   9|          2|    1|          2|
+    |y_07_fu_66                            |   9|          2|   10|         20|
+    +--------------------------------------+----+-----------+-----+-----------+
+    |Total                                 |  83|         18|   17|         36|
+    +--------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +--------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                   Name                                   | FF | LUT| Bits| Const Bits|
+    +--------------------------------------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                                                 |   3|   0|    3|          0|
+    |ap_done_reg                                                               |   1|   0|    1|          0|
+    |grp_v_mix_420_to_422_false_1_Pipeline_VITIS_LOOP_76_2_fu_96_ap_start_reg  |   1|   0|    1|          0|
+    |layerEnableFlag_3_reg_139                                                 |   1|   0|    1|          0|
+    |start_once_reg                                                            |   1|   0|    1|          0|
+    |y_07_fu_66                                                                |  10|   0|   10|          0|
+    +--------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                     |  17|   0|   17|          0|
+    +--------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------------------------------+-----+-----+------------+--------------------------------+--------------+
+|                   RTL Ports                   | Dir | Bits|  Protocol  |          Source Object         |    C Type    |
++-----------------------------------------------+-----+-----+------------+--------------------------------+--------------+
+|ap_clk                                         |   in|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|ap_rst                                         |   in|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|ap_start                                       |   in|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|start_full_n                                   |   in|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|ap_done                                        |  out|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|ap_continue                                    |   in|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|ap_idle                                        |  out|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|ap_ready                                       |  out|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|start_out                                      |  out|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|start_write                                    |  out|    1|  ap_ctrl_hs|       v_mix_420_to_422<false>.1|  return value|
+|srcLayer0_dout                                 |   in|   24|     ap_fifo|                       srcLayer0|       pointer|
+|srcLayer0_num_data_valid                       |   in|    3|     ap_fifo|                       srcLayer0|       pointer|
+|srcLayer0_fifo_cap                             |   in|    3|     ap_fifo|                       srcLayer0|       pointer|
+|srcLayer0_empty_n                              |   in|    1|     ap_fifo|                       srcLayer0|       pointer|
+|srcLayer0_read                                 |  out|    1|     ap_fifo|                       srcLayer0|       pointer|
+|height                                         |   in|   10|   ap_stable|                          height|        scalar|
+|width                                          |   in|   11|   ap_stable|                           width|        scalar|
+|layerEnableFlag_dout                           |   in|    1|     ap_fifo|                 layerEnableFlag|       pointer|
+|layerEnableFlag_num_data_valid                 |   in|    3|     ap_fifo|                 layerEnableFlag|       pointer|
+|layerEnableFlag_fifo_cap                       |   in|    3|     ap_fifo|                 layerEnableFlag|       pointer|
+|layerEnableFlag_empty_n                        |   in|    1|     ap_fifo|                 layerEnableFlag|       pointer|
+|layerEnableFlag_read                           |  out|    1|     ap_fifo|                 layerEnableFlag|       pointer|
+|srcLayer0Yuv422_din                            |  out|   24|     ap_fifo|                 srcLayer0Yuv422|       pointer|
+|srcLayer0Yuv422_num_data_valid                 |   in|    3|     ap_fifo|                 srcLayer0Yuv422|       pointer|
+|srcLayer0Yuv422_fifo_cap                       |   in|    3|     ap_fifo|                 srcLayer0Yuv422|       pointer|
+|srcLayer0Yuv422_full_n                         |   in|    1|     ap_fifo|                 srcLayer0Yuv422|       pointer|
+|srcLayer0Yuv422_write                          |  out|    1|     ap_fifo|                 srcLayer0Yuv422|       pointer|
+|HwReg_layerEnableFlag_0_val_c5_din             |  out|    1|     ap_fifo|  HwReg_layerEnableFlag_0_val_c5|       pointer|
+|HwReg_layerEnableFlag_0_val_c5_num_data_valid  |   in|    3|     ap_fifo|  HwReg_layerEnableFlag_0_val_c5|       pointer|
+|HwReg_layerEnableFlag_0_val_c5_fifo_cap        |   in|    3|     ap_fifo|  HwReg_layerEnableFlag_0_val_c5|       pointer|
+|HwReg_layerEnableFlag_0_val_c5_full_n          |   in|    1|     ap_fifo|  HwReg_layerEnableFlag_0_val_c5|       pointer|
+|HwReg_layerEnableFlag_0_val_c5_write           |  out|    1|     ap_fifo|  HwReg_layerEnableFlag_0_val_c5|       pointer|
++-----------------------------------------------+-----+-----+------------+--------------------------------+--------------+
+

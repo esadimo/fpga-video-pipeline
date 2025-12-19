@@ -1,0 +1,252 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'hscale_polyphase'" level="0">
+<item name = "Date">Thu Dec 11 22:01:33 2025
+</item>
+<item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
+<item name = "Project">prj</item>
+<item name = "Solution">sol (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">13.47 ns, 5.218 ns, 3.64 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">9, 9, 0.121 us, 0.121 us, 1, 1, yes</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, 18, -, -, -</column>
+<column name="Expression">-, -, 0, 97, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, -, 0, 502, -</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, -, -, -</column>
+<column name="Register">-, -, 1016, 416, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 8, ~0, 1, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="sparsemux_11_3_8_1_1_U102">sparsemux_11_3_8_1_1, 0, 0, 0, 25, 0</column>
+<column name="sparsemux_11_3_8_1_1_U108">sparsemux_11_3_8_1_1, 0, 0, 0, 25, 0</column>
+<column name="sparsemux_11_3_8_1_1_U114">sparsemux_11_3_8_1_1, 0, 0, 0, 25, 0</column>
+<column name="sparsemux_13_3_8_1_1_U101">sparsemux_13_3_8_1_1, 0, 0, 0, 31, 0</column>
+<column name="sparsemux_13_3_8_1_1_U107">sparsemux_13_3_8_1_1, 0, 0, 0, 31, 0</column>
+<column name="sparsemux_13_3_8_1_1_U113">sparsemux_13_3_8_1_1, 0, 0, 0, 31, 0</column>
+<column name="sparsemux_15_3_8_1_1_U100">sparsemux_15_3_8_1_1, 0, 0, 0, 37, 0</column>
+<column name="sparsemux_15_3_8_1_1_U106">sparsemux_15_3_8_1_1, 0, 0, 0, 37, 0</column>
+<column name="sparsemux_15_3_8_1_1_U112">sparsemux_15_3_8_1_1, 0, 0, 0, 37, 0</column>
+<column name="sparsemux_17_3_8_1_1_U99">sparsemux_17_3_8_1_1, 0, 0, 0, 42, 0</column>
+<column name="sparsemux_17_3_8_1_1_U105">sparsemux_17_3_8_1_1, 0, 0, 0, 42, 0</column>
+<column name="sparsemux_17_3_8_1_1_U111">sparsemux_17_3_8_1_1, 0, 0, 0, 42, 0</column>
+<column name="sparsemux_7_2_8_1_1_x_U116">sparsemux_7_2_8_1_1_x, 0, 0, 0, 9, 0</column>
+<column name="sparsemux_7_3_8_1_1_U104">sparsemux_7_3_8_1_1, 0, 0, 0, 14, 0</column>
+<column name="sparsemux_7_3_8_1_1_U110">sparsemux_7_3_8_1_1, 0, 0, 0, 14, 0</column>
+<column name="sparsemux_9_2_8_1_1_U115">sparsemux_9_2_8_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_3_8_1_1_U103">sparsemux_9_3_8_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_3_8_1_1_U109">sparsemux_9_3_8_1_1, 0, 0, 0, 20, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+<column name="mac_muladd_16s_8ns_12ns_24_4_1_U117">mac_muladd_16s_8ns_12ns_24_4_1, i0 * i1 + i2</column>
+<column name="mac_muladd_16s_8ns_12ns_24_4_1_U118">mac_muladd_16s_8ns_12ns_24_4_1, i0 * i1 + i2</column>
+<column name="mac_muladd_16s_8ns_12ns_24_4_1_U119">mac_muladd_16s_8ns_12ns_24_4_1, i0 * i1 + i2</column>
+<column name="mac_muladd_16s_8ns_24s_25_4_1_U120">mac_muladd_16s_8ns_24s_25_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_24s_25_4_1_U121">mac_muladd_16s_8ns_24s_25_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_24s_25_4_1_U122">mac_muladd_16s_8ns_24s_25_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_25s_26_4_1_U123">mac_muladd_16s_8ns_25s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_25s_26_4_1_U124">mac_muladd_16s_8ns_25s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_25s_26_4_1_U125">mac_muladd_16s_8ns_25s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_26s_26_4_1_U126">mac_muladd_16s_8ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_26s_26_4_1_U127">mac_muladd_16s_8ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_26s_26_4_1_U128">mac_muladd_16s_8ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_26s_27_4_1_U129">mac_muladd_16s_8ns_26s_27_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_26s_27_4_1_U130">mac_muladd_16s_8ns_26s_27_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_26s_27_4_1_U131">mac_muladd_16s_8ns_26s_27_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_27s_27_4_1_U132">mac_muladd_16s_8ns_27s_27_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_27s_27_4_1_U133">mac_muladd_16s_8ns_27s_27_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_16s_8ns_27s_27_4_1_U134">mac_muladd_16s_8ns_27s_27_4_1, i0 + i1 * i2</column>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="idx_fu_386_p2">+, 0, 0, 11, 3, 1</column>
+<column name="icmp_ln1013_1_fu_1121_p2">icmp, 0, 0, 14, 7, 1</column>
+<column name="icmp_ln1013_2_fu_1180_p2">icmp, 0, 0, 14, 7, 1</column>
+<column name="icmp_ln1013_fu_1062_p2">icmp, 0, 0, 14, 7, 1</column>
+<column name="or_ln1015_1_fu_1150_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln1015_2_fu_1209_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln1015_fu_1091_p2">or, 0, 0, 2, 1, 1</column>
+<column name="select_ln1015_1_fu_1156_p3">select, 0, 0, 8, 1, 8</column>
+<column name="select_ln1015_2_fu_1215_p3">select, 0, 0, 8, 1, 8</column>
+<column name="select_ln1015_3_fu_1083_p3">select, 0, 0, 2, 1, 2</column>
+<column name="select_ln1015_4_fu_1142_p3">select, 0, 0, 2, 1, 2</column>
+<column name="select_ln1015_5_fu_1201_p3">select, 0, 0, 2, 1, 2</column>
+<column name="select_ln1015_fu_1097_p3">select, 0, 0, 8, 1, 8</column>
+<column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln1015_1_fu_1136_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln1015_2_fu_1195_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln1015_fu_1077_p2">xor, 0, 0, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="ap_CS_fsm">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter2">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter3">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter4">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter5">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter6">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter7">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter8">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter9">1, 0, 1, 0</column>
+<column name="idxprom8_reg_1403">6, 0, 64, 58</column>
+<column name="tmp_10_reg_1472">8, 0, 8, 0</column>
+<column name="tmp_11_reg_1477">8, 0, 8, 0</column>
+<column name="tmp_12_reg_1482">8, 0, 8, 0</column>
+<column name="tmp_12_reg_1482_pp0_iter1_reg">8, 0, 8, 0</column>
+<column name="tmp_13_reg_1487">8, 0, 8, 0</column>
+<column name="tmp_14_reg_1492">8, 0, 8, 0</column>
+<column name="tmp_15_reg_1497">8, 0, 8, 0</column>
+<column name="tmp_16_reg_1502">8, 0, 8, 0</column>
+<column name="tmp_1_reg_1432">8, 0, 8, 0</column>
+<column name="tmp_2_reg_1437">8, 0, 8, 0</column>
+<column name="tmp_3_reg_1442">8, 0, 8, 0</column>
+<column name="tmp_4_reg_1447">8, 0, 8, 0</column>
+<column name="tmp_5_reg_1452">8, 0, 8, 0</column>
+<column name="tmp_5_reg_1452_pp0_iter1_reg">8, 0, 8, 0</column>
+<column name="tmp_6_reg_1457">8, 0, 8, 0</column>
+<column name="tmp_7_reg_1462">8, 0, 8, 0</column>
+<column name="tmp_8_reg_1467">8, 0, 8, 0</column>
+<column name="tmp_9_reg_1427">8, 0, 8, 0</column>
+<column name="tmp_reg_1417">8, 0, 8, 0</column>
+<column name="tmp_s_reg_1422">8, 0, 8, 0</column>
+<column name="tmp_s_reg_1422_pp0_iter1_reg">8, 0, 8, 0</column>
+<column name="idxprom8_reg_1403">64, 32, 64, 58</column>
+<column name="tmp_10_reg_1472">64, 32, 8, 0</column>
+<column name="tmp_13_reg_1487">64, 32, 8, 0</column>
+<column name="tmp_14_reg_1492">64, 32, 8, 0</column>
+<column name="tmp_15_reg_1497">64, 32, 8, 0</column>
+<column name="tmp_16_reg_1502">64, 32, 8, 0</column>
+<column name="tmp_1_reg_1432">64, 32, 8, 0</column>
+<column name="tmp_2_reg_1437">64, 32, 8, 0</column>
+<column name="tmp_3_reg_1442">64, 32, 8, 0</column>
+<column name="tmp_6_reg_1457">64, 32, 8, 0</column>
+<column name="tmp_7_reg_1462">64, 32, 8, 0</column>
+<column name="tmp_8_reg_1467">64, 32, 8, 0</column>
+<column name="tmp_9_reg_1427">64, 32, 8, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="ap_ce">in, 1, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="ap_return_0">out, 8, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="ap_return_1">out, 8, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="ap_return_2">out, 8, ap_ctrl_hs, hscale_polyphase, return value</column>
+<column name="FiltCoeff_0_address0">out, 6, ap_memory, FiltCoeff_0, array</column>
+<column name="FiltCoeff_0_ce0">out, 1, ap_memory, FiltCoeff_0, array</column>
+<column name="FiltCoeff_0_q0">in, 16, ap_memory, FiltCoeff_0, array</column>
+<column name="FiltCoeff_1_address0">out, 6, ap_memory, FiltCoeff_1, array</column>
+<column name="FiltCoeff_1_ce0">out, 1, ap_memory, FiltCoeff_1, array</column>
+<column name="FiltCoeff_1_q0">in, 16, ap_memory, FiltCoeff_1, array</column>
+<column name="FiltCoeff_2_address0">out, 6, ap_memory, FiltCoeff_2, array</column>
+<column name="FiltCoeff_2_ce0">out, 1, ap_memory, FiltCoeff_2, array</column>
+<column name="FiltCoeff_2_q0">in, 16, ap_memory, FiltCoeff_2, array</column>
+<column name="FiltCoeff_3_address0">out, 6, ap_memory, FiltCoeff_3, array</column>
+<column name="FiltCoeff_3_ce0">out, 1, ap_memory, FiltCoeff_3, array</column>
+<column name="FiltCoeff_3_q0">in, 16, ap_memory, FiltCoeff_3, array</column>
+<column name="FiltCoeff_4_address0">out, 6, ap_memory, FiltCoeff_4, array</column>
+<column name="FiltCoeff_4_ce0">out, 1, ap_memory, FiltCoeff_4, array</column>
+<column name="FiltCoeff_4_q0">in, 16, ap_memory, FiltCoeff_4, array</column>
+<column name="FiltCoeff_5_address0">out, 6, ap_memory, FiltCoeff_5, array</column>
+<column name="FiltCoeff_5_ce0">out, 1, ap_memory, FiltCoeff_5, array</column>
+<column name="FiltCoeff_5_q0">in, 16, ap_memory, FiltCoeff_5, array</column>
+<column name="PixArray_0_0_val">in, 8, ap_none, PixArray_0_0_val, scalar</column>
+<column name="PixArray_0_1_val">in, 8, ap_none, PixArray_0_1_val, scalar</column>
+<column name="PixArray_0_2_val">in, 8, ap_none, PixArray_0_2_val, scalar</column>
+<column name="PixArray_1_0_val">in, 8, ap_none, PixArray_1_0_val, scalar</column>
+<column name="PixArray_1_1_val">in, 8, ap_none, PixArray_1_1_val, scalar</column>
+<column name="PixArray_1_2_val">in, 8, ap_none, PixArray_1_2_val, scalar</column>
+<column name="PixArray_2_0_val">in, 8, ap_none, PixArray_2_0_val, scalar</column>
+<column name="PixArray_2_1_val">in, 8, ap_none, PixArray_2_1_val, scalar</column>
+<column name="PixArray_2_2_val">in, 8, ap_none, PixArray_2_2_val, scalar</column>
+<column name="PixArray_3_0_val">in, 8, ap_none, PixArray_3_0_val, scalar</column>
+<column name="PixArray_3_1_val">in, 8, ap_none, PixArray_3_1_val, scalar</column>
+<column name="PixArray_3_2_val">in, 8, ap_none, PixArray_3_2_val, scalar</column>
+<column name="PixArray_4_0_val">in, 8, ap_none, PixArray_4_0_val, scalar</column>
+<column name="PixArray_4_1_val">in, 8, ap_none, PixArray_4_1_val, scalar</column>
+<column name="PixArray_4_2_val">in, 8, ap_none, PixArray_4_2_val, scalar</column>
+<column name="PixArray_5_0_val">in, 8, ap_none, PixArray_5_0_val, scalar</column>
+<column name="PixArray_5_1_val">in, 8, ap_none, PixArray_5_1_val, scalar</column>
+<column name="PixArray_5_2_val">in, 8, ap_none, PixArray_5_2_val, scalar</column>
+<column name="PixArray_6_0_val">in, 8, ap_none, PixArray_6_0_val, scalar</column>
+<column name="PixArray_6_1_val">in, 8, ap_none, PixArray_6_1_val, scalar</column>
+<column name="PixArray_6_2_val">in, 8, ap_none, PixArray_6_2_val, scalar</column>
+<column name="PixArray_7_0_val">in, 8, ap_none, PixArray_7_0_val, scalar</column>
+<column name="PixArray_7_1_val">in, 8, ap_none, PixArray_7_1_val, scalar</column>
+<column name="PixArray_7_2_val">in, 8, ap_none, PixArray_7_2_val, scalar</column>
+<column name="PhasesH_0_0_val">in, 6, ap_none, PhasesH_0_0_val, scalar</column>
+<column name="ArrayIdx_val">in, 2, ap_none, ArrayIdx_val, scalar</column>
+</table>
+</item>
+</section>
+</profile>

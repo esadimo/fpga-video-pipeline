@@ -1,0 +1,222 @@
+
+
+================================================================
+== Vitis HLS Report for 'v_csc_core'
+================================================================
+* Date:           Thu Dec 11 22:00:41 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  13.47 ns|  8.700 ns|     3.64 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+---------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |    Interval   | Pipeline|
+    |   min   |   max   |    min    |    max    | min |   max   |   Type  |
+    +---------+---------+-----------+-----------+-----+---------+---------+
+    |        1|  2102266|  13.468 ns|  28.313 ms|    1|  2102266|       no|
+    +---------+---------+-----------+-----------+-----+---------+---------+
+
+    + Detail: 
+        * Instance: 
+        +-------------------------------------------------+--------------------------------------+---------+---------+-----------+-----------+-----+------+-----------------------------------------------+
+        |                                                 |                                      |  Latency (cycles) |   Latency (absolute)  |  Interval  |                    Pipeline                   |
+        |                     Instance                    |                Module                |   min   |   max   |    min    |    max    | min |  max |                      Type                     |
+        +-------------------------------------------------+--------------------------------------+---------+---------+-----------+-----------+-----+------+-----------------------------------------------+
+        |grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354  |v_csc_core_Pipeline_VITIS_LOOP_136_2  |        2|     2053|  26.936 ns|  27.650 us|    1|  2048|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +-------------------------------------------------+--------------------------------------+---------+---------+-----------+-----------+-----+------+-----------------------------------------------+
+
+        * Loop: 
+        +--------------------+---------+---------+----------+-----------+-----------+----------+----------+
+        |                    |  Latency (cycles) | Iteration|  Initiation Interval  |   Trip   |          |
+        |      Loop Name     |   min   |   max   |  Latency |  achieved |   target  |   Count  | Pipelined|
+        +--------------------+---------+---------+----------+-----------+-----------+----------+----------+
+        |- VITIS_LOOP_134_1  |        0|  2102265|  4 ~ 2055|          -|          -|  0 ~ 1023|        no|
+        +--------------------+---------+---------+----------+-----------+-----------+----------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     96|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    9|     279|    965|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     92|    -|
+|Register         |        -|    -|      41|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    9|     320|   1153|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    4|      ~0|      2|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------------------------------------+--------------------------------------+---------+----+-----+-----+-----+
+    |                     Instance                    |                Module                | BRAM_18K| DSP|  FF | LUT | URAM|
+    +-------------------------------------------------+--------------------------------------+---------+----+-----+-----+-----+
+    |grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354  |v_csc_core_Pipeline_VITIS_LOOP_136_2  |        0|   9|  279|  965|    0|
+    +-------------------------------------------------+--------------------------------------+---------+----+-----+-----+-----+
+    |Total                                            |                                      |        0|   9|  279|  965|    0|
+    +-------------------------------------------------+--------------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-----------------------+----------+----+---+----+------------+------------+
+    |     Variable Name     | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------------+----------+----+---+----+------------+------------+
+    |add_ln134_1_fu_409_p2  |         +|   0|  0|  12|          11|           1|
+    |add_ln134_fu_399_p2    |         +|   0|  0|  12|          12|           1|
+    |y_6_fu_444_p2          |         +|   0|  0|  12|          11|           1|
+    |cmp17_not_fu_432_p2    |      icmp|   0|  0|  23|          16|          16|
+    |cmp20_not_fu_438_p2    |      icmp|   0|  0|  23|          16|          16|
+    |icmp_ln134_fu_423_p2   |      icmp|   0|  0|  12|          11|          11|
+    |ap_block_state1        |        or|   0|  0|   2|           1|           1|
+    +-----------------------+----------+----+---+----+------------+------------+
+    |Total                  |          |   0|  0|  96|          78|          47|
+    +-----------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +---------------------------+----+-----------+-----+-----------+
+    |            Name           | LUT| Input Size| Bits| Total Bits|
+    +---------------------------+----+-----------+-----+-----------+
+    |HwReg_height_c7_blk_n      |   9|          2|    1|          2|
+    |HwReg_width_c3_blk_n       |   9|          2|    1|          2|
+    |ap_NS_fsm                  |  20|          4|    1|          4|
+    |ap_done                    |   9|          2|    1|          2|
+    |height_blk_n               |   9|          2|    1|          2|
+    |stream_csc_write           |   9|          2|    1|          2|
+    |stream_in_hresampled_read  |   9|          2|    1|          2|
+    |width_blk_n                |   9|          2|    1|          2|
+    |y_fu_130                   |   9|          2|   11|         22|
+    +---------------------------+----+-----------+-----+-----------+
+    |Total                      |  92|         20|   19|         40|
+    +---------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +--------------------------------------------------------------+----+----+-----+-----------+
+    |                             Name                             | FF | LUT| Bits| Const Bits|
+    +--------------------------------------------------------------+----+----+-----+-----------+
+    |add_ln134_1_reg_627                                           |  11|   0|   11|          0|
+    |add_ln134_reg_622                                             |  12|   0|   12|          0|
+    |ap_CS_fsm                                                     |   3|   0|    3|          0|
+    |ap_done_reg                                                   |   1|   0|    1|          0|
+    |cmp17_not_reg_635                                             |   1|   0|    1|          0|
+    |cmp20_not_reg_640                                             |   1|   0|    1|          0|
+    |grp_v_csc_core_Pipeline_VITIS_LOOP_136_2_fu_354_ap_start_reg  |   1|   0|    1|          0|
+    |y_fu_130                                                      |  11|   0|   11|          0|
+    +--------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                         |  41|   0|   41|          0|
+    +--------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------------------------------+-----+-----+------------+----------------------+--------------+
+|              RTL Ports              | Dir | Bits|  Protocol  |     Source Object    |    C Type    |
++-------------------------------------+-----+-----+------------+----------------------+--------------+
+|ap_clk                               |   in|    1|  ap_ctrl_hs|            v_csc_core|  return value|
+|ap_rst                               |   in|    1|  ap_ctrl_hs|            v_csc_core|  return value|
+|ap_start                             |   in|    1|  ap_ctrl_hs|            v_csc_core|  return value|
+|ap_done                              |  out|    1|  ap_ctrl_hs|            v_csc_core|  return value|
+|ap_continue                          |   in|    1|  ap_ctrl_hs|            v_csc_core|  return value|
+|ap_idle                              |  out|    1|  ap_ctrl_hs|            v_csc_core|  return value|
+|ap_ready                             |  out|    1|  ap_ctrl_hs|            v_csc_core|  return value|
+|stream_in_hresampled_dout            |   in|   24|     ap_fifo|  stream_in_hresampled|       pointer|
+|stream_in_hresampled_num_data_valid  |   in|    5|     ap_fifo|  stream_in_hresampled|       pointer|
+|stream_in_hresampled_fifo_cap        |   in|    5|     ap_fifo|  stream_in_hresampled|       pointer|
+|stream_in_hresampled_empty_n         |   in|    1|     ap_fifo|  stream_in_hresampled|       pointer|
+|stream_in_hresampled_read            |  out|    1|     ap_fifo|  stream_in_hresampled|       pointer|
+|height_dout                          |   in|   10|     ap_fifo|                height|       pointer|
+|height_num_data_valid                |   in|    3|     ap_fifo|                height|       pointer|
+|height_fifo_cap                      |   in|    3|     ap_fifo|                height|       pointer|
+|height_empty_n                       |   in|    1|     ap_fifo|                height|       pointer|
+|height_read                          |  out|    1|     ap_fifo|                height|       pointer|
+|width_dout                           |   in|   11|     ap_fifo|                 width|       pointer|
+|width_num_data_valid                 |   in|    3|     ap_fifo|                 width|       pointer|
+|width_fifo_cap                       |   in|    3|     ap_fifo|                 width|       pointer|
+|width_empty_n                        |   in|    1|     ap_fifo|                 width|       pointer|
+|width_read                           |  out|    1|     ap_fifo|                 width|       pointer|
+|ColStart_read                        |   in|   16|     ap_none|         ColStart_read|        scalar|
+|ColEnd_read                          |   in|   16|     ap_none|           ColEnd_read|        scalar|
+|RowStart_read                        |   in|   16|     ap_none|         RowStart_read|        scalar|
+|RowEnd_read                          |   in|   16|     ap_none|           RowEnd_read|        scalar|
+|K11_read                             |   in|   16|     ap_none|              K11_read|        scalar|
+|K12_read                             |   in|   16|     ap_none|              K12_read|        scalar|
+|K13_read                             |   in|   16|     ap_none|              K13_read|        scalar|
+|K21_read                             |   in|   16|     ap_none|              K21_read|        scalar|
+|K22_read                             |   in|   16|     ap_none|              K22_read|        scalar|
+|K23_read                             |   in|   16|     ap_none|              K23_read|        scalar|
+|K31_read                             |   in|   16|     ap_none|              K31_read|        scalar|
+|K32_read                             |   in|   16|     ap_none|              K32_read|        scalar|
+|K33_read                             |   in|   16|     ap_none|              K33_read|        scalar|
+|ROffset_read                         |   in|   10|     ap_none|          ROffset_read|        scalar|
+|GOffset_read                         |   in|   10|     ap_none|          GOffset_read|        scalar|
+|BOffset_read                         |   in|   10|     ap_none|          BOffset_read|        scalar|
+|ClampMin_read                        |   in|    8|     ap_none|         ClampMin_read|        scalar|
+|ClipMax_read                         |   in|    8|     ap_none|          ClipMax_read|        scalar|
+|K11_2_read                           |   in|   16|     ap_none|            K11_2_read|        scalar|
+|K12_2_read                           |   in|   16|     ap_none|            K12_2_read|        scalar|
+|K13_2_read                           |   in|   16|     ap_none|            K13_2_read|        scalar|
+|K21_2_read                           |   in|   16|     ap_none|            K21_2_read|        scalar|
+|K22_2_read                           |   in|   16|     ap_none|            K22_2_read|        scalar|
+|K23_2_read                           |   in|   16|     ap_none|            K23_2_read|        scalar|
+|K31_2_read                           |   in|   16|     ap_none|            K31_2_read|        scalar|
+|K32_2_read                           |   in|   16|     ap_none|            K32_2_read|        scalar|
+|K33_2_read                           |   in|   16|     ap_none|            K33_2_read|        scalar|
+|ROffset_2_read                       |   in|   10|     ap_none|        ROffset_2_read|        scalar|
+|GOffset_2_read                       |   in|   10|     ap_none|        GOffset_2_read|        scalar|
+|BOffset_2_read                       |   in|   10|     ap_none|        BOffset_2_read|        scalar|
+|ClampMin_2_read                      |   in|    8|     ap_none|       ClampMin_2_read|        scalar|
+|ClipMax_2_read                       |   in|    8|     ap_none|        ClipMax_2_read|        scalar|
+|stream_csc_din                       |  out|   24|     ap_fifo|            stream_csc|       pointer|
+|stream_csc_num_data_valid            |   in|    5|     ap_fifo|            stream_csc|       pointer|
+|stream_csc_fifo_cap                  |   in|    5|     ap_fifo|            stream_csc|       pointer|
+|stream_csc_full_n                    |   in|    1|     ap_fifo|            stream_csc|       pointer|
+|stream_csc_write                     |  out|    1|     ap_fifo|            stream_csc|       pointer|
+|HwReg_width_c3_din                   |  out|   11|     ap_fifo|        HwReg_width_c3|       pointer|
+|HwReg_width_c3_num_data_valid        |   in|    3|     ap_fifo|        HwReg_width_c3|       pointer|
+|HwReg_width_c3_fifo_cap              |   in|    3|     ap_fifo|        HwReg_width_c3|       pointer|
+|HwReg_width_c3_full_n                |   in|    1|     ap_fifo|        HwReg_width_c3|       pointer|
+|HwReg_width_c3_write                 |  out|    1|     ap_fifo|        HwReg_width_c3|       pointer|
+|HwReg_height_c7_din                  |  out|   10|     ap_fifo|       HwReg_height_c7|       pointer|
+|HwReg_height_c7_num_data_valid       |   in|    3|     ap_fifo|       HwReg_height_c7|       pointer|
+|HwReg_height_c7_fifo_cap             |   in|    3|     ap_fifo|       HwReg_height_c7|       pointer|
+|HwReg_height_c7_full_n               |   in|    1|     ap_fifo|       HwReg_height_c7|       pointer|
+|HwReg_height_c7_write                |  out|    1|     ap_fifo|       HwReg_height_c7|       pointer|
++-------------------------------------+-----+-----+------------+----------------------+--------------+
+
