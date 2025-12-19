@@ -85,7 +85,10 @@ nav:
  - Team D:
    - Description : project/description.md
 
- - Display Pipeline: project/DisplayPipeline.md
+ - Display Pipeline:
+   - Phase 1 - TPG 1080p: project/display_pipeline/phase1_tpg_1080p.md
+   - Phase 2 - Passthrough 1080p: project/display_pipeline/phase2_passthrough_1080p.md
+   - Phase 3 - Passthrough 720p: project/display_pipeline/phase3_passthrough_720p.md
  - EDID: project/EDID.md
  - Video Processing : project/VideoProcessing.md
  - Ethernet:
