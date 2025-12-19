@@ -75,12 +75,9 @@ copyright: |
 
 nav:
  - Project: # This can be a grouping header, in that case do not put a file name behind it 
-   - Introduction:
-     - Subtasks: project/introduction.md
-   - Overview:
-     - Subtasks: project/overview.md
-   - Kria SoM:
-     - More info : kria.md
+   - Introduction: project/introduction.md
+   - Overview: project/overview.md
+   - Kria SoM: kria.md
 
  - Team D:
    - Description : project/description.md
@@ -91,7 +88,6 @@ nav:
    - Phase 3 - Passthrough 720p: project/display_pipeline/phase3_passthrough_720p.md
  - EDID: project/EDID.md
  - Video Processing : project/VideoProcessing.md
- - Ethernet:
-   - Per milestones : project/Ethernet.md
+ - Ethernet: project/Ethernet.md
  - Camera Capture: project/Camera.md
  - Apendix: project/apendix.md
