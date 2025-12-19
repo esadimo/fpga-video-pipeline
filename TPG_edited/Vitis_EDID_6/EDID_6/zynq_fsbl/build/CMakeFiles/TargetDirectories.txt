@@ -1,3 +1,0 @@
-C:/EmbeddedSystems/git_project/TPG_edited/EDID_Vitis_6/EDID_6/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
-C:/EmbeddedSystems/git_project/TPG_edited/EDID_Vitis_6/EDID_6/zynq_fsbl/build/CMakeFiles/edit_cache.dir
-C:/EmbeddedSystems/git_project/TPG_edited/EDID_Vitis_6/EDID_6/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir
