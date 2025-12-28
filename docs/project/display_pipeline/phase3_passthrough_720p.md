@@ -1,10 +1,16 @@
-# Phase 3: Customization - HDMI Passthrough (720p 60Hz)
+# Phase 4: Full Passthrough of YUV422 to RGB Output(720p 60Hz)
 
 For our specific project requirements, we needed to downscale the operation to 720p (1280x720). While this sounds simple—just changing numbers—it introduced significant stability challenges that required deep investigation into clock domains.
 
 ## 3.1 Hardware Changes for 720p
 
-The most direct change involves the clocks. 1080p uses a ~148.5 MHz clock, but 720p standard requires **74.25 MHz**. We modified the **Clocking Wizard** to output 74.25 MHz instead of 148.5 MHz. We also updated the **Video Timing Controller (VTC)** generation settings to produce 720p timing signals.
+The most direct change involves the clocks. 1080p uses a ~148.5 MHz clock, but 720p standard requires **74.25 MHz**. We modified the **Clocking Wizard** to output 74.25 MHz instead of 148.5 MHz. We also updated the **Video Timing Controller (VTC)** generation settings to produce 720p timing signals. The VTC has these values already prepared in its advanced tab, all that needs to be done is to set them accordingly.
+
+![VTC Settings for 720p](../../img/VTC_settings.png)
+
+Additionally, we revert to the design implemented in our 1080p TPG design. VDMA will no longer have a Write channel, as this process of writing to the DDR memory will be replaced by the Processing System itself. Setting VDMA Read Channel to Master GenLock is an arbitrary choice, we will determine the GenLock structure in our C code instantiation of the VDMA Module.
+
+![VDMA Settings for 720p](../../img/VDMA_settings.png)
 
 ## 3.2 🚧 Obstacles & Solutions: The "Clock Domain" Crisis
 
