@@ -1,0 +1,15 @@
+{
+  "name": "video_pipeline",
+  "type": "HOST",
+  "platform": "E:\\Xilinx\\Projects\\RnD\\video_pipeline_sw\\kv260\\export\\kv260\\kv260.xpfm",
+  "domain": "standalone_psu_cortexa53_0",
+  "cpuInstance": "psu_cortexa53_0",
+  "cpuType": "cortex-a53",
+  "os": "standalone",
+  "configuration": {
+    "componentType": "HOST",
+    "hostToolchainConfigurations": []
+  },
+  "domainRealName": "standalone_psu_cortexa53_0",
+  "applicationFlow": "EMBEDDED"
+}

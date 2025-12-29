@@ -1,0 +1,1 @@
+set(DRIVER_LIST avbuf;axipmon;axivdma;clockps;common;coresightps_dcc;csi;csudma;ddrcpsu;dpdma;dppsu;emacps;gpiops;iicps;ipipsu;mipicsiss;qspipsu;resetps;rtcpsu;scugic;sdps;spips;sysmonpsu;ttcps;uartps;usbpsu;v_demosaic;v_gamma_lut;video_common;vtc;wdtps;zdma)

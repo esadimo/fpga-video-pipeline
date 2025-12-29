@@ -1,0 +1,971 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Fri Dec 12 02:06:43 2025
+# Process ID: 29304
+# Current directory: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1
+# Command line: vivado.exe -log video_design_v_gamma_lut_0_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source video_design_v_gamma_lut_0_1.tcl
+# Log file: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/video_design_v_gamma_lut_0_1.vds
+# Journal file: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1\vivado.jou
+# Running On        :adham_laptop
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26100
+# Processor Detail  :13th Gen Intel(R) Core(TM) i7-13620H
+# CPU Frequency     :2918 MHz
+# CPU Physical cores:10
+# CPU Logical cores :16
+# Host memory       :16890 MB
+# Swap memory       :30064 MB
+# Total Virtual     :46955 MB
+# Available Virtual :7637 MB
+#-----------------------------------------------------------
+source video_design_v_gamma_lut_0_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 518.242 ; gain = 197.887
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
+  **** SW Build 5069499 on May 21 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Fri Dec 12 02:07:01 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source E:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user 'adham' on host 'adham_laptop' (Windows NT_amd64 version 10.0) on Fri Dec 12 02:07:02 +0100 2025
+INFO: [HLS 200-10] In directory 'E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1'
+Sourcing Tcl script 'E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/runhls.tcl'
+INFO: [HLS 200-1510] Running: open_project -reset prj 
+INFO: [HLS 200-10] Creating and opening project 'E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj'.
+INFO: [HLS 200-1510] Running: set_top v_gamma_lut 
+INFO: [HLS 200-1510] Running: open_solution sol 
+INFO: [HLS 200-10] Creating and opening solution 'E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1510] Running: set_part xck26-sfvc784-2lv-c 
+INFO: [HLS 200-1611] Setting target device to 'xck26-sfvc784-2LV-c'
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/v_gamma_lut_config.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/v_gamma_lut_config.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/v_gamma_lut.cpp 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/v_gamma_lut.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/v_gamma_lut.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/v_gamma_lut.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls_video.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls_video.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls_opencv.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls_opencv.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_axi_io.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_axi_io.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_arithm.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_arithm.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_core.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_core.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_fast.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_fast.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_haar.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_haar.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_harris.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_harris.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_histogram.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_histogram.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_hough.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_hough.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_imgbase.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_imgbase.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_imgproc.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_imgproc.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_io.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_io.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_mem.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_mem.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_stereobm.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_stereobm.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_types.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_types.h' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags  -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls -I e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src  e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_undistort.h 
+INFO: [HLS 200-10] Adding design file 'e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_undistort.h' to the project
+INFO: [HLS 200-1510] Running: create_clock -period 4 -name ap_clk 
+INFO: [SYN 201-201] Setting up clock 'ap_clk' with a period of 4ns.
+INFO: [HLS 200-1510] Running: config_rtl -module_prefix video_design_v_gamma_lut_0_1_ 
+INFO: [HLS 200-1510] Running: config_export -vendor xilinx.com -library ip -version 1.1 
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.15 seconds; current allocated memory: 141.297 MB.
+INFO: [HLS 200-10] Analyzing design file '../../video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/v_gamma_lut.cpp' ... 
+WARNING: [HLS 214-114] Since the only kind of statements allowed in a canonical dataflow region are variable declarations and function calls, the compiler may not be able to correctly handle the region (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:138:9)
+Resolution: For help on HLS 214-114 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=214-114.html
+WARNING: [HLS 200-471] Dataflow form checks found 1 issue(s) in file ../../video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/v_gamma_lut.cpp
+Resolution: For help on HLS 200-471 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-471.html
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 8 seconds. CPU system time: 0 seconds. Elapsed time: 97.991 seconds; current allocated memory: 142.496 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 1,715 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 609 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 400 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 427 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 427 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 356 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 356 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 362 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 436 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 495 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 509 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 488 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 407 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 407 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 356 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 375 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/syn/report/csynth_design_size.rpt
+INFO: [HLS 214-131] Inlining function 'void hls::AXIGetBitFields<30, ap_uint<10> >(ap_uint<30>, int, int, ap_uint<10>&)' into 'void hls::AXIGetBitFields<30, ap_uint<10> >(hls::axis<ap_uint<30>, 1ul, 1ul, 1ul, (unsigned char)56, false>, int, int, ap_uint<10>&)' (e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_axi_io.h:85:2)
+INFO: [HLS 214-131] Inlining function 'hls::Scalar<3, ap_uint<10> >::Scalar()' into 'AXIvideo2MultiPixStream(hls::stream<hls::axis<ap_uint<30>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::Scalar<3, ap_uint<10> >, 0>&, unsigned short&, unsigned short&)' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:167:21)
+INFO: [HLS 214-131] Inlining function 'void hls::AXIGetBitFields<30, ap_uint<10> >(hls::axis<ap_uint<30>, 1ul, 1ul, 1ul, (unsigned char)56, false>, int, int, ap_uint<10>&)' into 'AXIvideo2MultiPixStream(hls::stream<hls::axis<ap_uint<30>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::Scalar<3, ap_uint<10> >, 0>&, unsigned short&, unsigned short&)' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:209:21)
+INFO: [HLS 214-131] Inlining function 'hls::Scalar<3, ap_uint<10> >::Scalar()' into 'Gamma(hls::stream<hls::Scalar<3, ap_uint<10> >, 0>&, hls::stream<hls::Scalar<3, ap_uint<10> >, 0>&, unsigned short&, unsigned short&, unsigned short*, unsigned short*, unsigned short*)' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:305:21)
+INFO: [HLS 214-131] Inlining function 'hls::Scalar<3, ap_uint<10> >::Scalar()' into 'Gamma(hls::stream<hls::Scalar<3, ap_uint<10> >, 0>&, hls::stream<hls::Scalar<3, ap_uint<10> >, 0>&, unsigned short&, unsigned short&, unsigned short*, unsigned short*, unsigned short*)' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:306:21)
+INFO: [HLS 214-131] Inlining function 'hls::Scalar<3, ap_uint<10> >::Scalar()' into 'MultiPixStream2AXIvideo(hls::stream<hls::Scalar<3, ap_uint<10> >, 0>&, hls::stream<hls::axis<ap_uint<30>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, unsigned short&, unsigned short&)' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:243:21)
+INFO: [HLS 214-377] Adding 'pix' into disaggregation list because there's array-partition pragma applied on the struct field (e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_core.h:197:9)
+INFO: [HLS 214-377] Adding 'dstpix' into disaggregation list because there's array-partition pragma applied on the struct field (e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_core.h:197:9)
+INFO: [HLS 214-377] Adding 'srcpix' into disaggregation list because there's array-partition pragma applied on the struct field (e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/src/hls/hls_video_core.h:197:9)
+INFO: [HLS 214-210] Disaggregating variable 'pix' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:167:21)
+Resolution: For help on HLS 214-210 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=214-210.html
+INFO: [HLS 214-210] Disaggregating variable 'dstpix' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:306:21)
+Resolution: For help on HLS 214-210 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=214-210.html
+INFO: [HLS 214-210] Disaggregating variable 'srcpix' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:305:21)
+Resolution: For help on HLS 214-210 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=214-210.html
+INFO: [HLS 214-210] Disaggregating variable 'pix' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:243:21)
+Resolution: For help on HLS 214-210 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=214-210.html
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_276_3' is marked as complete unroll implied by the pipeline pragma (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:276:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_278_4' is marked as complete unroll implied by the pipeline pragma (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:278:35)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_335_5' is marked as complete unroll implied by the pipeline pragma (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:335:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_205_1' is marked as complete unroll implied by the pipeline pragma (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:205:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_207_2' is marked as complete unroll implied by the pipeline pragma (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:207:35)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_276_3' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:276:31) in function 'MultiPixStream2AXIvideo' completely with a factor of 1 (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:241:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_278_4' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:278:35) in function 'MultiPixStream2AXIvideo' completely with a factor of 3 (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:241:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_335_5' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:335:31) in function 'Gamma' completely with a factor of 1 (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:302:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_205_1' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:205:31) in function 'AXIvideo2MultiPixStream' completely with a factor of 1 (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:164:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_207_2' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:207:35) in function 'AXIvideo2MultiPixStream' completely with a factor of 3 (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:164:0)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'imgRgb' with compact=bit mode in 30-bits (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:136:19)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'imgGamma' with compact=bit mode in 30-bits (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:136:27)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_315_1> at E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:315:23 
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 18.501 seconds; current allocated memory: 142.496 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.022 seconds; current allocated memory: 142.496 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.221 seconds; current allocated memory: 142.496 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.222 seconds; current allocated memory: 142.496 MB.
+WARNING: [XFORM 203-561] Updating loop upper bound from 65535 to 3840 for loop 'VITIS_LOOP_258_2' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:258:43) in function 'MultiPixStream2AXIvideo'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 3840) < AVE (= 32767)) for loop 'VITIS_LOOP_258_2' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:258:43) in function 'MultiPixStream2AXIvideo'.
+WARNING: [XFORM 203-561] Updating loop upper bound from 65535 to 2160 for loop 'VITIS_LOOP_256_1' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:256:39) in function 'MultiPixStream2AXIvideo'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 2160) < AVE (= 32767)) for loop 'VITIS_LOOP_256_1' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:256:39) in function 'MultiPixStream2AXIvideo'.
+WARNING: [XFORM 203-561] Updating loop upper bound from 65535 to 3840 for loop 'VITIS_LOOP_327_4' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:303:11) in function 'Gamma'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 3840) < AVE (= 32767)) for loop 'VITIS_LOOP_327_4' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:303:11) in function 'Gamma'.
+WARNING: [XFORM 203-561] Updating loop upper bound from 65535 to 2160 for loop 'VITIS_LOOP_325_3' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:303:9) in function 'Gamma'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 2160) < AVE (= 32767)) for loop 'VITIS_LOOP_325_3' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:303:9) in function 'Gamma'.
+WARNING: [XFORM 203-561] Updating loop upper bound from 65535 to 3840 for loop 'loop_width' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:166:31) in function 'AXIvideo2MultiPixStream'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 3840) < AVE (= 32767)) for loop 'loop_width' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:166:31) in function 'AXIvideo2MultiPixStream'.
+WARNING: [XFORM 203-561] Updating loop upper bound from 65535 to 2160 for loop 'loop_height' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:166:31) in function 'AXIvideo2MultiPixStream'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 2160) < AVE (= 32767)) for loop 'loop_height' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:166:31) in function 'AXIvideo2MultiPixStream'.
+INFO: [XFORM 203-102] Partitioning array 'lut_0' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:307) in dimension 2 automatically.
+INFO: [XFORM 203-102] Partitioning array 'lut_1' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:308) in dimension 2 automatically.
+INFO: [XFORM 203-102] Partitioning array 'lut_2' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:309) in dimension 2 automatically.
+INFO: [XFORM 203-712] Applying dataflow to function 'v_gamma_lut' (E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/.autopilot/db/v_gamma_lut.cpp:89:1), detected/extracted 5 process function(s): 
+	 'Block_entry.split.split.split_proc'
+	 'Block_entry.split.split.split.split.split.split_proc'
+	 'AXIvideo2MultiPixStream'
+	 'Gamma'
+	 'MultiPixStream2AXIvideo'.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.788 seconds; current allocated memory: 142.496 MB.
+WARNING: [HLS 200-1449] Process Gamma has both a predecessor and reads an input from its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this input via a predecessor process.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.875 seconds; current allocated memory: 219.492 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'v_gamma_lut' ...
+WARNING: [SYN 201-103] Legalizing function name 'reg<unsigned short>' to 'reg_unsigned_short_s'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'reg_unsigned_short_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining function 'reg<unsigned short>'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, function 'reg<unsigned short>'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.694 seconds; current allocated memory: 224.082 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.189 seconds; current allocated memory: 225.566 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'loop_wait_for_start'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'loop_wait_for_start'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.269 seconds; current allocated memory: 225.973 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.239 seconds; current allocated memory: 226.074 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'AXIvideo2MultiPixStream_Pipeline_loop_width' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'loop_width'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'loop_width'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.439 seconds; current allocated memory: 226.527 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.226 seconds; current allocated memory: 226.754 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'loop_wait_for_eol'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'loop_wait_for_eol'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.327 seconds; current allocated memory: 227.047 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.249 seconds; current allocated memory: 227.121 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'AXIvideo2MultiPixStream' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.319 seconds; current allocated memory: 227.309 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.277 seconds; current allocated memory: 227.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Gamma_Pipeline_VITIS_LOOP_315_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_315_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_315_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.482 seconds; current allocated memory: 227.773 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.252 seconds; current allocated memory: 227.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Gamma_Pipeline_VITIS_LOOP_327_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_327_4'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'VITIS_LOOP_327_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.368 seconds; current allocated memory: 228.078 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.272 seconds; current allocated memory: 228.223 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Gamma' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.28 seconds; current allocated memory: 228.359 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.251 seconds; current allocated memory: 228.707 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_258_2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_258_2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.35 seconds; current allocated memory: 228.883 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.248 seconds; current allocated memory: 228.941 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'MultiPixStream2AXIvideo' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.308 seconds; current allocated memory: 229.129 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.251 seconds; current allocated memory: 229.516 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'v_gamma_lut' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.274 seconds; current allocated memory: 229.637 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.257 seconds; current allocated memory: 229.961 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'reg_unsigned_short_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'reg_unsigned_short_s' pipeline 'reg<unsigned short>' pipeline type 'function pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'reg_unsigned_short_s'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.354 seconds; current allocated memory: 231.324 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.422 seconds; current allocated memory: 232.613 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'AXIvideo2MultiPixStream_Pipeline_loop_width' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'AXIvideo2MultiPixStream_Pipeline_loop_width' pipeline 'loop_width' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'AXIvideo2MultiPixStream_Pipeline_loop_width'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.502 seconds; current allocated memory: 233.754 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.456 seconds; current allocated memory: 234.484 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'AXIvideo2MultiPixStream' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'AXIvideo2MultiPixStream'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.512 seconds; current allocated memory: 236.133 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Gamma_Pipeline_VITIS_LOOP_315_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'Gamma_Pipeline_VITIS_LOOP_315_1' pipeline 'VITIS_LOOP_315_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Gamma_Pipeline_VITIS_LOOP_315_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.59 seconds; current allocated memory: 237.277 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Gamma_Pipeline_VITIS_LOOP_327_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'Gamma_Pipeline_VITIS_LOOP_327_4' pipeline 'VITIS_LOOP_327_4' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Gamma_Pipeline_VITIS_LOOP_327_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.487 seconds; current allocated memory: 238.227 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Gamma' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Gamma'.
+INFO: [RTMG 210-278] Implementing memory 'video_design_v_gamma_lut_0_1_Gamma_lut_0_0_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.502 seconds; current allocated memory: 239.098 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2' pipeline 'VITIS_LOOP_258_2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.434 seconds; current allocated memory: 240.000 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'MultiPixStream2AXIvideo' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'MultiPixStream2AXIvideo'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.45 seconds; current allocated memory: 240.969 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'v_gamma_lut' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/width' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/height' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/video_format' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/gamma_lut_0' to 's_axilite & ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/gamma_lut_1' to 's_axilite & ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/gamma_lut_2' to 's_axilite & ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/s_axis_video_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/s_axis_video_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/s_axis_video_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/s_axis_video_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/s_axis_video_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/s_axis_video_V_id_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/s_axis_video_V_dest_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/m_axis_video_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/m_axis_video_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/m_axis_video_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/m_axis_video_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/m_axis_video_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/m_axis_video_V_id_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'v_gamma_lut/m_axis_video_V_dest_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on function 'v_gamma_lut' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'width', 'height', 'video_format', 'gamma_lut_0', 'gamma_lut_1', 'gamma_lut_2' and 'return' to AXI-Lite port CTRL.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'v_gamma_lut'.
+INFO: [RTMG 210-285] Implementing FIFO 'imgRgb_U(video_design_v_gamma_lut_0_1_fifo_w30_d16_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'imgGamma_U(video_design_v_gamma_lut_0_1_fifo_w30_d16_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'start_for_MultiPixStream2AXIvideo_U0_U(video_design_v_gamma_lut_0_1_start_for_MultiPixStream2AXIvideo_U0)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.445 seconds; current allocated memory: 242.922 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.914 seconds; current allocated memory: 246.520 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 2 seconds. CPU system time: 1 seconds. Elapsed time: 8.883 seconds; current allocated memory: 255.195 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for v_gamma_lut with prefix video_design_v_gamma_lut_0_1_.
+INFO: [VLOG 209-307] Generating Verilog RTL for v_gamma_lut with prefix video_design_v_gamma_lut_0_1_.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 370.78 MHz
+INFO: [HLS 200-2161] Finished Command csynth_design Elapsed time: 00:02:24; Allocated memory: 114.605 MB.
+INFO: [HLS 200-1510] Running: export_design -format ip_catalog 
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+
+****** Vivado v2024.1 (64-bit)
+  **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Fri Dec 12 02:10:04 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/sol_data.json outdir=E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/impl/ip srcdir=E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol sort_interfaces_ports=false
+INFO: Copied 1 ipmisc file(s) to E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/impl/ip/misc
+INFO: Copied 23 verilog file(s) to E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/impl/ip/hdl/verilog
+INFO: Copied 17 vhdl file(s) to E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/impl/ip/hdl/vhdl
+INFO: Copied 10 swdriver file(s) to E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/impl/ip/drivers
+ipx::create_core: Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 523.996 ; gain = 193.426
+INFO: Import ports from HDL: E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/impl/ip/hdl/vhdl/video_design_v_gamma_lut_0_1_v_gamma_lut.vhd (video_design_v_gamma_lut_0_1_v_gamma_lut)
+INFO: Add axi4lite interface s_axi_CTRL
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst_n
+INFO: Add interrupt interface interrupt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'E:/Xilinx/Vivado/2024.1/data/ip'.
+INFO: Add axi4stream interface s_axis_video
+INFO: Add axi4stream interface m_axis_video
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+INFO: Created IP E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/impl/ip/component.xml
+INFO: Created IP archive E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/prj/sol/impl/ip/xilinx_com_ip_v_gamma_lut_1_1.zip
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 12 02:10:18 2025...
+INFO: [HLS 200-802] Generated output file prj/sol/impl/export.zip
+INFO: [HLS 200-2161] Finished Command export_design Elapsed time: 00:00:49; Allocated memory: 0.000 MB.
+INFO: [HLS 200-112] Total CPU user time: 22 seconds. Total CPU system time: 5 seconds. Total elapsed time: 197.897 seconds; peak allocated memory: 255.195 MB.
+compile_c: Time (s): cpu = 00:00:01 ; elapsed = 00:03:21 . Memory (MB): peak = 574.422 ; gain = 0.000
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: video_design_v_gamma_lut_0_1
+Command: synth_design -top video_design_v_gamma_lut_0_1 -part xck26-sfvc784-2LV-c -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 28304
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1945.129 ; gain = 398.684
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/synth/video_design_v_gamma_lut_0_1.v:53]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_v_gamma_lut' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_v_gamma_lut.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_CTRL_s_axi' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_CTRL_s_axi.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_CTRL_s_axi_ram' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_CTRL_s_axi.v:705]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_CTRL_s_axi_ram' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_CTRL_s_axi.v:705]
+INFO: [Synth 8-155] case statement is not full and has no default [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_CTRL_s_axi.v:345]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_CTRL_s_axi' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_CTRL_s_axi.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_flow_control_loop_pipe_sequential_init' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_flow_control_loop_pipe_sequential_init.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_flow_control_loop_pipe_sequential_init' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_flow_control_loop_pipe_sequential_init.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_start.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_width' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_width.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_width' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_width.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_reg_unsigned_short_s' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_reg_unsigned_short_s.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_reg_unsigned_short_s' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_reg_unsigned_short_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_regslice_both' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_regslice_both.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_regslice_both' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_regslice_both.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_regslice_both__parameterized0' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_regslice_both.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_regslice_both__parameterized0' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_regslice_both.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_regslice_both__parameterized1' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_regslice_both.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_regslice_both__parameterized1' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_regslice_both.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_Gamma' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_Gamma.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_Gamma_lut_0_0_RAM_AUTO_1R1W' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_Gamma_lut_0_0_RAM_AUTO_1R1W.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_Gamma_lut_0_0_RAM_AUTO_1R1W' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_Gamma_lut_0_0_RAM_AUTO_1R1W.v:7]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_Gamma' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_Gamma.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo.v:9]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_fifo_w30_d16_S' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_fifo_w30_d16_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_fifo_w30_d16_S_ShiftReg' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_fifo_w30_d16_S.v:129]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_fifo_w30_d16_S_ShiftReg' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_fifo_w30_d16_S.v:129]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_fifo_w30_d16_S' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_fifo_w30_d16_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_start_for_MultiPixStream2AXIvideo_U0' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_start_for_MultiPixStream2AXIvideo_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'video_design_v_gamma_lut_0_1_start_for_MultiPixStream2AXIvideo_U0_ShiftReg' [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_start_for_MultiPixStream2AXIvideo_U0.v:125]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_start_for_MultiPixStream2AXIvideo_U0_ShiftReg' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_start_for_MultiPixStream2AXIvideo_U0.v:125]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_start_for_MultiPixStream2AXIvideo_U0' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_start_for_MultiPixStream2AXIvideo_U0.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1_v_gamma_lut' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_v_gamma_lut.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'video_design_v_gamma_lut_0_1' (0#1) [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/synth/video_design_v_gamma_lut_0_1.v:53]
+WARNING: [Synth 8-6014] Unused sequential element int_ap_done_reg was removed.  [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_CTRL_s_axi.v:423]
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[4] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[3] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[2] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[1] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[0] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[4] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[3] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[2] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[1] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[0] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo_Pipeline_VITIS_LOOP_258_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[4] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[3] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[2] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[1] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[0] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[4] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[3] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[2] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[1] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[0] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port height[15] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port height[14] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port height[13] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port height[12] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port width[15] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port width[14] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port width[13] in module video_design_v_gamma_lut_0_1_MultiPixStream2AXIvideo is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[4] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[3] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[2] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[1] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[0] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[4] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[3] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[2] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[1] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[0] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[4] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[3] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[2] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[1] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[0] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[4] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[3] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[2] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[1] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[0] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_327_4 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_0_q0[15] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_0_q0[14] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_0_q0[13] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_0_q0[12] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_0_q0[11] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_0_q0[10] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_1_q0[15] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_1_q0[14] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_1_q0[13] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_1_q0[12] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_1_q0[11] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_1_q0[10] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_2_q0[15] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_2_q0[14] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_2_q0[13] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_2_q0[12] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_2_q0[11] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port gamma_lut_2_q0[10] in module video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module video_design_v_gamma_lut_0_1_Gamma_lut_0_0_RAM_AUTO_1R1W is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[4] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[3] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[2] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[1] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_num_data_valid[0] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[4] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[3] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[2] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[1] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgRgb_fifo_cap[0] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[4] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[3] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[2] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[1] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_num_data_valid[0] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[4] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[3] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[2] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[1] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port imgGamma_fifo_cap[0] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port width[15] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port width[14] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port width[13] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port width[12] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port height[15] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port height[14] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port height[13] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port height[12] in module video_design_v_gamma_lut_0_1_Gamma is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_video_TDATA[31] in module video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_video_TDATA[30] in module video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_video_TKEEP[3] in module video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_video_TKEEP[2] in module video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_video_TKEEP[1] in module video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_video_TKEEP[0] in module video_design_v_gamma_lut_0_1_AXIvideo2MultiPixStream_Pipeline_loop_wait_for_eol is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:14 . Memory (MB): peak = 2077.734 ; gain = 531.289
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:14 . Memory (MB): peak = 2077.734 ; gain = 531.289
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:14 . Memory (MB): peak = 2077.734 ; gain = 531.289
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.206 . Memory (MB): peak = 2077.734 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/video_design_v_gamma_lut_0_1_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/video_design_v_gamma_lut_0_1_ooc.xdc] for cell 'inst'
+Parsing XDC File [E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/dont_touch.xdc]
+Parsing XDC File [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/video_design_v_gamma_lut_0_1.xdc] for cell 'inst'
+Finished Parsing XDC File [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/video_design_v_gamma_lut_0_1.xdc] for cell 'inst'
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2178.602 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.081 . Memory (MB): peak = 2178.766 ; gain = 0.164
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:29 ; elapsed = 00:00:49 . Memory (MB): peak = 2178.766 ; gain = 632.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:29 ; elapsed = 00:00:49 . Memory (MB): peak = 2178.766 ; gain = 632.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:29 ; elapsed = 00:00:49 . Memory (MB): peak = 2178.766 ; gain = 632.320
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'video_design_v_gamma_lut_0_1_regslice_both'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'video_design_v_gamma_lut_0_1_regslice_both__parameterized0'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'video_design_v_gamma_lut_0_1_regslice_both__parameterized1'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+WARNING: [Synth 8-3936] Found unconnected internal register 'zext_ln315_reg_189_reg' and it is trimmed from '11' to '10' bits. [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_Gamma_Pipeline_VITIS_LOOP_315_1.v:178]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    ZERO |                               00 |                               10
+                     ONE |                               10 |                               11
+                     TWO |                               01 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'video_design_v_gamma_lut_0_1_regslice_both'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    ZERO |                               00 |                               10
+                     ONE |                               10 |                               11
+                     TWO |                               01 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'video_design_v_gamma_lut_0_1_regslice_both__parameterized0'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    ZERO |                               00 |                               10
+                     ONE |                               10 |                               11
+                     TWO |                               01 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'video_design_v_gamma_lut_0_1_regslice_both__parameterized1'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:30 ; elapsed = 00:00:50 . Memory (MB): peak = 2178.766 ; gain = 632.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   13 Bit       Adders := 1     
+	   2 Input   12 Bit       Adders := 6     
+	   2 Input   11 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 1     
+	   2 Input    1 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 5     
++---Registers : 
+	               32 Bit    Registers := 11    
+	               30 Bit    Registers := 2     
+	               16 Bit    Registers := 3     
+	               13 Bit    Registers := 2     
+	               12 Bit    Registers := 16    
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 5     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 12    
+	                2 Bit    Registers := 18    
+	                1 Bit    Registers := 123   
++---RAMs : 
+	              16K Bit	(512 X 32 bit)          RAMs := 3     
+	              10K Bit	(1024 X 10 bit)          RAMs := 3     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 24    
+	   2 Input   30 Bit        Muxes := 3     
+	   2 Input   10 Bit        Muxes := 4     
+	   2 Input    9 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 3     
+	   2 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 12    
+	   2 Input    3 Bit        Muxes := 2     
+	   6 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 149   
+	   3 Input    2 Bit        Muxes := 42    
+	   4 Input    2 Bit        Muxes := 14    
+	   2 Input    1 Bit        Muxes := 133   
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3936] Found unconnected internal register 'regslice_both_s_axis_video_V_data_V_U/data_p1_reg' and it is trimmed from '32' to '30' bits. [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_regslice_both.v:42]
+WARNING: [Synth 8-3936] Found unconnected internal register 'regslice_both_s_axis_video_V_data_V_U/data_p2_reg' and it is trimmed from '32' to '30' bits. [e:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.gen/sources_1/bd/video_design/ip/video_design_v_gamma_lut_0_1/hdl/verilog/video_design_v_gamma_lut_0_1_regslice_both.v:64]
+RAM ("inst/CTRL_s_axi_U/int_gamma_lut_0/mem_reg") is too shallow (depth = 512) to use URAM. Choosing BRAM instead of URAM 
+RAM ("inst/CTRL_s_axi_U/int_gamma_lut_1/mem_reg") is too shallow (depth = 512) to use URAM. Choosing BRAM instead of URAM 
+RAM ("inst/CTRL_s_axi_U/int_gamma_lut_2/mem_reg") is too shallow (depth = 512) to use URAM. Choosing BRAM instead of URAM 
+RAM ("inst/Gamma_U0/lut_0_0_U/ram_reg") is too shallow (depth = 1024) to use URAM. Choosing BRAM instead of URAM 
+RAM ("inst/Gamma_U0/lut_1_0_U/ram_reg") is too shallow (depth = 1024) to use URAM. Choosing BRAM instead of URAM 
+RAM ("inst/Gamma_U0/lut_2_0_U/ram_reg") is too shallow (depth = 1024) to use URAM. Choosing BRAM instead of URAM 
+WARNING: [Synth 8-3332] Sequential element (AXIvideo2MultiPixStream_U0/regslice_both_s_axis_video_V_keep_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (AXIvideo2MultiPixStream_U0/regslice_both_s_axis_video_V_keep_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (AXIvideo2MultiPixStream_U0/regslice_both_s_axis_video_V_strb_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (AXIvideo2MultiPixStream_U0/regslice_both_s_axis_video_V_strb_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (AXIvideo2MultiPixStream_U0/regslice_both_s_axis_video_V_id_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (AXIvideo2MultiPixStream_U0/regslice_both_s_axis_video_V_id_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (AXIvideo2MultiPixStream_U0/regslice_both_s_axis_video_V_dest_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (AXIvideo2MultiPixStream_U0/regslice_both_s_axis_video_V_dest_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (MultiPixStream2AXIvideo_U0/regslice_both_m_axis_video_V_keep_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (MultiPixStream2AXIvideo_U0/regslice_both_m_axis_video_V_keep_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (MultiPixStream2AXIvideo_U0/regslice_both_m_axis_video_V_strb_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (MultiPixStream2AXIvideo_U0/regslice_both_m_axis_video_V_strb_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (MultiPixStream2AXIvideo_U0/regslice_both_m_axis_video_V_id_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (MultiPixStream2AXIvideo_U0/regslice_both_m_axis_video_V_id_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (MultiPixStream2AXIvideo_U0/regslice_both_m_axis_video_V_dest_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+WARNING: [Synth 8-3332] Sequential element (MultiPixStream2AXIvideo_U0/regslice_both_m_axis_video_V_dest_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module video_design_v_gamma_lut_0_1_v_gamma_lut.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:35 ; elapsed = 00:00:56 . Memory (MB): peak = 2178.766 ; gain = 632.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name | RTL Object                           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|inst        | CTRL_s_axi_U/int_gamma_lut_0/mem_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      |                 | 
+|inst        | CTRL_s_axi_U/int_gamma_lut_1/mem_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      |                 | 
+|inst        | CTRL_s_axi_U/int_gamma_lut_2/mem_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      |                 | 
+|inst        | Gamma_U0/lut_0_0_U/ram_reg           | 1 K x 10(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 1               | 
+|inst        | Gamma_U0/lut_1_0_U/ram_reg           | 1 K x 10(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 1               | 
+|inst        | Gamma_U0/lut_2_0_U/ram_reg           | 1 K x 10(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 1               | 
++------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:53 ; elapsed = 00:01:22 . Memory (MB): peak = 2586.699 ; gain = 1040.254
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:01 ; elapsed = 00:01:39 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name | RTL Object                           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|inst        | CTRL_s_axi_U/int_gamma_lut_0/mem_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      |                 | 
+|inst        | CTRL_s_axi_U/int_gamma_lut_1/mem_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      |                 | 
+|inst        | CTRL_s_axi_U/int_gamma_lut_2/mem_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      |                 | 
+|inst        | Gamma_U0/lut_0_0_U/ram_reg           | 1 K x 10(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 1               | 
+|inst        | Gamma_U0/lut_1_0_U/ram_reg           | 1 K x 10(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 1               | 
+|inst        | Gamma_U0/lut_2_0_U/ram_reg           | 1 K x 10(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 1               | 
++------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance inst/CTRL_s_axi_U/int_gamma_lut_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/CTRL_s_axi_U/int_gamma_lut_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/CTRL_s_axi_U/int_gamma_lut_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/CTRL_s_axi_U/int_gamma_lut_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/CTRL_s_axi_U/int_gamma_lut_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/CTRL_s_axi_U/int_gamma_lut_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/Gamma_U0/lut_0_0_U/ram_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/Gamma_U0/lut_1_0_U/ram_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/Gamma_U0/lut_2_0_U/ram_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:02 ; elapsed = 00:01:41 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:14 ; elapsed = 00:02:05 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:14 ; elapsed = 00:02:05 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:14 ; elapsed = 00:02:05 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:14 ; elapsed = 00:02:05 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:14 ; elapsed = 00:02:06 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:14 ; elapsed = 00:02:06 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Dynamic Shift Register Report:
++------------+-----------------+--------+------------+--------+---------+--------+--------+--------+
+|Module Name | RTL Name        | Length | Data Width | SRL16E | SRLC32E | Mux F7 | Mux F8 | Mux F9 | 
++------------+-----------------+--------+------------+--------+---------+--------+--------+--------+
+|dsrl        | SRL_SIG_reg[15] | 30     | 30         | 30     | 0       | 0      | 0      | 0      | 
++------------+-----------------+--------+------------+--------+---------+--------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY8   |    14|
+|2     |LUT1     |    23|
+|3     |LUT2     |    27|
+|4     |LUT3     |   215|
+|5     |LUT4     |   171|
+|6     |LUT5     |    99|
+|7     |LUT6     |   187|
+|8     |RAMB18E2 |     3|
+|9     |RAMB36E2 |     3|
+|10    |SRL16E   |    60|
+|11    |FDRE     |   630|
+|12    |FDSE     |    11|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:14 ; elapsed = 00:02:06 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 103 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:55 ; elapsed = 00:01:52 . Memory (MB): peak = 2709.508 ; gain = 1062.031
+Synthesis Optimization Complete : Time (s): cpu = 00:01:15 ; elapsed = 00:02:09 . Memory (MB): peak = 2709.508 ; gain = 1163.062
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.088 . Memory (MB): peak = 2709.508 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 14 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2709.508 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 8738fa2f
+INFO: [Common 17-83] Releasing license: Synthesis
+83 Infos, 121 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:25 ; elapsed = 00:02:25 . Memory (MB): peak = 2709.508 ; gain = 2135.086
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2709.508 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/video_design_v_gamma_lut_0_1.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP video_design_v_gamma_lut_0_1, cache-ID = a7540b5b5713d9cb
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2709.508 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/Xilinx/Projects/RnD/video_pipeline/video_pipeline.runs/video_design_v_gamma_lut_0_1_synth_1/video_design_v_gamma_lut_0_1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file video_design_v_gamma_lut_0_1_utilization_synth.rpt -pb video_design_v_gamma_lut_0_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 12 02:12:47 2025...
