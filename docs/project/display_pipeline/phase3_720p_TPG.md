@@ -21,14 +21,22 @@ The final step is then to change the RGB2DVI Settings to 720p as well.
 ## 3.2 Obstacles & Solutions: Stability and Control
 Transitioning to 720p required more than just changing clock frequencies; it required a fundamental shift in how the IP cores were controlled and synchronized. We encountered three primary "integration traps" that halted development.
 
-Problem 1: The "Interrupt Storm"
-Symptom: The system became extremely sluggish or completely unresponsive as soon as the VDMA was initialized. Reason: While experimenting with VDMA configurations, we incorrectly enabled interrupt masks without having a proper Interrupt Service Routine (ISR) in the PS. The VDMA fired "Frame Count Complete" interrupts continuously, overwhelming the CPU. Solution: We simplified the VDMA configuration to rely on register-level polling. In the final code, we use Xil_Out32 to set the control registers to 0x8B, ensuring the VDMA runs in a stable circular mode without triggering unhandled CPU interrupts.
+### Problem 1: The "Interrupt Storm"
+**Symptom**: The system became extremely sluggish or completely unresponsive as soon as the VDMA was initialized. 
 
-Problem 2: AXI-Lite Complexity in the VTC
-Symptom: Timing signals were inconsistent, and the PS struggled to maintain stable communication with the Video Timing Controller. Reason: Initially, we connected the VTC to the AXI-Lite bus to allow the PS to command timing changes dynamically. This added unnecessary complexity and potential bus contention. Solution: Since 720p60 is a fixed standard, we reverted the VTC to Standalone Mode. By hard-coding the parameters (Active Size, Porches, and Sync pulses) directly into the IP core, we ensured the timing signals were active and stable immediately upon FPGA power-up without requiring PS intervention.
+**Reason**: While experimenting with VDMA configurations, we incorrectly enabled interrupt masks without having a proper Interrupt Service Routine (ISR) in the PS. The VDMA fired "Frame Count Complete" interrupts continuously, overwhelming the CPU. 
 
-Problem 3: Manual Timing Configuration Errors
-Symptom: The monitor reported "Signal Out of Range" or showed a blank screen. Reason: We attempted to create custom timing settings within the VTC, but we incorrectly calculated the horizontal and vertical blanking intervals. Solution: We utilized the VTC's "720p" preset in the Advanced Tab, which correctly defines the 74.25 MHz pixel clock relationship to the sync signals.
+**Solution**: We simplified the VDMA configuration to use register-level polling. In the final code we use Xil_Out32 to set the control registers to 0x8B, ensuring the VDMA runs in a stable circular mode without triggering unhandled CPU interrupts.
+
+### Problem 2: AXI-Lite Complexity in the VTC
+**Symptom**: Timing signals were inconsistent, and the PS struggled to maintain stable communication with the Video Timing Controller. 
+
+**Reason**: Initially, we connected the VTC to the AXI-Lite bus to allow the PS to command timing signals directly. This added unnecessary complexity however, since our design was simply needed to read from DDR and display, no additional features. 
+
+**Solution**: We reverted the VTC to Standalone Mode. This eliminated start up and timing errors we had immediately at the cost of no flexibility once the hardware was instantiated.
+
+### Problem 3: Manual Timing Configuration Errors
+**Symptom**: The monitor reported "Signal Out of Range" or showed a blank screen. Reason: We attempted to create custom timing settings within the VTC, but we incorrectly calculated the horizontal and vertical blanking intervals. Solution: We utilized the VTC's "720p" preset in the Advanced Tab, which correctly defines the 74.25 MHz pixel clock relationship to the sync signals.
 
 ## 3.3 Software Implementation (Vitis C)
 To ensure maximum control, we implemented a "bare-metal" driver in C. This approach bypasses the PYNQ high-level abstractions, writing directly to the AXI registers.
