@@ -89,5 +89,16 @@ nav:
  - EDID: project/EDID.md
  - Video Processing : project/VideoProcessing.md
  - Ethernet: project/Ethernet.md
- - Camera Capture: project/Camera.md
- - Apendix: project/apendix.md
+ - Camera Capture:
+   - Introduction: project/Camera_capture/Introduction.md
+   - System Overview: project/Camera_capture/System_overview.md
+   - MIPI CSI-2 & D-PHY: project/Camera_capture/MIPI_CSI2_DPHY.md
+   - Vivado Block Design: project/Camera_capture/Vivado_Block_Design.md
+   - Throughput & Clocking: project/Camera_capture/Throughput_Clocking.md
+   - Linux & V4L2: project/Camera_capture/Linux_V4L2_Media.md
+   - Device Tree: project/Camera_capture/Device_Tree.md
+   - Building & Running: project/Camera_capture/Building_Running.md
+   - Troubleshooting: project/Camera_capture/Troubleshooting.md
+   - Future Upgrades: project/Camera_capture/Future_Upgrades.md
+   - Changelog: project/Camera_capture/Changelog.md
+ - Appendix: project/appendix.md
