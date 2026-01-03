@@ -14,6 +14,9 @@ The purpose of this project is to utilize a native MIPI camera to capture a vide
 | Toolchain | `Vivado 2024.1` / `PetaLinux 2024.1` | Make sure the versions are matching! |
 | OS on board | `Kria Ubuntu 22.04 (Starter Kit)` | Or Petalinux image if you need something minimal (Recommended if you're not going to use Vitis) |
 
+**Extremely Important!**
+Make sure you use tweezers to dis-engage the camera connector on the board as it can be a bit hardstuck and simply doing it with your fingers might result in too much force. If you do not, you will damage the camera connector and the camera will not work. It's a very expensive mistake. 
+
 ---
 
 ### What this wiki is about and how to use it

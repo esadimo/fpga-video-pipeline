@@ -1,6 +1,6 @@
-## Device tree (template you can paste and adapt)
+## Device tree
 
-> **Warning:** phandles and node paths are board-specific. This is a *template*.
+> **Warning:** phandles and node paths are board-specific. This is simply a template.
 
 ### IMX219 node template
 
@@ -52,3 +52,5 @@
     };
 };
 ```
+
+Feel free to copy and paste this template and adapt it to your needs.

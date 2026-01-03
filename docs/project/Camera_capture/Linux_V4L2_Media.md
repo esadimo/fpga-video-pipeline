@@ -1,4 +1,4 @@
-## Linux / V4L2 / Media Controller plumbing
+## Linux / V4L2 / Media Controller
 
 ### Two different device nodes you should expect
 
@@ -8,9 +8,9 @@ In a CSI pipeline, you often get:
 
 The Xilinx/AMD CSI‑2 RX driver typically registers as a V4L2 subdevice and participates in the media graph.
 
-### Minimal bring-up command set (copy/paste)
+### Command Sets
 
-> Install packages as needed: `v4l-utils`, `media-ctl` (from `mediactl`), and `gstreamer` tools.
+> Make sure the following packages are installed: `v4l-utils`, `media-ctl` (from `mediactl`), and `gstreamer` tools.
 
 ```bash
 # 1) See all V4L2 devices
@@ -33,14 +33,16 @@ v4l2-ctl -d /dev/video0 --list-formats-ext
 ### If `/dev/video0` exists but is empty / dead
 
 Common causes (ordered by likelihood):
+
 1) Stream not enabled because links aren’t active (media graph not configured)
 2) Sensor not powered/reset correctly (probes but won’t stream)
 3) Wrong lane count / polarities / clocking in device tree
 4) Format mismatch between sensor output and RX expectations (RAW10 vs RAW8, etc.)
 5) Missing I²C “CCI” bus selection (sensor on i2c1 vs i2c0)
 
-**Template debug actions:**
-- [ ] Confirm IMX219 node exists at `i2c@…/imx219@10` in the *live* DT
-- [ ] Confirm endpoints: sensor → CSI RX are linked with matching `data-lanes`
-- [ ] Confirm `media-ctl -p` shows entities and links (not “(null)”)
-- [ ] Confirm sensor streaming: look for frame start interrupts in dmesg (if enabled)
+**Debugging Steps:**
+
+- Confirm IMX219 node exists at `i2c@…/imx219@10` in the *live* DT
+- Confirm endpoints: sensor → CSI RX are linked with matching `data-lanes`
+- Confirm `media-ctl -p` shows entities and links (not “(null)”)
+- Confirm sensor streaming: look for frame start interrupts in dmesg (if enabled)
