@@ -1,36 +1,35 @@
-## EDID with I²C
+## Extended Display Identification Data (EDID) with I²C
 
-### Extended Display Identification Data (EDID)
-EDID is a 128-byte block stored inside every HDMI/DVI/DisplayPort monitor. It contains the display size, timing data, manufacturer ID, serial number and color characteristics. 
+### What EDID is
+EDID is a 128-byte block stored inside every HDMI/DVI/DisplayPort monitor. It contains the display size, timing data, manufacturer ID, serial number and colour characteristics. 
 
 EDID can be read through the Display Data Channel (DDC), which is an I²C bus built into every HDMI connector.
 
-Futher information can be found in [this document](https://www.extron.com/download/files/articles/understandingedid.pdf)
+Further information can be found in [this document.](https://www.extron.com/download/files/articles/understandingedid.pdf)
 
-There are two theoretical ways to read EDID of an HDMI port using a Pynq-Z2 board. The first is through the PS using MIO pins. The second is through the PL by implemnting I²C using the Advanced eXtensible Interface (AXI)
+There are two theoretical ways to read the EDID of an HDMI port using a Pynq-Z2 board. The first is through the PS using MIO pins. The second is through the PL by implementing I²C using the Advanced eXtensible Interface (AXI).
 
-In practice the second option is not realisable due to I/O pin binding explained below.
+In practice the second option is not realisable due to I/O pin binding, explained below.
 
-### I²C communication lines
+### I²C Communication Lines
 
-I²C is a two-wire communication protocol which uses two signals. The serial clock (SCL) and the serial data (SDA) signals. The SCL is driven by the I²C master which ensures both sides sample data simultaneously. The SDA is a bidirectional line that carries the data.
+I²C is a two-wire communication protocol which uses two signals. The serial clock (SCL) and the serial data (SDA) signals. The SCL is driven by the I²C master, which ensures both sides sample data simultaneously. The SDA is a bidirectional line that carries the data.
 
-EDID device always uses [address 0x50](https://www.totalphase.com/support/articles/216655407-reading-edid-data-from-dvi-monitor-eeprom-using-aardvark-adapter-and-dvi-ddc-breakout-cable/?srsltid=AfmBOoptHixq5_SrkAVD6Z2NCBvdv_HM1q5FRL3YNM6tveNoMsHc6aXB)
+The EDID device always uses [address 0x50.](https://www.totalphase.com/support/articles/216655407-reading-edid-data-from-dvi-monitor-eeprom-using-aardvark-adapter-and-dvi-ddc-breakout-cable/?srsltid=AfmBOoptHixq5_SrkAVD6Z2NCBvdv_HM1q5FRL3YNM6tveNoMsHc6aXB)
 
-
-### EDID reading using I²C through the PS
+### EDID reading using I²C through the PS - Working solution
 
 #### Hardware 
 
-The I²C protocol for the SCL and SDA pins can be set up through the PS using MIO pins. In the PYNQ-Z2 reference manual, it is stated that "The Zynq PS I²C controller can be connected to the appropriate MIO pins to control the I²C interface to the HDMI controller.". Indications on which pins to use is then stated. The SCL pin for the Tx signal, i.e. the output is MIO pin 50 while it is MIO pin 51 for the SDA.
+The I²C protocol for the SCL and SDA pins can be set up through the PS using MIO pins. In the PYNQ-Z2 reference manual, it is stated that "The Zynq PS I²C controller can be connected to the appropriate MIO pins to control the I²C interface to the HDMI controller. " Indications on which pins to use are then stated. The SCL pin for the Tx signal, i.e., the output, is MIO pin 50, while it is MIO pin 51 for the SDA.
 
-To enable these, options need to be enabled on the ZYNQ7 processing system. Inside the ZYNQ7 processing system IP block, under MIO configuration and I/O Peripherals enable I²C 0 and set the pins to MIO 50..51.
+To enable these, options need to be enabled on the ZYNQ7 processing system. Inside the ZYNQ7 processing system IP block, under MIO configuration and I/O Peripherals, enable I²C 0 and set the pins to MIO 50..51.
 
 The other option should be set automatically to the following:
 
 ![PS MIO pins 50 and 51](../img/MIOpinsConf.png){ width=75% }
 
-This is the only hardware set up required, all further processing is done in software.
+This is the only hardware setup required; all further processing is done in software.
 
 #### Software 
 The software setup is done in Vitis IDE using C.
@@ -39,12 +38,11 @@ The configurations specified below must be placed at the top of the file. To use
 
 In our BSP configuration, the XIicPs driver lookup function uses the I²C base address. Therefore, EDID_I2C_DEV_ID is defined as XPAR_XIICPS_0_BASEADDR in this project.
 
-EDID_I2C_ADDR is defined as 0x50, which is the standard I²C slave address for EDID EEPROMs. The EDID block size is 128 bytes as defined by the VESA EDID specification as previsouly mentioned.
+EDID_I2C_ADDR is defined as 0x50, which is the standard I²C slave address for EDID EEPROMs. The EDID block size is 128 bytes as defined by the VESA EDID specification as previously mentioned.
 
-A driver instance object for the PS I²C controller is created as IicPsInst which stores the runtime state and configuration of the PS I²C controller. 
+A driver instance object for the PS I²C controller is created as IicPsInst, which stores the runtime state and configuration of the PS I²C controller. 
 
-Finally, in our project, we only want the monitor resolution to be retreived from EDID. These will be saved in variables: gMonitorWidth and gMonitorHeight.
-
+Finally, in our project, we only want the monitor resolution to be retrieved from EDID. These will be saved in variables: gMonitorWidth and gMonitorHeight.
 
 ``` C
 /* ===== EDID (I2C) includes ===== */
@@ -180,7 +178,7 @@ These functions are then combined with validation and fallback handling. If EDID
         return XST_SUCCESS;
     }
 ```
-Finally this needs to be called in the main() function. This ensures a final fallback in case of failure and prints out the found resolution for debugging purposes. 
+Finally, this needs to be called in the main() function. This ensures a final fallback in case of failure and prints out the found resolution for debugging purposes. 
 
 ```C
     // Read EDID for monitor resolution
@@ -196,33 +194,40 @@ Finally this needs to be called in the main() function. This ensures a final fal
 ```
 
 
-### Reading EDID using I²C through the PL
+### Reading EDID using I²C through the PL - Non-working solution
 
-**Important to note: This is non-functional.**
+Important to note: This is non-functional.
 
-EDID reading is implemented using I²C through the PL using the AXI IIC IP block. The sclave AXI port of the AXI IIC block connects to the General Purpose Master Port (GP0) of the ZYNQ processing system.
+EDID reading is implemented using I²C through the PL using the AXI IIC IP block. The slave AXI port of the AXI IIC block connects to the General Purpose Master Port (GP0) of the ZYNQ processing system.
 
-If multiple blocks need to us the General Purpose Master Port of the processing system, such as in our design case, an AXI interconnect needs to be placed between the General Purpose Master Port and the AXI IIC block. You can then connect one of the master output of the AXI interconnect to the Slace input of the AXI IIC block.
+If multiple blocks need to use the General Purpose Master Port of the processing system, such as in our design case, an AXI interconnect needs to be placed between the General Purpose Master Port and the AXI IIC block. You can then connect one of the master outputs of the AXI interconnect to the slave input of the AXI IIC block.
 
-The IIC output of AXI IIC block is then made external and renamed to a non-default name (ex: IIC_test), this creates an external interface, containing 6 external ports. 
+The IIC output of the AXI IIC block is then made external and renamed to a non-default name (e.g., IIC_test); this creates an external interface containing 6 external ports. 
 
 ![PL I²C external ports](../img/PL_IIC_port.png){ width=15% }
 
-According to the [PYNQ-Z2 Reference Manual](https://www.mouser.com/datasheet/2/744/pynqz2_user_manual_v1_0-1525725.pdf?srsltid=AfmBOoqzUZjaqOqc2fQ3eTnPTd6rM13uSbGS38ZE0co_ucrjDWGJr-t_), the SCL and SDA FPGA pins for the HDMI output port are stated as B9 and B13. In such case the pins need to be described in the constraint file.
+According to the [PYNQ-Z2 Reference Manual](https://www.mouser.com/datasheet/2/744/pynqz2_user_manual_v1_0-1525725.pdf?srsltid=AfmBOoqzUZjaqOqc2fQ3eTnPTd6rM13uSbGS38ZE0co_ucrjDWGJr-t_), the SCL and SDA FPGA pins for the HDMI output port are stated as B9 and B13. In such a case the pins need to be described in the constraint file.
 
-When making the IIC port external, it created 2 in and out ports each with 3 subports which are shown in the image above. However, to describe the ports in the constraint file, the name of the 2 in and out ports need to be found. For that, save the block design, regenerate the wrapper and open it. In the wrapper, find the inout ports describing the IIC ports. In our case
+When making the IIC port external, it created 2 in and out ports, each with 3 subports, which are shown in the image above. However, to describe the ports in the constraint file, the names of the 2 in and out ports need to be found. For that, save the block design, regenerate the wrapper and open it. In the wrapper, find the inout ports describing the IIC ports. In our case
 
 ``` Verilog
+
 inout IIC_test_scl_io;
 inout IIC_test_sda_io;
+
 ```
 
-These can then be used to set the ports in the constraint file making sure the names match:
+These can then be used to set the ports in the constraint file, making sure the names match:
+
 ```Verilog
-set_property PACKAGE_PIN B9  IOSTANDARD LVCMOS33 [get_ports { IIC_0_scl_io }]
+
+set_property PACKAGE_PIN B9  IOSTANDARD LVCMOS33 [get_ports { IIC_0_scl_io }]
 set_property PACKAGE_PIN B13 IOSTANDARD LVCMOS33 [get_ports { IIC_0_sda_io }]
+
 ```
 
-However, this is where the feasibility of this implementation stops. Although it is stated in the PYNQ-Z2 documentation that pin B9 and B13 are available to use for SCL and SDA in the HDMI out port, they are not available. They are located inside the I/O bank 501. I/O banks in 500s are PS banks which can not be directly accessed by users. Therefore, it is not possible to implement EDID on the HDMI output port of the PYNQ-Z2 through the PL.
+### Why it fails on PYNQ-Z2
 
+However, this is where the feasibility of this implementation stops. Although it is stated in the PYNQ-Z2 documentation that pins B9 and B13 are available to use for SCL and SDA in the HDMI out port, they are not available. They are located inside the I/O bank 501. I/O banks in the 500s are PS banks which cannot be directly accessed by users. Therefore, it is not possible to implement EDID on the HDMI output port of the PYNQ-Z2 through the PL.
 
+For this reason, EDID access in the final system is implemented exclusively through the processing system using MIO-based I²C.

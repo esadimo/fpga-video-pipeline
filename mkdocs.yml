@@ -79,8 +79,7 @@ nav:
    - Overview: project/overview.md
    - Kria SoM: kria.md
 
- - Team D:
-   - Description : project/description.md
+ - Team D: project/description.md
 
  - Display Pipeline:
    - Phase 1 - TPG 1080p: project/display_pipeline/phase1_tpg_1080p.md
