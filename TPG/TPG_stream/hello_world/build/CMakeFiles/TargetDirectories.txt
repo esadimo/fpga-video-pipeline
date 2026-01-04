@@ -1,0 +1,3 @@
+C:/RandD/final_project/TPG/TPG_stream/hello_world/build/CMakeFiles/hello_world.elf.dir
+C:/RandD/final_project/TPG/TPG_stream/hello_world/build/CMakeFiles/edit_cache.dir
+C:/RandD/final_project/TPG/TPG_stream/hello_world/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,40 @@
+/ {
+	amba_pl: amba_pl {
+		ranges;
+		compatible = "simple-bus";
+		#address-cells = <1>;
+		#size-cells = <1>;
+		misc_clk_0: misc_clk_0 {
+			compatible = "fixed-clock";
+			clock-frequency = <148500000>;
+			#clock-cells = <0>;
+		};
+		v_tpg_0: v_tpg@43c00000 {
+			compatible = "xlnx,v-tpg-8.2";
+			xlnx,foreground = <1>;
+			xlnx,rable = <0>;
+			xlnx,max-rows = <2160>;
+			xlnx,solid-color = <1>;
+			xlnx,ip-name = "v_tpg";
+			xlnx,has-axi4-yuv422-yuv420 = <0>;
+			reg = <0x43c00000 0x10000>;
+			clocks = <&misc_clk_0>;
+			xlnx,s-axi-ctrl-addr-width = <8>;
+			xlnx,color-bar = <1>;
+			xlnx,samples-per-clock = <1>;
+			xlnx,max-data-width = <8>;
+			xlnx,has-axi4s-slave = <0>;
+			xlnx,max-cols = <4096>;
+			xlnx,edk-iptype = "PERIPHERAL";
+			status = "okay";
+			clock-names = "ap_clk";
+			xlnx,zone-plate = <1>;
+			xlnx,num-video-components = <3>;
+			xlnx,s-axi-ctrl-data-width = <32>;
+			xlnx,ramp = <1>;
+			xlnx,color-sweep = <1>;
+			xlnx,display-port = <1>;
+			xlnx,name = "v_tpg_0";
+		};
+	};
+};

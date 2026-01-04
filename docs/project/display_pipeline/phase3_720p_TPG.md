@@ -269,7 +269,7 @@ int main()
 }
 ```
 
-**With all these steps, we now have a suffessful 720p TPG Display Pipeline.** 
+**With all these steps, we now have a successful 720p TPG Display Pipeline.** 
 
 The block diagram you obtain should look as follows:
 ![VDMA Settings for 720p, Advanced Page](../../img/720pVDMATPG.png)
