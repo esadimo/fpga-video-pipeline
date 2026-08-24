@@ -1,0 +1,63 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'VMixHlsDataFlowFunction'" level="0">
+<item name = "Date">Thu Dec 11 15:40:43 2025
+</item>
+<item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
+<item name = "Project">prj</item>
+<item name = "Solution">sol (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">13.47 ns, 9.832 ns, 3.64 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">4728, 141566511, 63.677 us, 1.907 sec, 4611, 141566402, dataflow</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="call_ln0_entry_proc_fu_528">entry_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="grp_AXIvideo2MultiPixStream_fu_547">AXIvideo2MultiPixStream, 2, 928806, 26.936 ns, 12.509 ms, 2, 928806, no</column>
+<column name="layer1WidthInBytes_loc_channel_VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc_fu_573">VMixHlsDataFlowFunction_Block_entry_split_split_split_split_split_split_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="grp_AXIMMvideo2Bytes_1_s_fu_580">AXIMMvideo2Bytes_1_s, 1, 17938801, 13.468 ns, 0.242 sec, 1, 17938801, no</column>
+<column name="grp_v_mix_420_to_422_false_1_fu_599">v_mix_420_to_422_false_1, 1, 924481, 13.468 ns, 12.451 ms, 1, 924481, no</column>
+<column name="grp_Bytes2MultiPixStream_13_s_fu_609">Bytes2MultiPixStream_13_s, 1, 141566401, 13.468 ns, 1.907 sec, 1, 141566401, no</column>
+<column name="grp_v_mix_422_to_444_false_2_fu_625">v_mix_422_to_444_false_2, 1, 924481, 13.468 ns, 12.451 ms, 1, 924481, no</column>
+<column name="grp_v_mix_420_to_422_false_s_fu_635">v_mix_420_to_422_false_s, 1, 924481, 13.468 ns, 12.451 ms, 1, 924481, no</column>
+<column name="grp_v_mix_upsample_alpha_false_s_fu_647">v_mix_upsample_alpha_false_s, 1, 924481, 13.468 ns, 12.451 ms, 1, 924481, no</column>
+<column name="grp_v_mix_yuv2rgb_false_3_fu_656">v_mix_yuv2rgb_false_3, 1, 924481, 13.468 ns, 12.451 ms, 1, 924481, no</column>
+<column name="grp_v_mix_422_to_444_false_s_fu_665">v_mix_422_to_444_false_s, 1, 924481, 13.468 ns, 12.451 ms, 1, 924481, no</column>
+<column name="grp_v_mix_yuv2rgb_false_s_fu_677">v_mix_yuv2rgb_false_s, 1, 924481, 13.468 ns, 12.451 ms, 1, 924481, no</column>
+<column name="grp_v_mix_upsample_false_s_fu_689">v_mix_upsample_false_s, 1, 924481, 13.468 ns, 12.451 ms, 1, 924481, no</column>
+<column name="grp_v_mix_core_alpha_true_true_s_fu_700">v_mix_core_alpha_true_true_s, 4610, 927362, 62.087 us, 12.490 ms, 4610, 927362, no</column>
+<column name="grp_v_mix_rgb2yuv_false_s_fu_723">v_mix_rgb2yuv_false_s, 4353, 924481, 58.626 us, 12.451 ms, 4353, 924481, no</column>
+<column name="grp_v_mix_444_to_422_false_s_fu_731">v_mix_444_to_422_false_s, 4353, 924481, 58.626 us, 12.451 ms, 4353, 924481, no</column>
+<column name="grp_v_mix_422_to_420_false_s_fu_739">v_mix_422_to_420_false_s, 4353, 924481, 58.626 us, 12.451 ms, 4353, 924481, no</column>
+<column name="grp_MultiPixStream2AXIvideo_fu_747">MultiPixStream2AXIvideo, 2, 925202, 26.936 ns, 12.461 ms, 2, 925202, no</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>

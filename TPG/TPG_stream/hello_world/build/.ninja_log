@@ -1,0 +1,5 @@
+# ninja log v5
+9	111	7840873722925963	CMakeFiles/hello_world.elf.dir/platform.c.obj	e65313e270288c52
+8	105	7840878341043224	CMakeFiles/hello_world.elf.dir/platform.c.obj	e65313e270288c52
+4	170	7840878341692611	CMakeFiles/hello_world.elf.dir/helloworld.c.obj	9883a7613b9215df
+170	339	7840878342924442	hello_world.elf	45149cd6f0c40497
