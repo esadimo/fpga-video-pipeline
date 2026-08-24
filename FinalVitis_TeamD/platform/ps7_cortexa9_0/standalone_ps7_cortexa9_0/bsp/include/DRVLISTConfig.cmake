@@ -1,1 +1,0 @@
-set(DRIVER_LIST axis_switch;axivdma;common;coresightps_dcc;devcfg;dmaps;emacps;gpio;gpiops;iicps;qspips;scugic;scutimer;scuwdt;sdps;ttcps;uartps;usbps;v_csc;v_deinterlacer;v_hcresampler;v_hscaler;v_letterbox;v_mix;v_vcresampler;v_vscaler;video_common;vprocss;xadcps)
